@@ -1,0 +1,54 @@
+.vp-page .service-warranty {
+  background: #e2f2fc;
+  color: #102941;
+  padding-block: clamp(30px, 5vw, 64px);
+}
+
+.service-warranty-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: clamp(20px, 5vw, 64px);
+}
+
+.service-warranty svg {
+  display: block;
+  width: clamp(36px, 4vw, 50px);
+  height: auto;
+  margin-bottom: 12px;
+  color: #0865a6;
+}
+
+.vp-page .service-warranty h2,
+.vp-page .service-warranty h3 { margin: 0 0 12px; }
+
+.vp-page .service-warranty p { margin: 0 0 14px; }
+
+.vp-page .service-warranty a {
+  color: #0865a6;
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+
+.service-warranty-card {
+  padding: clamp(18px, 3vw, 32px);
+  border: 1px solid #8caac0;
+  border-radius: 10px;
+  background: white;
+}
+
+.service-warranty-term {
+  display: block;
+  margin-bottom: 7px;
+  font-size: clamp(34px, 4.4vw, 58px);
+  font-weight: 800;
+  line-height: 1.1;
+  color: #0865a6;
+}
+
+.vp-page .service-warranty-card p:last-child { margin-bottom: 0; }
+
+@media (max-width: 767px) {
+  .service-warranty-grid { grid-template-columns: minmax(0, 1fr); }
+}
