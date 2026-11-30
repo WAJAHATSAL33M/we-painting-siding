@@ -39,13 +39,13 @@ export default function SurfaceGuide({kind}){
     </div>
     <div className="sg-visual">
      <div className="sg-main-photo">
-      <img src={guide.image} alt={guide.alt} width="1536" height="1024" loading="lazy" decoding="async" data-photo-origin="generated-surface-guide"/>
+      <img src={guide.image} alt={guide.alt} title={kind==='interior'?'Interior painting surface guide':undefined} width="1536" height="1024" loading="lazy" decoding="async" data-photo-origin="generated-surface-guide"/>
       <Markers surfaces={mainSurfaces} active={active} onSelect={setActive} panelId={panelId}/>
      </div>
      {roofSurfaces.length?<div className="sg-roof-detail"><p>Roof-edge detail</p><div className="sg-roof-photo"><img src={roofImage} alt="Illustrative close-up distinguishing the fascia board, soffit underside and eavestrough" width="1536" height="1024" loading="lazy" decoding="async" data-photo-origin="generated-surface-guide"/><Markers surfaces={roofSurfaces} active={active} onSelect={setActive} panelId={panelId}/></div></div>:null}
     </div>
     <div className="sg-detail" id={panelId} role="region" aria-label="Selected surface details" aria-live="polite" aria-atomic="true">
-     <div className="sg-detail-photo"><img src={selected.detail?roofImage:guide.image} alt={'Close-up location of '+selected.name.toLowerCase()+' in the illustrated property'} width="1536" height="1024" loading="lazy" decoding="async" style={{left:-Math.min(200,Math.max(0,selected.x*3-50))+'%',top:-Math.min(200,Math.max(0,selected.y*3-50))+'%'}} data-photo-origin="generated-surface-guide"/></div>
+     <div className="sg-detail-photo"><img src={selected.detail?roofImage:guide.image} alt={kind==='interior'?'Detail showing '+selected.name.toLowerCase()+' in the room':'Close-up location of '+selected.name.toLowerCase()+' in the illustrated property'} title={kind==='interior'?selected.name+' painting surface':undefined} width="1536" height="1024" loading="lazy" decoding="async" style={{left:-Math.min(200,Math.max(0,selected.x*3-50))+'%',top:-Math.min(200,Math.max(0,selected.y*3-50))+'%'}} data-photo-origin="generated-surface-guide"/></div>
      <div className="sg-detail-copy"><h3>{selected.number} {selected.name}</h3><p>{selected.description}</p>{selected.tags?<ul className="sg-tags" aria-label="Siding materials">{selected.tags.map(tag=><li key={tag}>{tag}</li>)}</ul>:null}<a className="ah-button sg-service-link" href={selected.href}>{selected.link}<Arrow/></a></div>
     </div>
     {kind==='interior'?<a className="sg-basement sg-basement-mobile" href="/interior-painting/basement-painting"><strong>Planning a basement?</strong><span>Explore basement painting <Arrow/></span></a>:null}
