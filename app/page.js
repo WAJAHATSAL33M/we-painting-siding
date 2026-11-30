@@ -3,7 +3,7 @@ import { LocalBusinessSchema } from './components/seo-jsonld';
 import './approved-homepage.css';
 
 const title = 'Siding Painting in Ontario | We Paint Siding';
-const description = 'Repaint sound vinyl, aluminum or wood siding instead of replacing it. We Paint Siding also paints interiors and cabinets. Request a free quote in Ontario.';
+const description = 'Siding painting for sound vinyl, aluminum and wood. We Paint Siding also paints home interiors and kitchen cabinets. Request a free painting quote in Ontario.';
 const url = 'https://wepaintsiding.com/';
 const image = {
   url: '/images/company/035-stunning-house-with-fresh-white-siding.webp',
