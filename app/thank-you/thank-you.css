@@ -33,3 +33,57 @@
 .wps-thanks-card p { margin: 16px auto 0; max-width: 43ch; }
 .wps-thanks-actions { display: flex; justify-content: center; align-items: center; flex-wrap: wrap; gap: 14px 20px; margin-top: 26px; }
 .wps-thanks-phone { color: #005a99; text-decoration: underline; font-weight: 600; }
+
+.approved-site main.wps-confirmation {
+  display: grid;
+  place-items: center;
+  min-height: 56svh;
+  padding: clamp(32px, 7vw, 96px) clamp(18px, 5vw, 56px);
+  background: #edf5fb;
+}
+
+.wps-confirmation-card {
+  display: grid;
+  width: min(100%, 700px);
+  overflow: hidden;
+  border: 1px solid #cbdfed;
+  border-radius: 14px;
+  background: white;
+  box-shadow: 0 16px 48px #10395913;
+}
+
+.wps-confirmation-mark { color: #0865a6; }
+.wps-confirmation-copy { padding: clamp(22px, 5vw, 48px); }
+.wps-confirmation .wps-confirmation-card h1 { font-size: clamp(28px, 4vw, 46px); line-height: 1.12; margin: 0; }
+.wps-confirmation .wps-confirmation-copy p { margin: 14px 0 0; max-width: 50ch; }
+.wps-confirmation-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 24px; }
+
+.wps-confirmation-contact {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 10px 14px;
+  border: 1px solid #9bbbd2;
+  border-radius: 6px;
+  color: #0865a6;
+  font-weight: 650;
+  text-align: center;
+}
+
+.wps-confirmation--quote .wps-confirmation-card { grid-template-columns: minmax(120px, .55fr) minmax(0, 1.45fr); width: min(100%, 890px); }
+.wps-confirmation--quote .wps-confirmation-mark { display: grid; place-items: center; min-height: 100%; padding: 25px; color: white; background: #073957; }
+.wps-confirmation--quote svg { width: clamp(56px, 8vw, 106px); height: auto; }
+.wps-confirmation--contact .wps-confirmation-card { border-top: 5px solid #0865a6; text-align: center; }
+.wps-confirmation--contact .wps-confirmation-mark,
+.wps-confirmation--standard .wps-confirmation-mark { padding: 26px 22px 0; }
+.wps-confirmation--contact .wps-confirmation-copy,
+.wps-confirmation--standard .wps-confirmation-copy { padding-top: 12px; }
+.wps-confirmation--contact .wps-confirmation-copy p { margin-inline: auto; }
+.wps-confirmation--contact .wps-confirmation-actions { justify-content: center; }
+.wps-confirmation--standard .wps-confirmation-mark { padding-inline: clamp(22px, 5vw, 48px); }
+
+@media (max-width: 639px) {
+  .wps-confirmation--quote .wps-confirmation-card { grid-template-columns: minmax(0, 1fr); }
+  .wps-confirmation-actions > a { width: 100%; }
+}

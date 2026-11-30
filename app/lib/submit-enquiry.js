@@ -1,4 +1,5 @@
 import { maxTotalPhotoBytes } from './enquiry-limits';
+import { confirmationPaths } from './enquiry-confirmation';
 
 export async function submitEnquiry(form, kind, photos = []) {
   if (photos.reduce((size, photo) => size + photo.size, 0) > maxTotalPhotoBytes) {
@@ -15,5 +16,5 @@ export async function submitEnquiry(form, kind, photos = []) {
     const result = await response.json().catch(() => null);
     throw new Error(result?.error || 'We couldn’t send your request. Please try again.');
   }
-  window.location.assign('/thank-you');
+  window.location.assign(Object.hasOwn(confirmationPaths, kind) ? confirmationPaths[kind] : '/thank-you');
 }
