@@ -4,8 +4,8 @@ import { useState } from 'react';
 
 const pageSize = 12;
 
-export function ProjectPhoto({ photo, alt, priority = false }) {
-  return <img src={photo.src} alt={alt} width={photo.width} height={photo.height}
+export function ProjectPhoto({ photo, alt, title, priority = false }) {
+  return <img src={photo.src} alt={alt} title={title} width={photo.width} height={photo.height}
     loading={priority ? 'eager' : 'lazy'} fetchPriority={priority ? 'high' : undefined} decoding="async"/>;
 }
 
