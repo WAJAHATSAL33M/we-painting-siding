@@ -8,8 +8,8 @@ export const metadata = {
 };
 
 const coverage = [
-  ['10 years', 'Non-peeling · aluminum & vinyl'],
-  ['5 years', 'Non-peeling · wood & masonry'],
+  ['10 years', 'Warranty coverage · aluminum & vinyl'],
+  ['5 years', 'Warranty coverage · wood & masonry'],
   ['5 years', 'Cabinet painting'],
   ['1 year', 'Roof painting'],
 ];
@@ -54,13 +54,14 @@ export default function WarrantyPage() {
 
       <section aria-labelledby="warranty-details">
         <h2 id="warranty-details">Warranty details</h2>
-        <Disclosure title="10-year non-peeling coverage" open>
+        <Disclosure title="10-year warranty coverage" open>
           <p>Covered surfaces include aluminum and/or vinyl siding, soffits, eavestroughs, downspouts, trimming, capping, fascia, window surrounds, aluminum window frames (vinyl frames are excluded), door trims, solid doors, garage doors, porch undersides, shutters, metal or vinyl fencing, pillars, and columns.</p>
           <p>Under this coverage, paint coatings applied by We Paint Siding are guaranteed against peeling, flaking, blistering, or other coating failure caused by normal and natural environmental conditions for 10 years from the date on your invoice or warranty document.</p>
           <p>If peeling or flaking occurs, We Paint Siding will prepare and repaint the affected area as necessary. We’ll make every effort to identify the cause, check for a wider issue, and determine whether further warranty work is required.</p>
         </Disclosure>
-        <Disclosure title="5-year non-peeling coverage">
+        <Disclosure title="5-year warranty coverage">
           <p>Covered surfaces include wood, masonry, stucco or cement-board siding, board and batten, bricks, blocks or walls, wood soffits, trimming, capping, fascia, window surrounds, window frames, solid doors, garage doors, porch undersides, shutters, fencing, railings, and wood or masonry pillars or columns.</p>
+          <p>This coverage applies to peeling on the eligible painted surfaces listed in your invoice or warranty document.</p>
         </Disclosure>
         <Disclosure title="Cabinet and roof painting">
           <ul>

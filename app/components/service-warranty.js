@@ -10,12 +10,12 @@ export default function ServiceWarranty() {
             <path d="m13 21 5 5 10-11" />
           </svg>
           <h2 id="service-warranty-title">Warranty for aluminum siding</h2>
-          <p>Qualifying painted aluminum siding is covered by a 10-year non-peeling warranty.</p>
+          <p>Qualifying painted aluminum siding has a 10-year warranty against peeling, flaking, blistering, or other coating failures caused by normal environmental conditions.</p>
           <a href="/warranty">View full warranty and exclusions <span aria-hidden="true">→</span></a>
         </div>
         <div className="service-warranty-card">
           <strong className="service-warranty-term">10 years</strong>
-          <h3>Non-peeling coverage</h3>
+          <h3>Warranty coverage</h3>
           <p>Your final invoice or warranty document lists the coverage for your job.</p>
           <p>Coverage begins after full payment.</p>
         </div>
