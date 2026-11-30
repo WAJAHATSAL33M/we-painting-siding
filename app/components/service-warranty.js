@@ -6,16 +6,16 @@ const coverage = {
   'aluminum-painting': ['Warranty for aluminum siding', '10 years', 'Qualifying painted aluminum siding has a 10-year warranty against ' + coatingFailures + '.'],
   'vinyl-siding-painting': ['Warranty for vinyl siding', '10 years', 'Qualifying painted vinyl siding has a 10-year warranty against ' + coatingFailures + '.'],
   'wood-siding-painting': ['Warranty for wood siding', '5 years', 'Qualifying painted wood siding has 5-year warranty coverage against peeling.'],
-  'brick-painting': ['Warranty for brick painting', '5 years', 'Qualifying painted brick and masonry have 5-year warranty coverage against peeling. Check your warranty document for the coverage on your project.'],
+  'brick-painting': ['Warranty for brick painting', '5 years', 'Qualifying painted brick and masonry have 5-year warranty coverage against peeling.'],
   'exterior-stucco-painting': ['Warranty for stucco painting', '5 years', 'Qualifying painted stucco has 5-year warranty coverage against peeling.'],
   'cabinet-painting': ['Warranty for cabinet painting', '5 years', 'Cabinet painting has a 5-year warranty.'],
-  'siding-painting': ['Warranty for siding painting', '5 or 10 years', 'Qualifying painted vinyl and aluminum siding have 10-year warranty coverage against ' + coatingFailures + '. Qualifying painted wood and cement-board siding have 5-year coverage against peeling.'],
-  'window-painting': ['Warranty for exterior window painting', 'Varies by surface', 'Qualifying painted aluminum window frames are listed under 10-year warranty coverage. Check your warranty document for which frames and surrounds are included.'],
-  'eavestrough-fascia-painting': ['Warranty for soffits, fascia and eavestroughs', 'Varies by surface', 'Eligible painted soffits, fascia and eavestroughs are listed in the full warranty. Coverage depends on the material and the surfaces included in your job.'],
-  'door-painting': ['Warranty for door painting', 'Varies by surface', 'The full warranty lists qualifying painted solid doors and door trim. Check your warranty document for the door surfaces and terms that apply to your job.'],
+  'siding-painting': ['Warranty for siding painting', '5 or 10 years', 'Qualifying painted vinyl and aluminum siding have 10-year warranty coverage against ' + coatingFailures + '. Qualifying painted wood, masonry, stucco and cement-board siding have 5-year coverage against peeling.'],
+  'window-painting': ['Warranty for exterior window painting', '5 or 10 years', 'Qualifying painted aluminum window frames have 10-year warranty coverage. Eligible window surrounds can fall under the 5- or 10-year terms, depending on their material. Vinyl window frames are excluded from the 10-year coverage.'],
+  'eavestrough-fascia-painting': ['Warranty for soffits, fascia and eavestroughs', '5 or 10 years', 'Qualifying painted eavestroughs and downspouts are listed under the 10-year warranty. Soffits and fascia can fall under the 5- or 10-year terms, depending on their material. Qualifying painted wood soffits are listed under the 5-year warranty.'],
+  'door-painting': ['Warranty for door painting', '5 or 10 years', 'Qualifying painted solid exterior doors, garage doors and door trim may have 5- or 10-year coverage, depending on the material and the work listed in your warranty document.'],
   'commercial-painting': ['Warranty for commercial painting', 'Varies by surface', 'Coverage depends on the surfaces painted and the terms of your individual warranty document.'],
   exterior: ['Warranty for exterior painting', 'Varies by surface', 'Qualifying exterior surfaces have different coverage periods. See the full warranty for eligible surfaces and exclusions.'],
-  interior: ['Warranty for interior painting', 'See your warranty', 'Cabinet painting has a 5-year warranty. Check your final invoice or warranty document for the terms that apply to your other painted surfaces.'],
+  interior: ['Warranty for interior painting', 'See your warranty', 'Review the warranty for the specific interior service you’re booking. Your final invoice or warranty document identifies any coverage that applies to the surfaces in your project.'],
 };
 
 const standard = ['Painting warranty', 'See your warranty', 'Check your final invoice or warranty document to see what coverage applies to the surfaces painted for your job.'];
