@@ -2,8 +2,8 @@
   "siding-painting": {
     "accent": "Siding",
     "rest": " Painting",
-    "lead": "Yes, you can paint vinyl, aluminum or wood siding if the panels are sound.",
-    "overviewLead": "Before choosing a colour, check what can be painted and what needs repair.",
+    "lead": "Keep the siding you like. Give the exterior a colour that feels considered.",
+    "overviewLead": "A siding repaint starts with the material, not a one-size-fits-all product. Wood, metal and vinyl need different decisions.",
     "good": [
       "The existing panels are sound and securely fitted.",
       "You want to coordinate the elevations with the roof and masonry.",
@@ -14,20 +14,20 @@
       "Recurring moisture or damaged joints need assessment.",
       "Mixed materials may require different preparation and products."
     ],
-    "local": "Photograph each side of the home as well as close-ups of peeling paint or damaged panels. Show fences, garden beds or narrow passages so we can plan access.",
+    "local": "A mixed-material home can have different exposure on each side. Share photographs of the front, rear and side elevations so access, condition and colour transitions can be considered together.",
     "extraQ": "Can one colour work across different siding materials?",
     "extraA": "A coordinated colour may be possible, but the coating and preparation can differ by material. Compare suitable samples on each substrate and review any colour restrictions before agreeing on the work.",
     "surface": "siding",
     "projectTitle": "Siding Painting",
-    "heroIntro": "If your siding has faded but is still in good shape, repainting can change the colour without replacing the panels. We check what the siding is made of, how well the old finish is holding, and whether repairs are needed before you book.",
-    "overview1": "Painting vinyl siding starts with checking for loose or warped panels and choosing a coating and colour approved for the siding. When painting aluminum siding, we check for chalky residue and clean it away so the new coating can bond. On wood siding, we look for soft spots and open joints before deciding how to prepare it.",
-    "overview2": "If you’re planning exterior house painting as well, decide where the siding colour should stop and whether doors, window surrounds and trim belong in the same quote. Use samples next to your roof and brick, where you can see the combination in daylight.",
-    "overviewStart": "Siding painting starts with ",
-    "overviewAccent": "the material.",
+    "heroIntro": "Siding painting can update your home’s exterior while retaining sound existing panels. We identify the siding material, inspect its condition and recommend preparation, colour and coating options suited to your property in Ontario.",
+    "overview1": "Wood, aluminum, vinyl and other siding products do not need the same treatment. Existing coatings, moisture, panel damage and manufacturer requirements all affect the plan. Knowing the material is the first step toward deciding whether painting is a suitable option.",
+    "overview2": "We discuss full exterior repaints and smaller siding updates, including how the colour will work with the roof, masonry and trim. Preparation and application are tailored to the substrate rather than treating every wall as the same surface.",
+    "overviewStart": "Start with the ",
+    "overviewAccent": "siding material.",
     "goodTitle": "A refresh may suit your property",
     "repairTitle": "Address these issues first",
     "overviewButton": "Discuss Your Project",
-    "scopeIntro": "Your quote should make clear which walls, gables and trim are included, what needs preparation, and which finish will be used.",
+    "scopeIntro": "Your siding painting scope brings the included surfaces, preparation and finishing requirements together.",
     "scope": [
       [
         "home",
@@ -48,10 +48,10 @@
         "vinyl-scope-photo"
       ]
     ],
-    "processIntro": "We plan preparation around the condition of each elevation. A shaded wall that stays damp can need different attention from a sunny wall with a faded finish.",
-    "assess": "We identify the siding and check whether existing paint is sound. That tells us what needs cleaning, whether priming is needed and which finishes suit the material.",
-    "prepare": "We remove dirt, chalk and loose coating, let the surface dry, and do the preparation and priming listed in your quote.",
-    "apply": "We protect nearby windows, doors and fixtures, then apply the coating suited to the siding and check edges and coverage.",
+    "processIntro": "Plan siding painting around your siding, their condition, access and suitable working conditions.",
+    "assess": "Vinyl colour restrictions, aluminum chalking and wood movement require different preparation and product choices.",
+    "prepare": "Clean and dry the siding, remove unstable coating, and complete the agreed preparation and any necessary priming.",
+    "apply": "Use a coating and application method suited to the identified siding material and its existing finish.",
     "colourStart": "Choose a finish that",
     "colourAccent": "works with your property.",
     "colourFeatures": [
@@ -72,7 +72,7 @@
       ]
     ],
     "colourNote": "Samples need to suit the existing siding, previous finishes and selected product system. Review compatibility and preparation before committing.",
-    "galleryIntro": "See how different siding colours work with the brick, roof and trim on completed projects.",
+    "galleryIntro": "Explore siding painting imagery from our company collection and the finishing details to discuss for your own property.",
     "galleryNotes": [
       "Peeling, swelling, cracks and moisture damage need assessment. Painting will not repair failing siding panels.",
       "Decide whether you want all elevations repainted or a smaller refresh with coordinated trim and accents.",
@@ -85,10 +85,10 @@
     "costFinish": "Vinyl colour restrictions, aluminum chalking and wood movement require different preparation and product choices.",
     "drying": "The siding need appropriate preparation and drying before application. Follow the selected system’s requirements.",
     "access": "Discuss gates, planting and working space around the siding before the schedule is agreed.",
-    "areaLead": "We paint siding across the GTA and surrounding Ontario communities.",
-    "faqIntro": "Find out what can be painted, what needs preparation and how siding warranty coverage works.",
+    "areaLead": "Planning siding painting in Ontario? Start with your community and the siding you want refreshed.",
+    "faqIntro": "Practical answers about siding, preparation, finishes and local project planning.",
     "quoteStart": "Tell us about your siding.",
-    "quoteIntro": "Tell us where the property is, what kind of siding you have, and which sides you want painted. Let us know about peeling paint, loose panels or access limits.",
+    "quoteIntro": "Share your community, the siding to include, their current condition and a few photos. Those details help define your siding painting project.",
     "quoteCondition": "Describe the existing siding, previous finishes and any damaged or worn areas.",
     "quoteIdeas": "Share finish ideas and list the siding or related details you want included.",
     "formTitle": "Plan Your Siding Painting Project",
@@ -96,10 +96,6 @@
     "formPhotos": "Add photos of your siding",
     "formPlaceholder": "Decide whether you want all elevations repainted or a smaller refresh with coordinated trim and accents.",
     "faqs": [
-      [
-        "Can you paint vinyl siding?",
-        "Yes, if the panels are sound and a compatible coating and colour are available. Loose or warped panels need assessment before painting."
-      ],
       [
         "Can my siding be painted?",
         "Peeling, swelling, cracks and moisture damage need assessment. Painting will not repair failing siding panels. Vinyl colour restrictions, aluminum chalking and wood movement require different preparation and product choices."
@@ -123,14 +119,6 @@
       [
         "Do you serve my Ontario community?",
         "Explore our directory of 25 communities across the GTA and surrounding areas. Include your city or postal code and project details to confirm property-specific availability."
-      ],
-      [
-        "What warranty comes with siding painting?",
-        "Qualifying painted vinyl and aluminum siding have a 10-year non-peeling warranty. Qualifying painted wood and cement-board siding have 5-year non-peeling coverage. Your final invoice or warranty document lists the coverage and any exceptions for your job."
-      ],
-      [
-        "When does the siding painting warranty begin?",
-        "Coverage begins after full payment for the finished job. Keep your final invoice or warranty document in case you need warranty service."
       ]
     ],
     "heroButton": "Plan Your Painting Project",
