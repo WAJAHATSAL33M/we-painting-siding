@@ -52,6 +52,41 @@ function photoExtension(buffer) {
   return '';
 }
 
+
+async function sendToActiveCampaign({ email, name, phone, kind, source, lines }) {
+  const { ACTIVECAMPAIGN_API_URL, ACTIVECAMPAIGN_API_KEY } = process.env;
+  if (!ACTIVECAMPAIGN_API_URL || !ACTIVECAMPAIGN_API_KEY) return;
+
+  const base = new URL(ACTIVECAMPAIGN_API_URL.trim());
+  if (base.protocol !== 'https:' || !/^[a-z0-9-]+\.api-[a-z]{2}\d+\.com$/i.test(base.hostname) ||
+      base.username || base.password || base.port) throw new Error('Invalid ActiveCampaign API URL');
+
+  const signal = AbortSignal.timeout(5000);
+  async function post(path, body) {
+    const response = await fetch(new URL('/api/3/' + path, base), {
+      method: 'POST',
+      headers: { 'Api-Token': ACTIVECAMPAIGN_API_KEY.trim(), 'Content-Type': 'application/json' },
+      body: JSON.stringify(body),
+      redirect: 'error',
+      signal,
+    });
+    if (!response.ok) throw new Error('ActiveCampaign ' + path + ' returned HTTP ' + response.status);
+    return response;
+  }
+
+  const [firstName, ...surname] = name.split(/\s+/);
+  const contact = { email, firstName, ...(surname.length ? { lastName: surname.join(' ') } : {}), ...(phone ? { phone } : {}) };
+  const result = await (await post('contact/sync', { contact })).json();
+  const id = Number(result.contact?.id);
+  if (!Number.isSafeInteger(id) || id < 1) throw new Error('ActiveCampaign returned no contact ID');
+
+  await post('notes', { note: {
+    relid: id,
+    reltype: 'Subscriber',
+    note: ['Website enquiry', 'Form: ' + kind, 'Page: https://wepaintsiding.com' + source, '', ...lines].join('\n'),
+  } });
+}
+
 export async function POST(request) {
   if (request.headers.get('sec-fetch-site') === 'cross-site') return reject('Invalid request.', 403);
   if (!request.headers.get('content-type')?.startsWith('multipart/form-data;')) return reject('Invalid form format.');
@@ -127,6 +162,15 @@ export async function POST(request) {
   } catch (error) {
     console.error('Enquiry storage failed', error.code || error.name);
     return reject(unavailable, 503);
+  }
+  try {
+    await sendToActiveCampaign({
+      email, kind, source, lines,
+      name: String(data.get(uniform || kind !== 'vinyl' ? 'Full Name' : 'Full name')).trim(),
+      phone: String(data.get('Phone Number') || data.get('Phone') || '').trim(),
+    });
+  } catch (error) {
+    console.warn('ActiveCampaign enquiry sync failed', error.name === 'Error' ? error.message : error.name);
   }
   if (!SMTP_HOST || !SMTP_USER || !SMTP_PASSWORD || !ENQUIRY_TO_EMAIL || !['465', '587'].includes(SMTP_PORT)) {
     return Response.json({ ok: true });
