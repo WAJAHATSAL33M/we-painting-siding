@@ -76,15 +76,33 @@ async function sendToActiveCampaign({ email, name, phone, kind, source, lines })
 
   const [firstName, ...surname] = name.split(/\s+/);
   const contact = { email, firstName, ...(surname.length ? { lastName: surname.join(' ') } : {}), ...(phone ? { phone } : {}) };
-  const result = await (await post('contact/sync', { contact })).json();
+  const synced = await post('contact/sync', { contact });
+  const result = await synced.json();
   const id = Number(result.contact?.id);
   if (!Number.isSafeInteger(id) || id < 1) throw new Error('ActiveCampaign returned no contact ID');
 
-  await post('notes', { note: {
+  const note = post('notes', { note: {
     relid: id,
     reltype: 'Subscriber',
     note: ['Website enquiry', 'Form: ' + kind, 'Page: https://wepaintsiding.com' + source, '', ...lines].join('\n'),
   } });
+
+  if (synced.status !== 201) {
+    await note;
+    return;
+  }
+
+  const enroll = async () => {
+    // Apply the tag first so list-triggered automations can see it.
+    try {
+      await post('contacts/' + id + '/tags', { tagIds: [5] });
+    } finally {
+      await post('contactLists', { contactList: { contact: id, list: 3, status: 1 } });
+    }
+  };
+  const results = await Promise.allSettled([note, enroll()]);
+  const failures = results.filter(result => result.status === 'rejected');
+  if (failures.length) throw new Error(failures.map(result => result.reason.message).join('; '));
 }
 
 export async function POST(request) {
