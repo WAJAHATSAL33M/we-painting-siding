@@ -49,6 +49,12 @@ export default function QuoteForm({ kind, id, heading = 'Request a Free Quote', 
     <label>Additional details <span>(optional)</span>
       <textarea name="Additional Details" rows={4} maxLength={quoteFields['Additional Details']}/>
     </label>
+    <fieldset className="wps-quote-consent">
+      <legend>Marketing updates (optional)</legend>
+      <label><input type="checkbox" name="emailMarketingConsent" value="yes"/> Email me offers and updates from We Paint Siding.</label>
+      <label><input type="checkbox" name="smsMarketingConsent" value="yes"/> Text me offers and updates from We Paint Siding.</label>
+      <small>You can withdraw consent at any time. <a href="/contact">Contact We Paint Siding</a> or read our <a href="/privacy-policy">privacy policy</a>.</small>
+    </fieldset>
     <input type="hidden" name="formVersion" value="quote-v2"/>
     <input type="text" name="website" hidden tabIndex={-1} autoComplete="off"/>
     {error && <p className="wps-quote-error" role="alert">{error}</p>}

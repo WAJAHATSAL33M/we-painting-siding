@@ -183,3 +183,50 @@ main:not(.wps-main, .wps-login) h5 { font-size: var(--section-h5-size) !importan
   overflow-wrap: anywhere;
   line-height: 1.3;
 }
+
+/* About and project introductions use the service-page split hero. */
+body .ra-about .ra-hero,
+body .project-site .project-intro { background: #edf5fb; padding-block: clamp(20px, 3vw, 44px); }
+body .ra-about .ra-hero-grid,
+body .project-site .project-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  align-items: stretch;
+  gap: 0;
+}
+body .ra-about .ra-hero-grid,
+body .project-site .project-hero { border-radius: 8px; overflow: hidden; background: var(--ah-navy); }
+body .ra-about .ra-hero-grid { padding: 0; }
+body .project-site .project-hero { width: calc(100% - 2 * var(--ah-gutter)); max-width: calc(1760px - 2 * var(--ah-gutter)); padding: 0; }
+body .ra-about .ra-hero-copy,
+body .project-site .project-hero > div {
+  align-self: center;
+  justify-self: stretch;
+  width: auto;
+  padding: clamp(24px, 4vw, 58px);
+  color: #fff;
+}
+body .ra-about .ra-hero h1,
+body .project-site .project-hero h1 { color: #fff; font-size: clamp(30px, 4vw, 56px); line-height: 1.12; }
+body .project-site .project-hero :is(nav, p, .ah-text-link) { color: #e4f1f8; }
+body .ra-about .ra-hero-media,
+body .project-site .project-hero figure { width: 100%; margin: 0; justify-self: stretch; }
+body .ra-about .ra-hero-media img,
+body .project-site .project-hero figure img {
+  width: 100%;
+  height: 100%;
+  min-height: 300px;
+  border-radius: 0;
+  object-fit: cover;
+}
+body .ra-about .ra-hero-media { border: 0; border-radius: 0; box-shadow: none; }
+body .ra-about .ra-hero-media img { max-height: 540px; object-position: center bottom; }
+body .project-site .project-hero figure { display: grid; grid-template-rows: minmax(0, 1fr) auto; }
+body .project-site .project-hero figcaption { color: #e4f1f8; padding: 8px 14px; }
+
+@media (max-width: 767px) {
+  body .ra-about .ra-hero-grid,
+  body .project-site .project-hero { grid-template-columns: minmax(0, 1fr); }
+  body .ra-about .ra-hero-media img,
+  body .project-site .project-hero figure img { height: clamp(220px, 55vw, 380px); min-height: 0; }
+}

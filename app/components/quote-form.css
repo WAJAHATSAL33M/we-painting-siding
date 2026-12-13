@@ -17,7 +17,7 @@
 .wps-quote-wide { grid-column: 1 / -1; }
 .wps-quote label { display: block; min-width: 0; font-weight: 600; }
 .wps-quote label span, .wps-quote small { color: #4d697d; font-weight: 400; }
-.wps-quote :is(input:not([type=radio]), select, textarea) {
+.wps-quote :is(input:not([type=radio], [type=checkbox]), select, textarea) {
   box-sizing: border-box; display: block; width: 100%; min-height: 45px; margin-top: 5px;
   border: 1px solid #b8ccdc; border-radius: 6px; padding: 8px 10px;
   background: #fff; color: #10324c; font: 16px/1.4 Poppins, Arial, sans-serif;
@@ -34,3 +34,7 @@
 .wps-quote .ah-button { width: 100%; justify-content: center; margin-top: 16px; cursor: pointer; }
 .wps-quote .ah-button:disabled { cursor: wait; opacity: .7; }
 @media (max-width: 620px) { .wps-quote-grid { grid-template-columns: 1fr; } }
+
+.wps-quote .wps-quote-consent label { display: flex; align-items: flex-start; gap: 9px; padding-block: 6px; font-weight: 400; }
+.wps-quote-consent input { flex: none; margin: 4px 0 0; accent-color: #0766aa; }
+.wps-quote-consent a { color: #0865a6; text-decoration: underline; }

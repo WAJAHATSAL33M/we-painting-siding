@@ -53,7 +53,7 @@ function photoExtension(buffer) {
 }
 
 
-async function sendToActiveCampaign({ email, name, phone, kind, source, lines }) {
+async function sendToActiveCampaign({ email, name, phone, kind, source, lines, emailMarketingConsent }) {
   const { ACTIVECAMPAIGN_API_URL, ACTIVECAMPAIGN_API_KEY } = process.env;
   if (!ACTIVECAMPAIGN_API_URL || !ACTIVECAMPAIGN_API_KEY) return;
 
@@ -97,7 +97,7 @@ async function sendToActiveCampaign({ email, name, phone, kind, source, lines })
     try {
       await post('contacts/' + id + '/tags', { tagIds: [5] });
     } finally {
-      await post('contactLists', { contactList: { contact: id, list: 3, status: 1 } });
+      if (emailMarketingConsent) await post('contactLists', { contactList: { contact: id, list: 3, status: 1 } });
     }
   };
   const results = await Promise.allSettled([note, enroll()]);
@@ -158,6 +158,16 @@ export async function POST(request) {
     lines.push(field + ': ' + values.map(value => value.trim()).join(', '));
   }
 
+  const consentFields = ['emailMarketingConsent', 'smsMarketingConsent'];
+  const consent = consentFields.map(field => data.getAll(field));
+  if (consent.some(values => values.length > 1 || values.some(value => value !== 'yes'))) {
+    return reject('Invalid marketing preferences.');
+  }
+  const [emailMarketingConsent, smsMarketingConsent] = consent.map(values => values.length === 1);
+  lines.push('Marketing email consent: ' + (emailMarketingConsent ? 'Yes' : 'No'));
+  lines.push('Marketing SMS consent: ' + (smsMarketingConsent ? 'Yes' : 'No'));
+  lines.push('Marketing consent form: v1; recorded at ' + new Date(now).toISOString());
+
   const photos = data.getAll('photos');
   if ((kind === 'home' && photos.length) || photos.length > maxPhotos ||
       photos.some(photo => typeof photo === 'string' || !photo.size || photo.size > maxPhotoBytes) ||
@@ -183,7 +193,7 @@ export async function POST(request) {
   }
   try {
     await sendToActiveCampaign({
-      email, kind, source, lines,
+      email, kind, source, lines, emailMarketingConsent,
       name: String(data.get(uniform || kind !== 'vinyl' ? 'Full Name' : 'Full name')).trim(),
       phone: String(data.get('Phone Number') || data.get('Phone') || '').trim(),
     });
