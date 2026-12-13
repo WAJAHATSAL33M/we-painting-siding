@@ -51,6 +51,7 @@ export default async function BlogPost({ params }) {
                   className="wps-article-cover"
                   src={post.image}
                   alt={post.alt}
+                  title={post.title}
                   width="1536"
                   height="1024"
                   fetchPriority="high"

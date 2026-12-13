@@ -31,7 +31,7 @@ export function ProjectGallery({ projects }) {
       </div>
       <p className="project-result" role="status">{filtered.length ? 'Showing ' + Math.min(filtered.length, limit) + ' of ' + filtered.length + ' photos' : 'No photos match these filters.'}</p>
       <div className="project-grid">{filtered.slice(0, limit).map(photo => <article key={photo.id}>
-        <a href={photo.src} aria-label={'View full photo of ' + photo.title}><ProjectPhoto photo={photo} alt={photo.title}/></a>
+        <a href={photo.src} aria-label={'View full photo of ' + photo.title}><ProjectPhoto photo={photo} alt={photo.alt||photo.title} title={photo.imageTitle||photo.title}/></a>
         <div className="project-card-copy"><h3>{photo.title}</h3><p>{[photo.category, photo.location].filter(Boolean).join(' · ')}</p></div>
       </article>)}</div>
       {filtered.length > limit && <button className="ah-button project-more" type="button" onClick={() => setLimit(current => current + pageSize)}>Show more project photos</button>}

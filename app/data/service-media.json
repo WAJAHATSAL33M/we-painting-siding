@@ -2,69 +2,84 @@
   "/exterior-painting/aluminum-painting": {
     "hero": {
       "src": "/images/subservices/aluminum-painting/hero.webp",
-      "alt": "Illustrative aluminum siding painting finish"
+      "alt": "Freshly painted aluminum siding on a detached home in Ontario",
+      "title": "Freshly painted aluminum siding on a detached home in Ontario"
     },
     "overview": {
       "src": "/images/subservices/aluminum-painting/detail.webp",
-      "alt": "Surface detail for aluminum siding painting"
+      "alt": "Surface detail for aluminum siding painting in Ontario",
+      "title": "Surface detail for aluminum siding painting in Ontario"
     },
     "related": {
       "/siding-painting": {
         "src": "/images/subservices/siding-painting/hero.webp",
-        "alt": "Illustrative siding painting finish"
+        "alt": "Freshly painted siding on a house exterior in Ontario",
+        "title": "Freshly painted siding on a house exterior in Ontario"
       },
       "/exterior-painting/vinyl-siding-painting": {
         "src": "/images/subservices/vinyl-siding-painting/hero.webp",
-        "alt": "Illustrative vinyl siding painting finish"
+        "alt": "Chalk test on aluminum siding in Ontario",
+        "title": "Chalk test on aluminum siding in Ontario"
       },
       "/exterior-painting/wood-siding-painting": {
         "src": "/images/subservices/wood-siding-painting/hero.webp",
-        "alt": "Illustrative wood siding painting finish"
+        "alt": "Freshly painted wood siding on a house exterior in Ontario",
+        "title": "Freshly painted wood siding on a house exterior in Ontario"
       }
     },
     "process": {
       "src": "/images/approved-home/painter.webp",
-      "alt": "Painter preparing and finishing exterior surfaces"
+      "alt": "Painter preparing and finishing exterior surfaces in Ontario",
+      "title": "Painter preparing and finishing exterior surfaces in Ontario"
     },
     "scope": [
       {
         "src": "/images/company/033-grey-house.webp",
-        "alt": "Painted aluminum siding project"
+        "alt": "Grey siding with white trim on a home exterior in Ontario",
+        "title": "Grey siding and white trim painting in Ontario"
       },
       {
         "src": "/images/company/034-masking-preparation-painting-contractor-exterior.webp",
-        "alt": "Painting preparation and application"
+        "alt": "Aluminum siding preparation and masking in Ontario",
+        "title": "Aluminum siding preparation and masking in Ontario"
       },
       {
         "src": "/images/approved-home/detail.webp",
-        "alt": "Illustrative painting finish and surface detail"
+        "alt": "Painting finish and surface detail in Ontario",
+        "title": "Painting finish and surface detail in Ontario"
       },
       {
         "src": "/images/company/035-stunning-house-with-fresh-white-siding.webp",
-        "alt": "Painted aluminum siding project"
+        "alt": "White aluminum siding on a home exterior in Ontario",
+        "title": "White aluminum siding painting in Ontario"
       }
     ],
     "gallery": [
       {
         "src": "/images/company/031-after-house-painting-burlington-exterior.webp",
-        "alt": "Painted aluminum siding project"
+        "alt": "Aluminum siding repaint on a home exterior in Burlington, Ontario",
+        "title": "Aluminum siding repaint in Burlington, Ontario"
       },
       {
         "src": "/images/company/025-img-5523.webp",
-        "alt": "Painted aluminum siding project"
+        "alt": "Neutral siding with dark accents on a home exterior in Ontario",
+        "title": "Neutral siding with dark accents in Ontario"
       },
       {
         "src": "/images/company/030-img-9245s.webp",
-        "alt": "Painted aluminum siding project"
+        "alt": "Painted aluminum siding project in Ontario",
+        "title": "Painted aluminum siding project in Ontario"
       }
     ],
     "area": {
       "src": "/images/company/203-img-9942.webp",
-      "alt": "Painting preparation and application"
+      "alt": "Painting preparation and application on a home exterior in Ontario",
+      "title": "Painting preparation and application on a home exterior in Ontario"
     },
     "quote": {
       "src": "/images/exterior/house.webp",
-      "alt": "Illustrative exterior finish and coordinated property details"
+      "alt": "Freshly painted exterior of an Ontario home",
+      "title": "Exterior house painting in Ontario — We Paint Siding"
     }
   },
   "/siding-painting": {
@@ -75,66 +90,74 @@
     },
     "overview": {
       "src": "/images/subservices/siding-painting/detail.webp",
-      "alt": "Surface detail for siding painting"
+      "alt": "Surface detail for siding painting in Ontario",
+      "title": "Surface detail for siding painting in Ontario"
     },
     "related": {
       "/exterior-painting/aluminum-painting": {
         "src": "/images/subservices/aluminum-painting/hero.webp",
-        "alt": "Illustrative aluminum siding painting finish"
+        "alt": "Freshly painted aluminum siding on a house exterior in Ontario",
+        "title": "Freshly painted aluminum siding on a house exterior in Ontario"
       },
       "/exterior-painting/vinyl-siding-painting": {
         "src": "/images/subservices/vinyl-siding-painting/hero.webp",
-        "alt": "Illustrative vinyl siding painting finish"
+        "alt": "Freshly painted vinyl siding on a house exterior in Ontario",
+        "title": "Freshly painted vinyl siding on a house exterior in Ontario"
       },
       "/exterior-painting/wood-siding-painting": {
         "src": "/images/subservices/wood-siding-painting/hero.webp",
-        "alt": "Illustrative wood siding painting finish"
+        "alt": "Freshly painted wood siding on a house exterior in Ontario",
+        "title": "Freshly painted wood siding on a house exterior in Ontario"
       }
     },
     "process": {
       "src": "/images/approved-home/painter.webp",
-      "alt": "Painter preparing and finishing exterior surfaces"
+      "alt": "Painter preparing and finishing exterior surfaces in Ontario",
+      "title": "Painter preparing and finishing exterior surfaces in Ontario"
     },
     "scope": [
       {
         "src": "/images/company/162-after-exterior-siding-painting.webp",
-        "alt": "Painted vinyl siding project",
+        "alt": "Painted vinyl siding on a house exterior in Ontario",
         "title": "Painted vinyl siding on a house exterior in Ontario"
       },
       {
         "src": "/images/company/071-masking-exterior-house-spray-painter.webp",
-        "alt": "Painting preparation and application"
+        "alt": "Masking and preparation before spray painting a house exterior in Ontario",
+        "title": "Masking and preparation before spray painting a house exterior in Ontario"
       },
       {
         "src": "/images/approved-home/detail.webp",
-        "alt": "Illustrative painting finish and surface detail"
+        "alt": "Painting finish and surface detail in Ontario",
+        "title": "Painting finish and surface detail in Ontario"
       },
       {
         "src": "/images/company/165-house-rear-spray-painted-grey-1024x768-1.webp",
-        "alt": "Painted vinyl siding project",
+        "alt": "Painted grey siding on the rear of a house in Ontario",
         "title": "Painted grey siding on the rear of a house in Ontario"
       }
     ],
     "gallery": [
       {
         "src": "/images/company/166-large-exterior-painting-siding-st-catharines.webp",
-        "alt": "Painted vinyl siding project",
-        "title": "Painted vinyl siding on a house in St. Catharines Ontario"
+        "alt": "Siding and window trim painting on a home exterior in St. Catharines, Ontario",
+        "title": "Siding and window trim painting in St. Catharines, Ontario"
       },
       {
         "src": "/images/company/167-side-house-vinyl-siding-exterior.webp",
-        "alt": "Painted vinyl siding project",
+        "alt": "Painted vinyl siding on the side of a two-storey home in Ontario",
         "title": "Painted vinyl siding on a two-storey home in Ontario"
       },
       {
         "src": "/images/company/168-vinyl-siding-olive-coloured-exterior-1024x768-1.webp",
-        "alt": "Painted vinyl siding project",
+        "alt": "Olive green painted vinyl siding on a house exterior in Ontario",
         "title": "Olive green painted vinyl siding on a house exterior in Ontario"
       }
     ],
     "area": {
       "src": "/images/company/203-img-9942.webp",
-      "alt": "Painting preparation and application"
+      "alt": "Painting preparation and application on a home exterior in Ontario",
+      "title": "Painting preparation and application on a home exterior in Ontario"
     },
     "quote": {
       "src": "/images/contact/house.webp",
@@ -145,952 +168,1159 @@
   "/exterior-painting/vinyl-siding-painting": {
     "hero": {
       "src": "/images/subservices/vinyl-siding-painting/hero.webp",
-      "alt": "Illustrative vinyl siding painting finish"
+      "alt": "Freshly painted vinyl siding on a house exterior in Ontario",
+      "title": "Freshly painted vinyl siding on a house exterior in Ontario"
     },
     "overview": {
       "src": "/images/subservices/vinyl-siding-painting/detail.webp",
-      "alt": "Surface detail for vinyl siding painting"
+      "alt": "Surface detail for vinyl siding painting in Ontario",
+      "title": "Surface detail for vinyl siding painting in Ontario"
     },
     "related": {
       "/exterior-painting/aluminum-painting": {
         "src": "/images/subservices/aluminum-painting/hero.webp",
-        "alt": "Illustrative aluminum siding painting finish"
+        "alt": "Freshly painted aluminum siding on a house exterior in Ontario",
+        "title": "Freshly painted aluminum siding on a house exterior in Ontario"
       },
       "/siding-painting": {
         "src": "/images/subservices/siding-painting/hero.webp",
-        "alt": "Illustrative siding painting finish"
+        "alt": "Freshly painted siding on a house exterior in Ontario",
+        "title": "Freshly painted siding on a house exterior in Ontario"
       },
       "/exterior-painting/wood-siding-painting": {
         "src": "/images/subservices/wood-siding-painting/hero.webp",
-        "alt": "Illustrative wood siding painting finish"
+        "alt": "Freshly painted wood siding on a house exterior in Ontario",
+        "title": "Freshly painted wood siding on a house exterior in Ontario"
       }
     },
     "process": {
       "src": "/images/approved-home/painter.webp",
-      "alt": "Painter preparing and finishing exterior surfaces"
+      "alt": "Painter preparing and finishing exterior surfaces in Ontario",
+      "title": "Painter preparing and finishing exterior surfaces in Ontario"
     },
     "scope": [
       {
         "src": "/images/subservice-reference/surface-assessment.webp",
-        "alt": "Illustrative painting finish and surface detail"
+        "alt": "Painting finish and surface detail in Ontario",
+        "title": "Painting finish and surface detail in Ontario"
       },
       {
         "src": "/images/company/071-masking-exterior-house-spray-painter.webp",
-        "alt": "Painting preparation and application"
+        "alt": "Masking and preparation before spray painting a house exterior in Ontario",
+        "title": "Masking and preparation before spray painting a house exterior in Ontario"
       },
       {
         "src": "/images/approved-home/detail.webp",
-        "alt": "Illustrative painting finish and surface detail"
+        "alt": "Painting finish and surface detail in Ontario",
+        "title": "Painting finish and surface detail in Ontario"
       },
       {
         "src": "/images/company/072-white-eavestrough-soffits-spray-painter.webp",
-        "alt": "Fresh white soffit and eavestrough finishing detail"
+        "alt": "White soffits and fascia in Ontario — completed painting project",
+        "title": "White soffits and fascia in Ontario — We Paint Siding project"
       }
     ],
     "gallery": [
       {
         "src": "/images/approved-home/slate-house.webp",
-        "alt": "Slate-coloured siding with coordinated white trim"
+        "alt": "Coordinated navy exterior siding and white trim in Ontario",
+        "title": "Coordinated navy exterior siding and white trim in Ontario"
       },
       {
         "src": "/images/company/140-img-5402.webp",
-        "alt": "Painted vinyl siding project"
+        "alt": "Blue vinyl siding in Ontario — completed painting project",
+        "title": "Blue vinyl siding in Ontario — We Paint Siding project"
       },
       {
         "src": "/images/company/148-img-5851.webp",
-        "alt": "Painted vinyl siding project"
+        "alt": "Painted vinyl siding project in Ontario",
+        "title": "Painted vinyl siding project in Ontario"
       }
     ],
     "area": {
       "src": "/images/company/128-img-0545.webp",
-      "alt": "Painted vinyl siding project"
+      "alt": "Charcoal siding on a home exterior in Ontario",
+      "title": "Charcoal siding painting in Ontario"
     },
     "quote": {
       "src": "/images/locations/exterior.webp",
-      "alt": "Illustrative exterior finish and coordinated property details"
+      "alt": "Coordinated grey siding and bright white exterior trim in Ontario",
+      "title": "Coordinated grey siding and bright white exterior trim in Ontario"
     }
   },
   "/exterior-painting/brick-painting": {
     "hero": {
       "src": "/images/subservices/brick-painting/hero.webp",
-      "alt": "Illustrative brick painting finish"
+      "alt": "Freshly painted brick house in Ontario",
+      "title": "Freshly painted brick house in Ontario"
     },
     "overview": {
       "src": "/images/subservices/brick-painting/detail.webp",
-      "alt": "Surface detail for brick painting"
+      "alt": "Surface detail for brick painting in Ontario",
+      "title": "Surface detail for brick painting in Ontario"
     },
     "related": {
       "/exterior-painting/exterior-stucco-painting": {
         "src": "/images/subservices/exterior-stucco-painting/hero.webp",
-        "alt": "Illustrative exterior stucco painting finish"
+        "alt": "Freshly painted stucco exterior on a home in Ontario",
+        "title": "Freshly painted stucco exterior on a home in Ontario"
       },
       "/exterior-painting/commercial-painting": {
         "src": "/images/subservices/commercial-painting/hero.webp",
-        "alt": "Illustrative commercial exterior painting finish"
+        "alt": "Freshly painted commercial building exterior in Ontario",
+        "title": "Commercial exterior painting in Ontario — We Paint Siding"
       },
       "/exterior-painting/spray-painting": {
         "src": "/images/subservices/spray-painting/hero.webp",
-        "alt": "Illustrative exterior spray painting finish"
+        "alt": "Exterior spray painting finish in Ontario",
+        "title": "Exterior spray painting finish in Ontario"
       }
     },
     "process": {
       "src": "/images/approved-home/painter.webp",
-      "alt": "Painter preparing and finishing exterior surfaces"
+      "alt": "Painter preparing and finishing exterior surfaces in Ontario",
+      "title": "Painter preparing and finishing exterior surfaces in Ontario"
     },
     "scope": [
       {
         "src": "/images/company/051-huge-house-after-brick-painting.webp",
-        "alt": "Painted brick painting project"
+        "alt": "Dark painted brick exterior in Ontario — completed painting project",
+        "title": "Dark painted brick exterior in Ontario — We Paint Siding project"
       },
       {
         "src": "/images/company/040-img-1144.webp",
-        "alt": "Painting preparation and application"
+        "alt": "Brick painting preparation and masking in Ontario",
+        "title": "Brick painting preparation and masking in Ontario"
       },
       {
         "src": "/images/approved-home/detail.webp",
-        "alt": "Illustrative painting finish and surface detail"
+        "alt": "Painting finish and surface detail in Ontario",
+        "title": "Painting finish and surface detail in Ontario"
       },
       {
         "src": "/images/company/037-brick-painting.webp",
-        "alt": "Painted brick painting project"
+        "alt": "Painted brick and garage doors in Ontario — completed painting project",
+        "title": "Painted brick and garage doors in Ontario — We Paint Siding project"
       }
     ],
     "gallery": [
       {
         "src": "/images/company/052-painted-grey-brick-black-trim.webp",
-        "alt": "Painted brick painting project"
+        "alt": "Painted brick painting project in Ontario",
+        "title": "Painted brick painting project in Ontario"
       },
       {
         "src": "/images/company/045-img-2441-1.webp",
-        "alt": "Painted brick painting project"
+        "alt": "White masonry finish in Ontario — completed painting project",
+        "title": "White masonry finish in Ontario — We Paint Siding project"
       },
       {
         "src": "/images/company/046-img-6425.webp",
-        "alt": "Painted brick painting project"
+        "alt": "Light painted brick with dark trim in Ontario — completed painting project",
+        "title": "Light painted brick with dark trim in Ontario — We Paint Siding project"
       }
     ],
     "area": {
       "src": "/images/company/041-img-1148.webp",
-      "alt": "Painting preparation and application"
+      "alt": "Painting preparation and application on a home exterior in Ontario",
+      "title": "Painting preparation and application on a home exterior in Ontario"
     },
     "quote": {
       "src": "/images/approved-home/brick.webp",
-      "alt": "Illustrative exterior finish and coordinated property details"
+      "alt": "Freshly painted brick house in Ontario",
+      "title": "Freshly painted brick house in Ontario"
     }
   },
   "/exterior-painting/exterior-stucco-painting": {
     "hero": {
       "src": "/images/subservices/exterior-stucco-painting/hero.webp",
-      "alt": "Illustrative exterior stucco painting finish"
+      "alt": "Freshly painted stucco house in Ontario",
+      "title": "Freshly painted stucco house in Ontario"
     },
     "overview": {
       "src": "/images/subservices/exterior-stucco-painting/detail.webp",
-      "alt": "Surface detail for exterior stucco painting"
+      "alt": "Surface detail for exterior stucco painting in Ontario",
+      "title": "Surface detail for exterior stucco painting in Ontario"
     },
     "related": {
       "/exterior-painting/brick-painting": {
         "src": "/images/subservices/brick-painting/hero.webp",
-        "alt": "Illustrative brick painting finish"
+        "alt": "Freshly painted brick exterior on a home in Ontario",
+        "title": "Freshly painted brick exterior on a home in Ontario"
       },
       "/exterior-painting/commercial-painting": {
         "src": "/images/subservices/commercial-painting/hero.webp",
-        "alt": "Illustrative commercial exterior painting finish"
+        "alt": "Freshly painted commercial building exterior in Ontario",
+        "title": "Commercial exterior painting in Ontario — We Paint Siding"
       },
       "/exterior-painting/spray-painting": {
         "src": "/images/subservices/spray-painting/hero.webp",
-        "alt": "Illustrative exterior spray painting finish"
+        "alt": "Exterior spray painting finish in Ontario",
+        "title": "Exterior spray painting finish in Ontario"
       }
     },
     "process": {
       "src": "/images/approved-home/painter.webp",
-      "alt": "Painter preparing and finishing exterior surfaces"
+      "alt": "Painter preparing and finishing exterior surfaces in Ontario",
+      "title": "Painter preparing and finishing exterior surfaces in Ontario"
     },
     "scope": [
       {
         "src": "/images/company/122-after-house-stucco-painting-white.webp",
-        "alt": "Painted stucco painting project"
+        "alt": "Stucco exterior after painting in white in Ontario",
+        "title": "Stucco painting before and after in Ontario"
       },
       {
         "src": "/images/company/071-masking-exterior-house-spray-painter.webp",
-        "alt": "Painting preparation and application"
+        "alt": "Masking and preparation before spray painting a house exterior in Ontario",
+        "title": "Masking and preparation before spray painting a house exterior in Ontario"
       },
       {
         "src": "/images/approved-home/detail.webp",
-        "alt": "Illustrative painting finish and surface detail"
+        "alt": "Painting finish and surface detail in Ontario",
+        "title": "Painting finish and surface detail in Ontario"
       },
       {
         "src": "/images/company/107-img-0983.webp",
-        "alt": "Painted stucco painting project"
+        "alt": "Stucco exterior with white trim in Ontario — completed painting project",
+        "title": "Stucco exterior with white trim in Ontario — We Paint Siding project"
       }
     ],
     "gallery": [
       {
         "src": "/images/company/116-img-5460.webp",
-        "alt": "Painted stucco painting project"
+        "alt": "Two-tone stucco and timber details in Ontario — completed painting project",
+        "title": "Two-tone stucco and timber details in Ontario — We Paint Siding project"
       },
       {
         "src": "/images/company/118-img-5692.webp",
-        "alt": "Painted stucco painting project"
+        "alt": "Stucco bungalow exterior in Ontario — completed painting project",
+        "title": "Stucco bungalow exterior in Ontario — We Paint Siding project"
       },
       {
         "src": "/images/company/120-img-9037.webp",
-        "alt": "Painted stucco painting project"
+        "alt": "Painted stucco painting project in Ontario",
+        "title": "Painted stucco painting project in Ontario"
       }
     ],
     "area": {
       "src": "/images/company/203-img-9942.webp",
-      "alt": "Painting preparation and application"
+      "alt": "Painting preparation and application on a home exterior in Ontario",
+      "title": "Painting preparation and application on a home exterior in Ontario"
     },
     "quote": {
       "src": "/images/v2/brick.webp",
-      "alt": "Illustrative exterior finish and coordinated property details"
+      "alt": "Finished exterior brick painting surface and architectural details in Ontario",
+      "title": "Finished exterior brick painting surface and architectural details in Ontario"
     }
   },
   "/exterior-painting/wood-siding-painting": {
     "hero": {
       "src": "/images/subservices/wood-siding-painting/hero.webp",
-      "alt": "Illustrative wood siding painting finish"
+      "alt": "Freshly painted wood siding on a detached home in Ontario",
+      "title": "Freshly painted wood siding on a detached home in Ontario"
     },
     "overview": {
       "src": "/images/subservices/wood-siding-painting/detail.webp",
-      "alt": "Surface detail for wood siding painting"
+      "alt": "Surface detail for wood siding painting in Ontario",
+      "title": "Surface detail for wood siding painting in Ontario"
     },
     "related": {
       "/exterior-painting/aluminum-painting": {
         "src": "/images/subservices/aluminum-painting/hero.webp",
-        "alt": "Illustrative aluminum siding painting finish"
+        "alt": "Freshly painted aluminum siding on a house exterior in Ontario",
+        "title": "Freshly painted aluminum siding on a house exterior in Ontario"
       },
       "/siding-painting": {
         "src": "/images/subservices/siding-painting/hero.webp",
-        "alt": "Illustrative siding painting finish"
+        "alt": "Freshly painted siding on a house exterior in Ontario",
+        "title": "Freshly painted siding on a house exterior in Ontario"
       },
       "/exterior-painting/vinyl-siding-painting": {
         "src": "/images/subservices/vinyl-siding-painting/hero.webp",
-        "alt": "Illustrative vinyl siding painting finish"
+        "alt": "Freshly painted vinyl siding on a house exterior in Ontario",
+        "title": "Freshly painted vinyl siding on a house exterior in Ontario"
       }
     },
     "process": {
       "src": "/images/approved-home/painter.webp",
-      "alt": "Painter preparing and finishing exterior surfaces"
+      "alt": "Painter preparing and finishing exterior surfaces in Ontario",
+      "title": "Painter preparing and finishing exterior surfaces in Ontario"
     },
     "scope": [
       {
         "src": "/images/company/214-img-4819.webp",
-        "alt": "Painted wood siding project"
+        "alt": "Painted wood siding project in Ontario",
+        "title": "Painted wood siding project in Ontario"
       },
       {
         "src": "/images/company/211-back-brushing.webp",
-        "alt": "Painting preparation and application"
+        "alt": "Painting preparation and application on a home exterior in Ontario",
+        "title": "Painting preparation and application on a home exterior in Ontario"
       },
       {
         "src": "/images/approved-home/detail.webp",
-        "alt": "Illustrative painting finish and surface detail"
+        "alt": "Painting finish and surface detail in Ontario",
+        "title": "Painting finish and surface detail in Ontario"
       },
       {
         "src": "/images/company/216-img-4820.webp",
-        "alt": "Painted wood siding project"
+        "alt": "Painted wood siding project in Ontario",
+        "title": "Painted wood siding project in Ontario"
       }
     ],
     "gallery": [
       {
         "src": "/images/company/225-img-9337.webp",
-        "alt": "Painted wood siding project"
+        "alt": "Timber siding and porch trim in Ontario — completed painting project",
+        "title": "Timber siding and porch trim in Ontario — We Paint Siding project"
       },
       {
         "src": "/images/company/229-blue-garage.webp",
-        "alt": "Painted wood siding project"
+        "alt": "Blue wood-sided garage in Ontario — completed painting project",
+        "title": "Blue wood-sided garage in Ontario — We Paint Siding project"
       },
       {
         "src": "/images/company/230-fresh-blue-siding-job-1536x1152-1-768x576.webp",
-        "alt": "Painted wood siding project"
+        "alt": "Blue wood siding with natural deck in Ontario — completed painting project",
+        "title": "Blue wood siding with natural deck in Ontario — We Paint Siding project"
       }
     ],
     "area": {
       "src": "/images/company/218-img-8513.webp",
-      "alt": "Painting preparation and application"
+      "alt": "Painting preparation and application on a home exterior in Ontario",
+      "title": "Painting preparation and application on a home exterior in Ontario"
     },
     "quote": {
       "src": "/images/approved-home/house.webp",
-      "alt": "Illustrative exterior finish and coordinated property details"
+      "alt": "Fresh white siding, dark windows and a natural timber porch on an Ontario home",
+      "title": "Freshly painted white siding on an Ontario home — We Paint Siding"
     }
   },
   "/exterior-painting/eavestrough-fascia-painting": {
     "hero": {
       "src": "/images/subservices/eavestrough-fascia-painting/hero.webp",
-      "alt": "Illustrative eavestrough & fascia painting finish"
+      "alt": "Painted eavestrough, soffit and fascia on a house exterior in Ontario",
+      "title": "Painting eavestrough, soffit and fascia in Ontario"
     },
     "overview": {
       "src": "/images/subservices/eavestrough-fascia-painting/detail.webp",
-      "alt": "Surface detail for eavestrough & fascia painting"
+      "alt": "Close detail of a painted eavestrough and fascia",
+      "title": "Can eavestrough be painted"
     },
     "related": {
       "/siding-painting": {
         "src": "/images/subservices/siding-painting/hero.webp",
-        "alt": "Illustrative siding painting finish"
+        "alt": "Freshly painted siding on a house exterior in Ontario",
+        "title": "Freshly painted siding on a house exterior in Ontario"
       },
       "/exterior-painting/window-painting": {
         "src": "/images/subservices/exterior-window-door-painting/hero.webp",
-        "alt": "Illustrative exterior window & door painting finish"
+        "alt": "Exterior window & door painting finish in Ontario",
+        "title": "Exterior window & door painting finish in Ontario"
       },
       "/exterior-painting/spray-painting": {
         "src": "/images/subservices/spray-painting/hero.webp",
-        "alt": "Illustrative exterior spray painting finish"
+        "alt": "Exterior spray painting finish in Ontario",
+        "title": "Exterior spray painting finish in Ontario"
       }
     },
     "process": {
       "src": "/images/approved-home/painter.webp",
-      "alt": "Painter preparing and finishing exterior surfaces"
+      "alt": "Painter preparing and finishing exterior surfaces in Ontario",
+      "title": "Painter preparing and finishing exterior surfaces in Ontario"
     },
     "scope": [
       {
         "src": "/images/company/072-white-eavestrough-soffits-spray-painter.webp",
-        "alt": "Painted eavestrough, soffit, and fascia project"
+        "alt": "White soffits and fascia in Ontario — completed painting project",
+        "title": "White soffits and fascia in Ontario — We Paint Siding project"
       },
       {
         "src": "/images/company/071-masking-exterior-house-spray-painter.webp",
-        "alt": "Painting preparation and application"
+        "alt": "Masking and preparation before spray painting a house exterior in Ontario",
+        "title": "Masking and preparation before spray painting a house exterior in Ontario"
       },
       {
         "src": "/images/approved-home/detail.webp",
-        "alt": "Illustrative painting finish and surface detail"
+        "alt": "Painting finish and surface detail in Ontario",
+        "title": "Painting finish and surface detail in Ontario"
       },
       {
         "src": "/images/company/069-screenshot-at-dec-21-18-17-11.webp",
-        "alt": "Painted eavestrough, soffit, and fascia project"
+        "alt": "Painted eavestrough, soffit, and fascia project in Ontario",
+        "title": "Painted eavestrough, soffit, and fascia project in Ontario"
       }
     ],
     "gallery": [
       {
         "src": "/images/company/070-eavestroughs-spray-painting-black-oakville-1024x768-1-scaled.webp",
-        "alt": "Painted eavestrough, soffit, and fascia project"
+        "alt": "Black painted eavestroughs, soffit and fascia on a house exterior",
+        "title": "Painting aluminum eavestroughs black"
       },
       {
         "src": "/images/company/208-eaves-soffits-windows-painted-hamilton.webp",
-        "alt": "Painted window and door project"
+        "alt": "Painted eaves, soffits and windows on a house exterior",
+        "title": "Painting soffit and fascia"
       },
       {
         "src": "/images/company/196-img-5430.webp",
-        "alt": "Painted window and door project"
+        "alt": "Painted soffit and fascia on a house exterior in Ontario",
+        "title": "Soffit and fascia painting near me"
       }
     ],
     "area": {
       "src": "/images/company/203-img-9942.webp",
-      "alt": "Painting preparation and application"
+      "alt": "Painting preparation and application on a home exterior in Ontario",
+      "title": "Painting preparation and application on a home exterior in Ontario"
     },
     "quote": {
       "src": "/images/approved-home/slate-house.webp",
-      "alt": "Illustrative exterior finish and coordinated property details"
+      "alt": "Coordinated navy exterior siding and white trim in Ontario",
+      "title": "Coordinated navy exterior siding and white trim in Ontario"
     }
   },
   "/exterior-painting/window-painting": {
     "hero": {
       "src": "/images/subservices/window-painting/hero.webp",
-      "alt": "Illustrative charcoal exterior window frames on a pale masonry house",
+      "alt": "Freshly painted charcoal exterior window frames on a pale masonry house in Ontario",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "title": "Freshly painted charcoal exterior window frames on a pale masonry house in Ontario"
     },
     "overview": {
       "src": "/images/subservices/window-painting/detail.webp",
-      "alt": "Illustrative brush application to a masked exterior timber window frame",
+      "alt": "Brush application to a masked exterior timber window frame in Ontario",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "title": "Brush application to a masked exterior timber window frame in Ontario"
     },
     "related": {
       "/siding-painting": {
         "src": "/images/subservices/siding-painting/hero.webp",
-        "alt": "Illustrative siding painting finish"
+        "alt": "Freshly painted siding on a house exterior in Ontario",
+        "title": "Freshly painted siding on a house exterior in Ontario"
       },
       "/exterior-painting/eavestrough-fascia-painting": {
         "src": "/images/subservices/eavestrough-fascia-painting/hero.webp",
-        "alt": "Illustrative eavestrough & fascia painting finish"
+        "alt": "Freshly painted eavestrough, fascia and soffit on a home in Ontario",
+        "title": "Freshly painted eavestrough, fascia and soffit on a home in Ontario"
       },
       "/exterior-painting/spray-painting": {
         "src": "/images/subservices/spray-painting/hero.webp",
-        "alt": "Illustrative exterior spray painting finish"
+        "alt": "Exterior spray painting finish in Ontario",
+        "title": "Exterior spray painting finish in Ontario"
       }
     },
     "process": {
       "src": "/images/approved-home/painter.webp",
-      "alt": "Painter preparing and finishing exterior surfaces"
+      "alt": "Painter preparing and finishing exterior surfaces in Ontario",
+      "title": "Painter preparing and finishing exterior surfaces in Ontario"
     },
     "scope": [
       {
         "src": "/images/company/184-img-0229.webp",
-        "alt": "Painted window and door project"
+        "alt": "Painted exterior window project in Ontario",
+        "title": "Painted exterior window project in Ontario"
       },
       {
         "src": "/images/subservices/window-painting/detail.webp",
-        "alt": "Illustrative brush application to a masked exterior timber window frame",
+        "alt": "Brush application to a masked exterior timber window frame in Ontario",
         "width": 1536,
-        "height": 1024
+        "height": 1024,
+        "title": "Brush application to a masked exterior timber window frame in Ontario"
       },
       {
         "src": "/images/approved-home/detail.webp",
-        "alt": "Illustrative painting finish and surface detail"
+        "alt": "Painting finish and surface detail in Ontario",
+        "title": "Painting finish and surface detail in Ontario"
       },
       {
         "src": "/images/company/191-img-0681.webp",
-        "alt": "Painted window and door project"
+        "alt": "Painted exterior preparation and protection in Ontario",
+        "title": "Painted exterior preparation and protection in Ontario"
       }
     ],
     "gallery": [
       {
         "src": "/images/subservices/window-painting/hero.webp",
-        "alt": "Illustrative charcoal exterior window frames on a pale masonry house",
+        "alt": "Freshly painted charcoal exterior window frames on a pale masonry house in Ontario",
         "width": 1536,
-        "height": 1024
+        "height": 1024,
+        "title": "Freshly painted charcoal exterior window frames on a pale masonry house in Ontario"
       },
       {
         "src": "/images/subservices/window-painting/detail.webp",
-        "alt": "Illustrative brush application to a masked exterior timber window frame",
+        "alt": "Brush application to a masked exterior timber window frame in Ontario",
         "width": 1536,
-        "height": 1024
+        "height": 1024,
+        "title": "Brush application to a masked exterior timber window frame in Ontario"
       },
       {
         "src": "/images/company/200-img-6941.webp",
-        "alt": "Painted window and door project"
+        "alt": "Painted exterior door and window project in Ontario",
+        "title": "Painted exterior door and window project in Ontario"
       }
     ],
     "area": {
       "src": "/images/company/209-exterior-vinyl-windows-painted-black.webp",
-      "alt": "Painting preparation and application"
+      "alt": "Black-painted vinyl windows in Ontario — completed painting project",
+      "title": "Black-painted vinyl windows in Ontario — We Paint Siding project"
     },
     "quote": {
       "src": "/images/approved-home/door.webp",
-      "alt": "Illustrative exterior finish and coordinated property details"
+      "alt": "Welcoming porch with fresh painted doors and trim in Ontario",
+      "title": "Welcoming porch with fresh painted doors and trim in Ontario"
     }
   },
   "/exterior-painting/commercial-painting": {
     "hero": {
       "src": "/images/subservices/commercial-painting/hero.webp",
-      "alt": "Illustrative commercial exterior painting finish"
+      "alt": "Freshly painted commercial building exterior in Ontario",
+      "title": "Commercial exterior painting in Ontario — We Paint Siding"
     },
     "overview": {
       "src": "/images/subservices/commercial-painting/detail.webp",
-      "alt": "Surface detail for commercial exterior painting"
+      "alt": "Surface detail for commercial exterior painting in Ontario",
+      "title": "Surface detail for commercial exterior painting in Ontario"
     },
     "related": {
       "/exterior-painting/brick-painting": {
         "src": "/images/subservices/brick-painting/hero.webp",
-        "alt": "Illustrative brick painting finish"
+        "alt": "Freshly painted brick exterior on a home in Ontario",
+        "title": "Freshly painted brick exterior on a home in Ontario"
       },
       "/exterior-painting/exterior-stucco-painting": {
         "src": "/images/subservices/exterior-stucco-painting/hero.webp",
-        "alt": "Illustrative exterior stucco painting finish"
+        "alt": "Freshly painted stucco exterior on a home in Ontario",
+        "title": "Freshly painted stucco exterior on a home in Ontario"
       },
       "/exterior-painting/spray-painting": {
         "src": "/images/subservices/spray-painting/hero.webp",
-        "alt": "Illustrative exterior spray painting finish"
+        "alt": "Exterior spray painting finish in Ontario",
+        "title": "Exterior spray painting finish in Ontario"
       }
     },
     "process": {
       "src": "/images/approved-home/painter.webp",
-      "alt": "Painter preparing and finishing exterior surfaces"
+      "alt": "Painter preparing and finishing exterior surfaces in Ontario",
+      "title": "Painter preparing and finishing exterior surfaces in Ontario"
     },
     "scope": [
       {
         "src": "/images/company/066-commercial-painting-inc-georgetown-1536x1152-1.webp",
-        "alt": "Painted commercial painting project"
+        "alt": "Commercial exterior repaint in Georgetown, Ontario — completed painting project",
+        "title": "Commercial exterior repaint in Georgetown, Ontario — We Paint Siding project"
       },
       {
         "src": "/images/company/071-masking-exterior-house-spray-painter.webp",
-        "alt": "Painting preparation and application"
+        "alt": "Masking and preparation before spray painting a house exterior in Ontario",
+        "title": "Masking and preparation before spray painting a house exterior in Ontario"
       },
       {
         "src": "/images/approved-home/detail.webp",
-        "alt": "Illustrative painting finish and surface detail"
+        "alt": "Painting finish and surface detail in Ontario",
+        "title": "Painting finish and surface detail in Ontario"
       },
       {
         "src": "/images/company/064-after-masonry-painting-commercial.webp",
-        "alt": "Painted commercial painting project"
+        "alt": "Commercial masonry repaint in Ontario — completed painting project",
+        "title": "Commercial masonry repaint in Ontario — We Paint Siding project"
       }
     ],
     "gallery": [
       {
         "src": "/images/company/067-spray-paint-painting-mississauga.webp",
-        "alt": "Painted commercial painting project"
+        "alt": "Commercial building spray painting project by We Paint Siding",
+        "title": "Commercial spray painting project — We Paint Siding"
       },
       {
         "src": "/images/company/063-oakville-paint-sprayer-near-me.webp",
-        "alt": "Painted commercial painting project"
+        "alt": "Commercial exterior spray painting project by We Paint Siding",
+        "title": "Commercial exterior spray painting project — We Paint Siding"
       },
       {
         "src": "/images/company/125-commercial-job-4-1536x1024.webp",
-        "alt": "Painted stucco painting project"
+        "alt": "Commercial building painting project by We Paint Siding",
+        "title": "Commercial painting project — We Paint Siding"
       }
     ],
     "area": {
       "src": "/images/company/040-img-1144.webp",
-      "alt": "Painting preparation and application"
+      "alt": "Brick painting preparation and masking in Ontario",
+      "title": "Brick painting preparation and masking in Ontario"
     },
     "quote": {
       "src": "/images/exterior/commercial.webp",
-      "alt": "Illustrative exterior finish and coordinated property details"
+      "alt": "Finished commercial painting surface with coordinated architectural details",
+      "title": "Finished commercial painting on a building exterior"
     }
   },
   "/interior-painting/wall-painting": {
     "hero": {
       "src": "/images/home-v3/interior-overview.webp",
-      "alt": "Illustrative wall painting finish"
+      "alt": "Interior wall painting finish detail in a living room in Ontario",
+      "title": "Interior wall painting finish detail in a living room in Ontario"
     },
     "overview": {
       "src": "/images/home-v3/interior.webp",
-      "alt": "Interior finish detail for wall painting"
+      "alt": "Freshly painted interior with coordinated walls and trim in Ontario",
+      "title": "Freshly painted interior with coordinated walls and trim in Ontario"
     },
     "related": {
       "/interior-painting/ceiling-painting": {
         "src": "/images/interior-reference/ceiling.webp",
-        "alt": "Illustrative ceiling painting finish"
+        "alt": "Smooth white ceiling with crown moulding and recessed lighting in Ontario",
+        "title": "Smooth white ceiling with crown moulding and recessed lighting in Ontario"
       },
       "/interior-painting/trim-painting": {
         "src": "/images/interior-reference/trim.webp",
-        "alt": "Illustrative trim & baseboard painting finish"
+        "alt": "Crisp white baseboards and door casing against a muted wall in Ontario",
+        "title": "Crisp white baseboards and door casing against a muted wall in Ontario"
       },
       "/interior-painting/door-painting": {
         "src": "/images/interior-reference/door.webp",
-        "alt": "Illustrative interior door painting finish"
+        "alt": "Charcoal interior door with freshly painted trim in Ontario",
+        "title": "Charcoal interior door with freshly painted trim in Ontario"
       }
     },
     "process": {
       "src": "/images/interior-reference/painter.webp",
-      "alt": "Painter carefully finishing interior trim with floor protection"
+      "alt": "Painter carefully finishing interior trim with floor protection in Ontario",
+      "title": "Painter carefully finishing interior trim with floor protection in Ontario"
     },
     "scope": [
       {
         "src": "/images/interior-reference/dining.webp",
-        "alt": "Coordinated interior colour inspiration"
+        "alt": "Muted sage dining room walls with white trim in Ontario",
+        "title": "Muted sage dining room walls with white trim in Ontario"
       },
       {
         "src": "/images/subservice-reference/interior-protection.webp",
-        "alt": "Illustrative painting finish and surface detail"
+        "alt": "Painter protecting flooring and furniture before ceiling painting in Ontario",
+        "title": "Painter protecting flooring and furniture before ceiling painting in Ontario"
       },
       {
         "src": "/images/subservice-reference/interior-application.webp",
-        "alt": "Illustrative painting finish and surface detail"
+        "alt": "Painter rolling an interior wall over protected flooring in a basement in Ontario",
+        "title": "Painter rolling an interior wall over protected flooring in a basement in Ontario"
       },
       {
         "src": "/images/about/office.webp",
-        "alt": "Coordinated commercial reception"
+        "alt": "Coordinated commercial reception in Ontario",
+        "title": "Coordinated commercial reception in Ontario"
       }
     ],
     "gallery": [
       {
         "src": "/images/cabinet/builtins.webp",
-        "alt": "Painted built-ins and room trim"
+        "alt": "Painted built-in shelving and room trim below a white ceiling in Ontario",
+        "title": "Painted built-in shelving and room trim below a white ceiling in Ontario"
       },
       {
         "src": "/images/approved-home/living.webp",
-        "alt": "Bright painted living room"
+        "alt": "Freshly painted living room walls, ceiling and trim in Ontario",
+        "title": "Freshly painted living room walls, ceiling and trim in Ontario"
       },
       {
         "src": "/images/v2/living.webp",
-        "alt": "White fireplace and room trim"
+        "alt": "White fireplace and freshly painted room trim in Ontario",
+        "title": "White fireplace and freshly painted room trim in Ontario"
       }
     ],
     "area": {
       "src": "/images/locations/interior.webp",
-      "alt": "Freshly finished interior"
+      "alt": "Freshly finished interior walls with white trim in Ontario",
+      "title": "Freshly finished interior walls with white trim in Ontario"
     },
     "quote": {
       "src": "/images/interior-reference/hallway.webp",
-      "alt": "White doors and trim in a hallway"
+      "alt": "Painted hallway walls and trim in a finished home in Ontario",
+      "title": "Painted hallway walls and trim in a finished home in Ontario"
     }
   },
   "/interior-painting/ceiling-painting": {
     "hero": {
       "src": "/images/interior-reference/ceiling.webp",
-      "alt": "Illustrative ceiling painting finish"
+      "alt": "Smooth white ceiling with crown moulding and recessed lighting in Ontario",
+      "title": "Smooth white ceiling with crown moulding and recessed lighting in Ontario"
     },
     "overview": {
       "src": "/images/interior-reference/hallway.webp",
-      "alt": "Interior finish detail for ceiling painting"
+      "alt": "Painted hallway walls and trim in a finished home in Ontario",
+      "title": "Painted hallway walls and trim in a finished home in Ontario"
     },
     "related": {
       "/interior-painting/wall-painting": {
         "src": "/images/home-v3/interior-overview.webp",
-        "alt": "Illustrative wall painting finish"
+        "alt": "Interior wall painting finish detail in a living room in Ontario",
+        "title": "Interior wall painting finish detail in a living room in Ontario"
       },
       "/interior-painting/trim-painting": {
         "src": "/images/interior-reference/trim.webp",
-        "alt": "Illustrative trim & baseboard painting finish"
+        "alt": "Crisp white baseboards and door casing against a muted wall in Ontario",
+        "title": "Crisp white baseboards and door casing against a muted wall in Ontario"
       },
       "/interior-painting/door-painting": {
         "src": "/images/interior-reference/door.webp",
-        "alt": "Illustrative interior door painting finish"
+        "alt": "Charcoal interior door with freshly painted trim in Ontario",
+        "title": "Charcoal interior door with freshly painted trim in Ontario"
       }
     },
     "process": {
       "src": "/images/interior-reference/painter.webp",
-      "alt": "Painter carefully finishing interior trim with floor protection"
+      "alt": "Painter carefully finishing interior trim with floor protection in Ontario",
+      "title": "Painter carefully finishing interior trim with floor protection in Ontario"
     },
     "scope": [
       {
         "src": "/images/v2/living.webp",
-        "alt": "Coordinated interior colour inspiration"
+        "alt": "Bright living room with a freshly painted white ceiling in Ontario",
+        "title": "Bright living room with a freshly painted white ceiling in Ontario"
       },
       {
         "src": "/images/subservice-reference/interior-protection.webp",
-        "alt": "Illustrative painting finish and surface detail"
+        "alt": "Painter protecting flooring and furniture before ceiling painting in Ontario",
+        "title": "Painter protecting flooring and furniture before ceiling painting in Ontario"
       },
       {
         "src": "/images/subservice-reference/interior-application.webp",
-        "alt": "Illustrative painting finish and surface detail"
+        "alt": "Painter rolling an interior wall over protected flooring in a basement in Ontario",
+        "title": "Painter rolling an interior wall over protected flooring in a basement in Ontario"
       },
       {
         "src": "/images/about/office.webp",
-        "alt": "Coordinated commercial reception"
+        "alt": "Coordinated commercial reception in Ontario",
+        "title": "Coordinated commercial reception in Ontario"
       }
     ],
     "gallery": [
       {
         "src": "/images/cabinet/builtins.webp",
-        "alt": "Painted built-ins and room trim"
+        "alt": "Painted built-in shelving and room trim below a white ceiling in Ontario",
+        "title": "Painted built-in shelving and room trim below a white ceiling in Ontario"
       },
       {
         "src": "/images/home-v3/interior.webp",
-        "alt": "Soft blue living room walls"
+        "alt": "Soft blue living room walls with a white ceiling in Ontario",
+        "title": "Soft blue living room walls with a white ceiling in Ontario"
       },
       {
         "src": "/images/approved-home/living.webp",
-        "alt": "Bright painted living room"
+        "alt": "Bright living room with a freshly painted white ceiling in Ontario",
+        "title": "Bright living room with a freshly painted white ceiling in Ontario"
       }
     ],
     "area": {
       "src": "/images/locations/interior.webp",
-      "alt": "Freshly finished interior"
+      "alt": "Freshly finished interior walls with white trim in Ontario",
+      "title": "Freshly finished interior walls with white trim in Ontario"
     },
     "quote": {
       "src": "/images/interior-reference/stairs.webp",
-      "alt": "Painted staircase"
+      "alt": "Painted staircase in Ontario",
+      "title": "Painted staircase in Ontario"
     }
   },
   "/interior-painting/trim-painting": {
     "hero": {
       "src": "/images/interior-reference/trim.webp",
-      "alt": "Illustrative trim & baseboard painting finish"
+      "alt": "Crisp white baseboards and door casing against a muted wall in Ontario",
+      "title": "Crisp white baseboards and door casing against a muted wall in Ontario"
     },
     "overview": {
       "src": "/images/interior-reference/hallway.webp",
-      "alt": "Interior finish detail for trim & baseboard painting"
+      "alt": "Painted hallway walls in a finished home in Ontario",
+      "title": "Painted hallway walls in a finished home in Ontario"
     },
     "related": {
       "/interior-painting/wall-painting": {
         "src": "/images/home-v3/interior-overview.webp",
-        "alt": "Illustrative wall painting finish"
+        "alt": "Interior wall painting finish detail in a living room in Ontario",
+        "title": "Interior wall painting finish detail in a living room in Ontario"
       },
       "/interior-painting/ceiling-painting": {
         "src": "/images/interior-reference/ceiling.webp",
-        "alt": "Illustrative ceiling painting finish"
+        "alt": "Smooth white ceiling with crown moulding and recessed lighting in Ontario",
+        "title": "Smooth white ceiling with crown moulding and recessed lighting in Ontario"
       },
       "/interior-painting/door-painting": {
         "src": "/images/interior-reference/door.webp",
-        "alt": "Illustrative interior door painting finish"
+        "alt": "Charcoal interior door with freshly painted trim in Ontario",
+        "title": "Charcoal interior door with freshly painted trim in Ontario"
       }
     },
     "process": {
       "src": "/images/interior-reference/painter.webp",
-      "alt": "Painter carefully finishing interior trim with floor protection"
+      "alt": "Painter carefully finishing interior trim with floor protection in Ontario",
+      "title": "Painter carefully finishing interior trim with floor protection in Ontario"
     },
     "scope": [
       {
         "src": "/images/about/office.webp",
-        "alt": "Coordinated commercial reception"
+        "alt": "Coordinated commercial reception in Ontario",
+        "title": "Coordinated commercial reception in Ontario"
       },
       {
         "src": "/images/subservice-reference/interior-protection.webp",
-        "alt": "Illustrative painting finish and surface detail"
+        "alt": "Painter protecting flooring and furniture before ceiling painting in Ontario",
+        "title": "Painter protecting flooring and furniture before ceiling painting in Ontario"
       },
       {
         "src": "/images/subservice-reference/interior-application.webp",
-        "alt": "Illustrative painting finish and surface detail"
+        "alt": "Painter rolling an interior wall over protected flooring in a basement in Ontario",
+        "title": "Painter rolling an interior wall over protected flooring in a basement in Ontario"
       },
       {
         "src": "/images/cabinet/builtins.webp",
-        "alt": "Painted built-ins and room trim"
+        "alt": "Painted built-in shelving and room trim below a white ceiling in Ontario",
+        "title": "Painted built-in shelving and room trim below a white ceiling in Ontario"
       }
     ],
     "gallery": [
       {
         "src": "/images/home-v3/interior.webp",
-        "alt": "Soft blue living room walls"
+        "alt": "Soft blue living room walls with white trim in Ontario",
+        "title": "Soft blue living room walls with white trim in Ontario"
       },
       {
         "src": "/images/approved-home/living.webp",
-        "alt": "Bright painted living room"
+        "alt": "Bright freshly painted living room with white trim in Ontario",
+        "title": "Bright freshly painted living room with white trim in Ontario"
       },
       {
         "src": "/images/v2/living.webp",
-        "alt": "White fireplace and room trim"
+        "alt": "White fireplace and freshly painted room trim in Ontario",
+        "title": "White fireplace and freshly painted room trim in Ontario"
       }
     ],
     "area": {
       "src": "/images/locations/interior.webp",
-      "alt": "Freshly finished interior"
+      "alt": "Freshly finished interior walls with white trim in Ontario",
+      "title": "Freshly finished interior walls with white trim in Ontario"
     },
     "quote": {
       "src": "/images/interior-reference/stairs.webp",
-      "alt": "Painted staircase"
+      "alt": "Painted staircase in Ontario",
+      "title": "Painted staircase in Ontario"
     }
   },
   "/interior-painting/door-painting": {
     "hero": {
       "src": "/images/interior-reference/door.webp",
-      "alt": "Illustrative interior door painting finish"
+      "alt": "Freshly painted white interior door with panelled profile in Ontario",
+      "title": "Freshly painted white interior door with panelled profile in Ontario"
     },
     "overview": {
       "src": "/images/interior-reference/hallway.webp",
-      "alt": "Interior finish detail for interior door painting"
+      "alt": "Painted hallway walls in a finished home in Ontario",
+      "title": "Painted hallway walls in a finished home in Ontario"
     },
     "related": {
       "/interior-painting/wall-painting": {
         "src": "/images/home-v3/interior-overview.webp",
-        "alt": "Illustrative wall painting finish"
+        "alt": "Interior wall painting finish detail in a living room in Ontario",
+        "title": "Interior wall painting finish detail in a living room in Ontario"
       },
       "/interior-painting/ceiling-painting": {
         "src": "/images/interior-reference/ceiling.webp",
-        "alt": "Illustrative ceiling painting finish"
+        "alt": "Smooth white ceiling with crown moulding and recessed lighting in Ontario",
+        "title": "Smooth white ceiling with crown moulding and recessed lighting in Ontario"
       },
       "/interior-painting/trim-painting": {
         "src": "/images/interior-reference/trim.webp",
-        "alt": "Illustrative trim & baseboard painting finish"
+        "alt": "Crisp white baseboards and door casing against a muted wall in Ontario",
+        "title": "Crisp white baseboards and door casing against a muted wall in Ontario"
       }
     },
     "process": {
       "src": "/images/interior-reference/painter.webp",
-      "alt": "Painter carefully finishing interior trim with floor protection"
+      "alt": "Painter carefully finishing interior trim with floor protection in Ontario",
+      "title": "Painter carefully finishing interior trim with floor protection in Ontario"
     },
     "scope": [
       {
         "src": "/images/cabinet/builtins.webp",
-        "alt": "Painted built-ins and room trim"
+        "alt": "Painted built-ins and room trim in Ontario",
+        "title": "Painted built-ins and room trim in Ontario"
       },
       {
         "src": "/images/subservice-reference/interior-protection.webp",
-        "alt": "Illustrative painting finish and surface detail"
+        "alt": "Protected interior surfaces with a paint roller and tray during door painting in Ontario",
+        "title": "Protected interior surfaces with a paint roller and tray during door painting in Ontario"
       },
       {
         "src": "/images/subservice-reference/interior-application.webp",
-        "alt": "Illustrative painting finish and surface detail"
+        "alt": "Painter rolling an interior wall over protected flooring in a basement in Ontario",
+        "title": "Painter rolling an interior wall over protected flooring in a basement in Ontario"
       },
       {
         "src": "/images/home-v3/interior.webp",
-        "alt": "Soft blue living room walls"
+        "alt": "Freshly painted interior with coordinated walls and trim in Ontario",
+        "title": "Freshly painted interior with coordinated walls and trim in Ontario"
       }
     ],
     "gallery": [
       {
         "src": "/images/approved-home/living.webp",
-        "alt": "Bright painted living room"
+        "alt": "Bright freshly painted living room in Ontario",
+        "title": "Bright freshly painted living room in Ontario"
       },
       {
         "src": "/images/v2/living.webp",
-        "alt": "White fireplace and room trim"
+        "alt": "White fireplace and freshly painted room trim in Ontario",
+        "title": "White fireplace and freshly painted room trim in Ontario"
       },
       {
         "src": "/images/locations/interior.webp",
-        "alt": "Freshly finished interior"
+        "alt": "Freshly finished interior in Ontario",
+        "title": "Freshly finished interior in Ontario"
       }
     ],
     "area": {
       "src": "/images/interior-reference/stairs.webp",
-      "alt": "Painted staircase"
+      "alt": "Painted staircase in Ontario",
+      "title": "Painted staircase in Ontario"
     },
     "quote": {
       "src": "/images/interior-reference/dining.webp",
-      "alt": "Sage dining room walls"
+      "alt": "Muted sage dining room walls with white trim in Ontario",
+      "title": "Muted sage dining room walls with white trim in Ontario"
     }
   },
   "/interior-painting/cabinet-painting": {
     "hero": {
       "src": "/images/approved-home/cabinet-feature.webp",
-      "alt": "Slate blue painted kitchen cabinets with brass handles"
+      "alt": "Painted kitchen cabinets with navy island in Ontario",
+      "title": "Painted kitchen cabinets with navy island in Ontario"
     },
     "overview": {
       "src": "/images/cabinet-subservices/finish.webp",
-      "alt": "Close detail of a painted cabinet door"
+      "alt": "Close detail of a painted cabinet door in Ontario",
+      "title": "Close detail of a painted cabinet door in Ontario"
     },
     "related": {},
     "process": {
       "src": "/images/cabinet-subservices/preparation.webp",
-      "alt": "Cabinet component preparation"
+      "alt": "Cabinet component preparation in Ontario",
+      "title": "Cabinet component preparation in Ontario"
     },
     "scope": [
       {
         "src": "/images/company/058-chatgpt-image-sep-5-2026-02-10-15-am.webp",
-        "alt": "Cabinet finish inspiration supplied for the website"
+        "alt": "Painted kitchen cabinet finish in Ontario",
+        "title": "Painted kitchen cabinet finish in Ontario"
       },
       {
         "src": "/images/company/supplementary/cabinet-finish.webp",
-        "alt": "Cabinet finish illustration"
+        "alt": "Cabinet finish illustration in Ontario",
+        "title": "Cabinet finish illustration in Ontario"
       },
       {
         "src": "/images/company/059-chatgpt-image-sep-5-2026-06-39-15-pm-1024x704.webp",
-        "alt": "Cabinet finish inspiration supplied for the website"
+        "alt": "Painted kitchen cabinet finish in Ontario",
+        "title": "Painted kitchen cabinet finish in Ontario"
       },
       {
         "src": "/images/company/054-bathroom-vanity-painting-1024x683.webp",
-        "alt": "Cabinet finish inspiration supplied for the website"
+        "alt": "Painted kitchen cabinet finish in Ontario",
+        "title": "Painted kitchen cabinet finish in Ontario"
       }
     ],
     "gallery": [
       {
         "src": "/images/company/056-cabinet-doors-drawer-fronts-1024x683.webp",
-        "alt": "Cabinet finish inspiration supplied for the website"
+        "alt": "Painted kitchen cabinet finish in Ontario",
+        "title": "Painted kitchen cabinet finish in Ontario"
       },
       {
         "src": "/images/company/supplementary/cabinet-boxes.webp",
-        "alt": "Cabinet boxes illustration"
+        "alt": "Cabinet boxes illustration in Ontario",
+        "title": "Cabinet boxes illustration in Ontario"
       },
       {
         "src": "/images/company/055-built-in-cabinetry-1024x683.webp",
-        "alt": "Cabinet finish inspiration supplied for the website"
+        "alt": "Painted kitchen cabinet finish in Ontario",
+        "title": "Painted kitchen cabinet finish in Ontario"
       }
     ],
     "area": {
       "src": "/images/company/060-chatgpt-image-sep-5-2026-06-53-43-pm-1024x704.webp",
-      "alt": "Cabinet finish inspiration supplied for the website"
+      "alt": "Painted kitchen cabinet finish in Ontario",
+      "title": "Painted kitchen cabinet finish in Ontario"
     },
     "quote": {
       "src": "/images/company/057-cabinet-painting-faqs.webp",
-      "alt": "Cabinet finish inspiration supplied for the website"
+      "alt": "Painted kitchen cabinet finish in Ontario",
+      "title": "Painted kitchen cabinet finish in Ontario"
     }
   },
   "/interior-painting/basement-painting": {
     "hero": {
       "src": "/images/approved-home/living.webp",
-      "alt": "Bright interior colour inspiration for a finished basement"
+      "alt": "Freshly painted living room walls, ceiling and trim in Ontario",
+      "title": "Freshly painted living room walls, ceiling and trim in Ontario"
     },
     "overview": {
       "src": "/images/interior-reference/hallway.webp",
-      "alt": "Coordinated walls and trim in a finished interior"
+      "alt": "Painted hallway walls and trim in a finished home in Ontario",
+      "title": "Painted hallway walls and trim in a finished home in Ontario"
     },
     "related": {
       "/interior-painting/wall-painting": {
         "src": "/images/home-v3/interior-overview.webp",
-        "alt": "Illustrative wall painting finish"
+        "alt": "Interior wall painting finish detail in a living room in Ontario",
+        "title": "Interior wall painting finish detail in a living room in Ontario"
       },
       "/interior-painting/ceiling-painting": {
         "src": "/images/interior-reference/ceiling.webp",
-        "alt": "Illustrative ceiling painting finish"
+        "alt": "Smooth white ceiling with crown moulding and recessed lighting in Ontario",
+        "title": "Smooth white ceiling with crown moulding and recessed lighting in Ontario"
       },
       "/interior-painting/trim-painting": {
         "src": "/images/interior-reference/trim.webp",
-        "alt": "Illustrative trim & baseboard painting finish"
+        "alt": "Crisp white baseboards and door casing against a muted wall in Ontario",
+        "title": "Crisp white baseboards and door casing against a muted wall in Ontario"
       }
     },
     "process": {
       "src": "/images/interior-reference/painter.webp",
-      "alt": "Painter carefully finishing interior trim with floor protection"
+      "alt": "Painter carefully finishing interior trim with floor protection in Ontario",
+      "title": "Painter carefully finishing interior trim with floor protection in Ontario"
     },
     "scope": [
       {
         "src": "/images/interior-reference/dining.webp",
-        "alt": "Coordinated interior colour inspiration"
+        "alt": "Muted sage dining room walls with white trim in Ontario",
+        "title": "Muted sage dining room walls with white trim in Ontario"
       },
       {
         "src": "/images/subservice-reference/interior-protection.webp",
-        "alt": "Illustrative painting finish and surface detail"
+        "alt": "Painter protecting flooring and furniture before ceiling painting in Ontario",
+        "title": "Painter protecting flooring and furniture before ceiling painting in Ontario"
       },
       {
         "src": "/images/subservice-reference/interior-application.webp",
-        "alt": "Illustrative painting finish and surface detail"
+        "alt": "Painter rolling an interior wall over protected flooring in a basement in Ontario",
+        "title": "Painter rolling an interior wall over protected flooring in a basement in Ontario"
       },
       {
         "src": "/images/home-v3/interior.webp",
-        "alt": "Soft blue living room walls"
+        "alt": "Freshly painted interior with coordinated walls and trim in Ontario",
+        "title": "Freshly painted interior with coordinated walls and trim in Ontario"
       }
     ],
     "gallery": [
       {
         "src": "/images/v2/living.webp",
-        "alt": "White fireplace and room trim"
+        "alt": "White fireplace and freshly painted room trim in Ontario",
+        "title": "White fireplace and freshly painted room trim in Ontario"
       },
       {
         "src": "/images/locations/interior.webp",
-        "alt": "Freshly finished interior"
+        "alt": "Freshly finished interior walls with white trim in Ontario",
+        "title": "Freshly finished interior walls with white trim in Ontario"
       },
       {
         "src": "/images/interior-reference/door.webp",
-        "alt": "Charcoal interior door"
+        "alt": "Charcoal interior door with freshly painted trim in Ontario",
+        "title": "Charcoal interior door with freshly painted trim in Ontario"
       }
     ],
     "area": {
       "src": "/images/interior-reference/stairs.webp",
-      "alt": "Painted staircase"
+      "alt": "Painted staircase in Ontario",
+      "title": "Painted staircase in Ontario"
     },
     "quote": {
       "src": "/images/about/office.webp",
-      "alt": "Coordinated commercial reception"
+      "alt": "Coordinated commercial reception in Ontario",
+      "title": "Coordinated commercial reception in Ontario"
     }
   },
   "/exterior-painting/door-painting": {
     "hero": {
       "src": "/images/approved-home/door.webp",
-      "alt": "Illustrative dark painted double entrance doors with brass handles",
+      "alt": "Freshly painted dark double entrance doors with brass handles in Ontario",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "title": "Freshly painted dark double entrance doors with brass handles in Ontario"
     },
     "overview": {
       "src": "/images/company/184-img-0229.webp",
-      "alt": "Finished black exterior door framed by brick"
+      "alt": "Painted exterior window project in Ontario",
+      "title": "Painted exterior window project in Ontario"
     },
     "related": {
       "/siding-painting": {
         "src": "/images/subservices/siding-painting/hero.webp",
-        "alt": "Illustrative siding painting finish"
+        "alt": "Freshly painted siding on a house exterior in Ontario",
+        "title": "Freshly painted siding on a house exterior in Ontario"
       },
       "/exterior-painting/eavestrough-fascia-painting": {
         "src": "/images/subservices/eavestrough-fascia-painting/hero.webp",
-        "alt": "Illustrative eavestrough & fascia painting finish"
+        "alt": "Freshly painted eavestrough, fascia and soffit on a home in Ontario",
+        "title": "Freshly painted eavestrough, fascia and soffit on a home in Ontario"
       },
       "/exterior-painting/spray-painting": {
         "src": "/images/subservices/spray-painting/hero.webp",
-        "alt": "Illustrative exterior spray painting finish"
+        "alt": "Exterior spray painting finish in Ontario",
+        "title": "Exterior spray painting finish in Ontario"
       }
     },
     "process": {
       "src": "/images/approved-home/painter.webp",
-      "alt": "Painter preparing and finishing exterior surfaces"
+      "alt": "Painter preparing and finishing exterior surfaces in Ontario",
+      "title": "Painter preparing and finishing exterior surfaces in Ontario"
     },
     "scope": [
       {
         "src": "/images/company/184-img-0229.webp",
-        "alt": "Painted window and door project"
+        "alt": "Painted exterior window project in Ontario",
+        "title": "Painted exterior window project in Ontario"
       },
       {
         "src": "/images/company/191-img-0681.webp",
-        "alt": "Finished exterior door and surrounding trim"
+        "alt": "Painted exterior preparation and protection in Ontario",
+        "title": "Painted exterior preparation and protection in Ontario"
       },
       {
         "src": "/images/approved-home/detail.webp",
-        "alt": "Illustrative painting finish and surface detail"
+        "alt": "Painting finish and surface detail in Ontario",
+        "title": "Painting finish and surface detail in Ontario"
       },
       {
         "src": "/images/company/191-img-0681.webp",
-        "alt": "Painted window and door project"
+        "alt": "Painted exterior preparation and protection in Ontario",
+        "title": "Painted exterior preparation and protection in Ontario"
       }
     ],
     "gallery": [
       {
         "src": "/images/company/204-img-9948.webp",
-        "alt": "Painted window and door project"
+        "alt": "Painted exterior project in Ontario",
+        "title": "Painted exterior project in Ontario"
       },
       {
         "src": "/images/company/180-img-0202.webp",
-        "alt": "Painted window and door project"
+        "alt": "Freshly painted exterior door project in Ontario",
+        "title": "Freshly painted exterior door project in Ontario"
       },
       {
         "src": "/images/company/200-img-6941.webp",
-        "alt": "Painted window and door project"
+        "alt": "Painted exterior door and window project in Ontario",
+        "title": "Painted exterior door and window project in Ontario"
       }
     ],
     "area": {
       "src": "/images/company/209-exterior-vinyl-windows-painted-black.webp",
-      "alt": "Painting preparation and application"
+      "alt": "Black-painted vinyl windows in Ontario — completed painting project",
+      "title": "Black-painted vinyl windows in Ontario — We Paint Siding project"
     },
     "quote": {
       "src": "/images/approved-home/door.webp",
-      "alt": "Illustrative exterior finish and coordinated property details"
+      "alt": "Freshly painted dark double entrance doors with brass handles in Ontario",
+      "title": "Freshly painted dark double entrance doors with brass handles in Ontario"
     }
   }
 }

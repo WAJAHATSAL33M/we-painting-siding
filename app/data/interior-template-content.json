@@ -111,35 +111,42 @@
     "images": {
       "hero": {
         "src": "/images/interior-design/basement-room.webp",
-        "alt": "Illustrative finished basement with high-set windows and coordinated walls and ceiling",
+        "alt": "Freshly painted finished basement with high-set windows in Ontario",
         "width": 1536,
-        "height": 1024
+        "height": 1024,
+        "title": "Freshly painted finished basement with high-set windows in Ontario"
       },
       "overview": {
         "src": "/images/interior-reference/hallway.webp",
-        "alt": "Coordinated walls and trim in a finished interior"
+        "alt": "Painted hallway walls and trim in a finished home in Ontario",
+        "title": "Painted hallway walls and trim in a finished home in Ontario"
       },
       "process": {
         "src": "/images/subservice-reference/interior-application.webp",
-        "alt": "Painter rolling an interior wall over protected flooring",
+        "alt": "Painter rolling an interior wall over protected flooring in a basement in Ontario",
         "width": 1440,
-        "height": 960
+        "height": 960,
+        "title": "Painter rolling an interior wall over protected flooring in a basement in Ontario"
       },
       "colour": {
         "src": "/images/interior-reference/dining.webp",
-        "alt": "Coordinated interior colour inspiration"
+        "alt": "Muted sage dining room walls with white trim in Ontario",
+        "title": "Muted sage dining room walls with white trim in Ontario"
       },
       "galleryA": {
         "src": "/images/v2/living.webp",
-        "alt": "White fireplace and room trim"
+        "alt": "White fireplace and freshly painted room trim in Ontario",
+        "title": "White fireplace and freshly painted room trim in Ontario"
       },
       "galleryB": {
         "src": "/images/locations/interior.webp",
-        "alt": "Freshly finished interior"
+        "alt": "Freshly finished interior walls with white trim in Ontario",
+        "title": "Freshly finished interior walls with white trim in Ontario"
       },
       "quote": {
         "src": "/images/interior-reference/door.webp",
-        "alt": "Charcoal interior door"
+        "alt": "Charcoal interior door with freshly painted trim in Ontario",
+        "title": "Charcoal interior door with freshly painted trim in Ontario"
       }
     }
   },
@@ -255,20 +262,20 @@
     "images": {
       "hero": {
         "src": "/images/home-v3/interior-overview.webp",
-        "alt": "Freshly painted soft blue walls in a living room in Ontario",
-        "title": "Freshly painted soft blue walls in a living room in Ontario"
-      },
-      "overview": {
-        "src": "/images/home-v3/interior.webp",
         "alt": "Interior wall painting finish detail in a living room in Ontario",
         "title": "Interior wall painting finish detail in a living room in Ontario"
       },
+      "overview": {
+        "src": "/images/home-v3/interior.webp",
+        "alt": "Freshly painted interior with coordinated walls and trim in Ontario",
+        "title": "Freshly painted interior with coordinated walls and trim in Ontario"
+      },
       "process": {
         "src": "/images/subservice-reference/interior-application.webp",
-        "alt": "Painter rolling an interior wall over protected flooring in Ontario",
+        "alt": "Painter rolling an interior wall over protected flooring in a basement in Ontario",
         "width": 1440,
         "height": 960,
-        "title": "Painter rolling an interior wall over protected flooring in Ontario"
+        "title": "Painter rolling an interior wall over protected flooring in a basement in Ontario"
       },
       "colour": {
         "src": "/images/interior-reference/dining.webp",
@@ -277,13 +284,13 @@
       },
       "galleryA": {
         "src": "/images/cabinet/builtins.webp",
-        "alt": "Painted built-in shelving and room trim in Ontario",
-        "title": "Painted built-in shelving and room trim in Ontario"
+        "alt": "Painted built-in shelving and room trim below a white ceiling in Ontario",
+        "title": "Painted built-in shelving and room trim below a white ceiling in Ontario"
       },
       "galleryB": {
         "src": "/images/approved-home/living.webp",
-        "alt": "Bright freshly painted living room walls with white trim in Ontario",
-        "title": "Bright freshly painted living room walls with white trim in Ontario"
+        "alt": "Freshly painted living room walls, ceiling and trim in Ontario",
+        "title": "Freshly painted living room walls, ceiling and trim in Ontario"
       },
       "quote": {
         "src": "/images/v2/living.webp",
@@ -404,31 +411,38 @@
     "images": {
       "hero": {
         "src": "/images/interior-reference/ceiling.webp",
-        "alt": "Illustrative ceiling painting finish"
+        "alt": "Smooth white ceiling with crown moulding and recessed lighting in Ontario",
+        "title": "Smooth white ceiling with crown moulding and recessed lighting in Ontario"
       },
       "overview": {
         "src": "/images/interior-reference/hallway.webp",
-        "alt": "Interior finish detail for ceiling painting"
+        "alt": "Painted hallway walls and trim in a finished home in Ontario",
+        "title": "Painted hallway walls and trim in a finished home in Ontario"
       },
       "process": {
         "src": "/images/subservice-reference/interior-protection.webp",
-        "alt": "Illustrative painting finish and surface detail"
+        "alt": "Painter protecting flooring and furniture before ceiling painting in Ontario",
+        "title": "Painter protecting flooring and furniture before ceiling painting in Ontario"
       },
       "colour": {
         "src": "/images/v2/living.webp",
-        "alt": "Coordinated interior colour inspiration"
+        "alt": "Bright living room with a freshly painted white ceiling in Ontario",
+        "title": "Bright living room with a freshly painted white ceiling in Ontario"
       },
       "galleryA": {
         "src": "/images/cabinet/builtins.webp",
-        "alt": "Painted built-ins and room trim"
+        "alt": "Painted built-in shelving and room trim below a white ceiling in Ontario",
+        "title": "Painted built-in shelving and room trim below a white ceiling in Ontario"
       },
       "galleryB": {
         "src": "/images/home-v3/interior.webp",
-        "alt": "Soft blue living room walls"
+        "alt": "Soft blue living room walls with a white ceiling in Ontario",
+        "title": "Soft blue living room walls with a white ceiling in Ontario"
       },
       "quote": {
         "src": "/images/approved-home/living.webp",
-        "alt": "Bright painted living room"
+        "alt": "Bright living room with a freshly painted white ceiling in Ontario",
+        "title": "Bright living room with a freshly painted white ceiling in Ontario"
       }
     }
   },
@@ -544,33 +558,40 @@
     "images": {
       "hero": {
         "src": "/images/interior-reference/trim.webp",
-        "alt": "Illustrative trim & baseboard painting finish"
+        "alt": "Crisp white baseboards and door casing against a muted wall in Ontario",
+        "title": "Crisp white baseboards and door casing against a muted wall in Ontario"
       },
       "overview": {
         "src": "/images/interior-reference/hallway.webp",
-        "alt": "Interior finish detail for trim & baseboard painting"
+        "alt": "Painted hallway walls in a finished home in Ontario",
+        "title": "Painted hallway walls in a finished home in Ontario"
       },
       "process": {
         "src": "/images/spray/exterior-spray-equipment.webp",
         "alt": "Paint spray machine and hose set down on a protected work surface",
         "width": 1536,
-        "height": 1024
+        "height": 1024,
+        "title": "Paint spray machine and hose set down on a protected work surface"
       },
       "colour": {
         "src": "/images/about/office.webp",
-        "alt": "Coordinated commercial reception"
+        "alt": "Coordinated commercial reception in Ontario",
+        "title": "Coordinated commercial reception in Ontario"
       },
       "galleryA": {
         "src": "/images/home-v3/interior.webp",
-        "alt": "Soft blue living room walls"
+        "alt": "Soft blue living room walls with white trim in Ontario",
+        "title": "Soft blue living room walls with white trim in Ontario"
       },
       "galleryB": {
         "src": "/images/approved-home/living.webp",
-        "alt": "Bright painted living room"
+        "alt": "Bright freshly painted living room with white trim in Ontario",
+        "title": "Bright freshly painted living room with white trim in Ontario"
       },
       "quote": {
         "src": "/images/v2/living.webp",
-        "alt": "White fireplace and room trim"
+        "alt": "White fireplace and freshly painted room trim in Ontario",
+        "title": "White fireplace and freshly painted room trim in Ontario"
       }
     }
   },
@@ -686,33 +707,40 @@
     "images": {
       "hero": {
         "src": "/images/interior-reference/door.webp",
-        "alt": "Illustrative interior door painting finish"
+        "alt": "Charcoal interior door with freshly painted trim in Ontario",
+        "title": "Charcoal interior door with freshly painted trim in Ontario"
       },
       "overview": {
         "src": "/images/interior-reference/hallway.webp",
-        "alt": "Interior finish detail for interior door painting"
+        "alt": "Painted hallway walls and trim in a finished home in Ontario",
+        "title": "Painted hallway walls and trim in a finished home in Ontario"
       },
       "process": {
         "src": "/images/subservice-reference/interior-protection.webp",
-        "alt": "Protected interior surfaces with a paint roller and tray",
+        "alt": "Painter protecting flooring and furniture before ceiling painting in Ontario",
         "width": 1440,
-        "height": 960
+        "height": 960,
+        "title": "Painter protecting flooring and furniture before ceiling painting in Ontario"
       },
       "colour": {
         "src": "/images/cabinet/builtins.webp",
-        "alt": "Painted built-ins and room trim"
+        "alt": "Painted built-in shelving and room trim below a white ceiling in Ontario",
+        "title": "Painted built-in shelving and room trim below a white ceiling in Ontario"
       },
       "galleryA": {
         "src": "/images/approved-home/living.webp",
-        "alt": "Bright painted living room"
+        "alt": "Freshly painted living room walls, ceiling and trim in Ontario",
+        "title": "Freshly painted living room walls, ceiling and trim in Ontario"
       },
       "galleryB": {
         "src": "/images/v2/living.webp",
-        "alt": "White fireplace and room trim"
+        "alt": "White fireplace and freshly painted room trim in Ontario",
+        "title": "White fireplace and freshly painted room trim in Ontario"
       },
       "quote": {
         "src": "/images/locations/interior.webp",
-        "alt": "Freshly finished interior"
+        "alt": "Freshly finished interior walls with white trim in Ontario",
+        "title": "Freshly finished interior walls with white trim in Ontario"
       }
     }
   },
@@ -828,45 +856,45 @@
     "images": {
       "hero": {
         "src": "/images/approved-home/cabinet-feature.webp",
-        "alt": "Painted blue-grey kitchen cabinetry with island in Ontario",
+        "alt": "Painted kitchen cabinets with navy island in Ontario",
         "width": 1672,
         "height": 941,
         "title": "Painted kitchen cabinets with navy island in Ontario"
       },
       "overview": {
         "src": "/images/cabinet/kitchen.webp",
-        "alt": "White painted kitchen cabinets with navy island in Ontario",
+        "alt": "Repainted kitchen cabinetry with a coordinated island in an Ontario kitchen",
         "width": 1440,
         "height": 960,
-        "title": "White painted kitchen cabinets with navy island in Ontario"
+        "title": "Repainted kitchen cabinetry with a coordinated island"
       },
       "process": {
         "src": "/images/interior-design/cabinet-protection.webp",
         "alt": "Protection around installed cabinetry with doors attached before painting in Ontario",
         "width": 1536,
         "height": 1024,
-        "title": "Protecting kitchen cabinets and worktops before painting in Ontario"
+        "title": "Protection around installed cabinetry with doors attached before painting in Ontario"
       },
       "colour": {
         "src": "/images/interior-design/cabinet-detail.webp",
         "alt": "Smooth sprayed finish detail on a painted cabinet door in Ontario",
         "width": 1536,
         "height": 1024,
-        "title": "Smooth sprayed finish on a painted cabinet door in Ontario"
+        "title": "Smooth sprayed finish detail on a painted cabinet door in Ontario"
       },
       "galleryA": {
         "src": "/images/cabinet/builtins.webp",
-        "alt": "Painted white built-in storage and shelving in Ontario",
+        "alt": "Painted built-in shelving and room trim below a white ceiling in Ontario",
         "width": 1440,
         "height": 960,
-        "title": "Painted white built-in storage and shelving in Ontario"
+        "title": "Painted built-in shelving and room trim below a white ceiling in Ontario"
       },
       "galleryB": {
         "src": "/images/approved-home/vanity.webp",
-        "alt": "Painted navy bathroom vanity with attached doors and drawers in Ontario",
+        "alt": "Navy painted vanity cabinetry with brass handles and a pale countertop — cabinet painting by We Paint Siding",
         "width": 1536,
         "height": 1024,
-        "title": "Painted navy bathroom vanity with drawers in Ontario"
+        "title": "Cabinet painting by We Paint Siding in Ontario"
       },
       "quote": {
         "src": "/images/interior-design/cabinet-room.webp",

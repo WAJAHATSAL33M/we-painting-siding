@@ -25,7 +25,7 @@ export default function WorkPage() {
             <p>See how we’ve refreshed siding, brick, trim and commercial buildings across the GTA and surrounding areas.</p>
             <div className="project-actions"><a className="ah-button" href="#painting-gallery">Browse project photos</a><a className="ah-text-link" href="#comparisons">See before and after ↓</a></div>
           </div>
-          <figure><ProjectPhoto photo={hero} alt={hero.title} priority/><figcaption>{hero.title} · {hero.location}</figcaption></figure>
+          <figure><ProjectPhoto photo={hero} alt={hero.alt||hero.title} title={hero.imageTitle||hero.title} priority/><figcaption>{hero.title} · {hero.location}</figcaption></figure>
         </div>
       </section>
       <ProjectGallery projects={projects.gallery}/>

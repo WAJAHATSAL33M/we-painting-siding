@@ -6,7 +6,7 @@ export const surfaceGuides = {
   eyebrow: 'Know your exterior', heading: 'Know the surface.', accent: 'Choose the right service.',
   intro: 'Tap a part of the house to see what it is and explore the matching service.',
   image: '/images/surface-guide/exterior.webp',
-  alt: 'Illustrative home with blue-grey siding, red brick, white window frames and an installed front door',
+  alt: 'Home with blue-grey siding, red brick, white window frames and an installed front door in Ontario',
   initial: 'siding',
   surfaces: [
    {id:'siding',name:'Siding',number:'01',x:38,y:39,lx:23,ly:29,crop:'38% 39%',description:'The cladding on your exterior walls. Vinyl, aluminum and wood need a surface-specific approach.',tags:['Vinyl','Aluminum','Wood'],href:exteriorPath+'siding-painting',link:'Explore siding painting'},

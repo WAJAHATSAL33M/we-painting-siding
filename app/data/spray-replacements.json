@@ -1,140 +1,163 @@
 {
   "/images/v2/painter.webp": {
     "src": "/images/spray/exterior-spray-team.webp",
-    "alt": "Illustrative spray-painting team working on carefully masked exterior siding",
+    "alt": "Spray painting team working on carefully masked exterior siding in Ontario",
     "width": 1536,
-    "height": 1024
+    "height": 1024,
+    "title": "Spray painting team working on masked exterior siding in Ontario"
   },
   "/images/v2/tools.webp": {
     "src": "/images/spray/siding-spray-detail.webp",
-    "alt": "Illustrative close-up of airless spray application beside masked exterior window trim",
+    "alt": "Close-up of airless spray application beside masked exterior window trim in Ontario",
     "width": 1536,
-    "height": 1024
+    "height": 1024,
+    "title": "Close-up of spray-painted siding finish"
   },
   "/images/approved-home/painter.webp": {
     "src": "/images/spray/siding-spray.webp",
-    "alt": "Illustrative professional airless spray painting on protected blue-gray exterior siding",
+    "alt": "Professional airless spray painting on protected blue-gray exterior siding in Ontario",
     "width": 1536,
-    "height": 1024
+    "height": 1024,
+    "title": "Professional airless spray painting on protected exterior siding in Ontario"
   },
   "/images/approved-home/tools.webp": {
     "src": "/images/spray/exterior-spray-equipment.webp",
-    "alt": "Illustrative airless paint sprayer, hose and spray gun on a protected porch",
+    "alt": "Airless paint sprayer, hose and spray gun ready for exterior painting work in Ontario",
     "width": 1536,
-    "height": 1024
+    "height": 1024,
+    "title": "Exterior spray painting equipment ready for a siding project"
   },
   "/images/approved-home/detail.webp": {
     "src": "/images/spray/siding-spray-detail.webp",
-    "alt": "Illustrative close-up of airless spray application beside masked exterior window trim",
+    "alt": "Close-up of airless spray application beside masked exterior window trim in Ontario",
     "width": 1536,
-    "height": 1024
+    "height": 1024,
+    "title": "Close-up of spray-painted siding finish"
   },
   "/images/contact/tools.webp": {
     "src": "/images/spray/exterior-spray-equipment.webp",
-    "alt": "Illustrative airless paint sprayer, hose and spray gun on a protected porch",
+    "alt": "Airless paint sprayer, hose and spray gun ready for exterior painting work in Ontario",
     "width": 1536,
-    "height": 1024
+    "height": 1024,
+    "title": "Exterior spray painting equipment ready for a siding project"
   },
   "/images/about/team.webp": {
     "src": "/images/spray/exterior-spray-team.webp",
-    "alt": "Illustrative spray-painting team working on carefully masked exterior siding",
+    "alt": "Spray painting team working on carefully masked exterior siding in Ontario",
     "width": 1536,
-    "height": 1024
+    "height": 1024,
+    "title": "Spray painting team working on masked exterior siding in Ontario"
   },
   "/images/about/detail.webp": {
     "src": "/images/spray/window-trim-spray.webp",
-    "alt": "Illustrative professional spray finishing of white exterior window trim with surrounding surfaces masked",
+    "alt": "Professional spray finishing of exterior window trim with surrounding surfaces masked in Ontario",
     "width": 1536,
-    "height": 1024
+    "height": 1024,
+    "title": "Spray painting window trim on a home exterior"
   },
   "/images/subservices/exterior-window-door-painting/detail.webp": {
     "src": "/images/spray/exterior-door-spray.webp",
-    "alt": "Illustrative airless spray finishing of a navy exterior door on a protected porch",
+    "alt": "Airless spray finishing of a navy exterior door on a protected porch",
     "width": 1536,
-    "height": 1024
+    "height": 1024,
+    "title": "Airless spray finishing of a navy exterior door on a protected porch"
   },
   "/images/subservices/vinyl-siding-painting/detail.webp": {
     "src": "/images/spray/siding-spray.webp",
-    "alt": "Illustrative professional airless spray painting on protected blue-gray exterior siding",
+    "alt": "Professional airless spray painting on protected blue-gray exterior siding in Ontario",
     "width": 1536,
-    "height": 1024
+    "height": 1024,
+    "title": "Professional airless spray painting on protected exterior siding in Ontario"
   },
   "/images/subservices/wood-siding-painting/detail.webp": {
     "src": "/images/spray/siding-spray-detail.webp",
-    "alt": "Illustrative close-up of airless spray application beside masked exterior window trim",
+    "alt": "Close-up of airless spray application beside masked exterior window trim in Ontario",
     "width": 1536,
-    "height": 1024
+    "height": 1024,
+    "title": "Close-up of spray-painted siding finish"
   },
   "/images/subservices/aluminum-painting/detail.webp": {
     "src": "/images/spray/siding-spray.webp",
-    "alt": "Illustrative professional airless spray painting on protected blue-gray exterior siding",
+    "alt": "Professional airless spray painting on protected blue-gray exterior siding in Ontario",
     "width": 1536,
-    "height": 1024
+    "height": 1024,
+    "title": "Professional airless spray painting on protected exterior siding in Ontario"
   },
   "/images/subservices/exterior-stucco-painting/detail.webp": {
     "src": "/images/spray/stucco-spray.webp",
-    "alt": "Illustrative airless spray application on a stucco wall beside a protected window",
+    "alt": "Airless spray painting stucco in Ontario",
     "width": 1536,
-    "height": 1024
+    "height": 1024,
+    "title": "Airless spray painting stucco in Ontario"
   },
   "/images/subservices/eavestrough-fascia-painting/detail.webp": {
     "src": "/images/spray/fascia-spray.webp",
-    "alt": "Illustrative spray finishing of exterior fascia from a secure scaffold platform",
+    "alt": "Spray finishing of exterior fascia from a scaffold platform in Ontario",
     "width": 1536,
-    "height": 1024
+    "height": 1024,
+    "title": "Spray finishing of exterior fascia from a scaffold platform in Ontario"
   },
   "/images/subservices/window-painting/detail.webp": {
     "src": "/images/spray/window-trim-spray.webp",
-    "alt": "Illustrative professional spray finishing of white exterior window trim with surrounding surfaces masked",
+    "alt": "Professional spray finishing of exterior window trim with surrounding surfaces masked in Ontario",
     "width": 1536,
-    "height": 1024
+    "height": 1024,
+    "title": "Spray painting window trim on a home exterior"
   },
   "/images/subservices/brick-painting/detail.webp": {
     "src": "/images/spray/masonry-spray.webp",
-    "alt": "Illustrative professional spray application of masonry coating to an exterior brick wall",
+    "alt": "Spray painting brick on a home exterior in Ontario",
     "width": 1536,
-    "height": 1024
+    "height": 1024,
+    "title": "Spray painting brick on a home exterior in Ontario"
   },
   "/images/subservices/siding-painting/detail.webp": {
     "src": "/images/spray/siding-spray.webp",
-    "alt": "Illustrative professional airless spray painting on protected blue-gray exterior siding",
+    "alt": "Professional airless spray painting on protected blue-gray exterior siding in Ontario",
     "width": 1536,
-    "height": 1024
+    "height": 1024,
+    "title": "Professional airless spray painting on protected exterior siding in Ontario"
   },
   "/images/subservices/commercial-painting/detail.webp": {
     "src": "/images/spray/commercial-spray.webp",
-    "alt": "Illustrative airless spray finishing of commercial metal cladding beside masked storefront glass",
+    "alt": "Airless spray finishing of commercial metal cladding beside masked storefront glass",
     "width": 1536,
-    "height": 1024
+    "height": 1024,
+    "title": "Spray painting commercial metal cladding beside a masked storefront"
   },
   "/images/company/211-back-brushing.webp": {
     "src": "/images/spray/exterior-spray-team.webp",
-    "alt": "Illustrative spray-painting team working on carefully masked exterior siding",
+    "alt": "Spray painting team working on carefully masked exterior siding in Ontario",
     "width": 1536,
-    "height": 1024
+    "height": 1024,
+    "title": "Spray painting team working on masked exterior siding in Ontario"
   },
   "/images/cabinet/doors.webp": {
     "src": "/images/spray/installed-cabinet-spray.webp",
-    "alt": "Illustrative spray finishing of installed kitchen cabinetry with doors attached",
+    "alt": "Spray finishing of installed kitchen cabinetry with doors attached",
     "width": 1536,
-    "height": 1024
+    "height": 1024,
+    "title": "Spray finishing of installed kitchen cabinetry with doors attached"
   },
   "/images/spray/interior-door-spray.webp": {
     "src": "/images/spray/installed-interior-door-spray.webp",
-    "alt": "Illustrative spray finishing of an interior door attached to its hinges and frame",
+    "alt": "Spray finishing of an interior door attached to its hinges and frame",
     "width": 1536,
-    "height": 1024
+    "height": 1024,
+    "title": "Spray finishing of an interior door attached to its hinges and frame"
   },
   "/images/spray/cabinet-spray.webp": {
     "src": "/images/spray/installed-cabinet-spray.webp",
-    "alt": "Illustrative spray finishing of installed kitchen cabinetry with doors attached",
+    "alt": "Spray finishing of installed kitchen cabinetry with doors attached",
     "width": 1536,
-    "height": 1024
+    "height": 1024,
+    "title": "Spray finishing of installed kitchen cabinetry with doors attached"
   },
   "/images/company/supplementary/cabinet-preparation.webp": {
     "src": "/images/interior-design/cabinet-protection.webp",
-    "alt": "Illustrative protected kitchen with cabinetry and doors installed",
+    "alt": "Protected kitchen with cabinetry and doors installed",
     "width": 1536,
-    "height": 1024
+    "height": 1024,
+    "title": "Protected kitchen with cabinetry and doors installed"
   }
 }

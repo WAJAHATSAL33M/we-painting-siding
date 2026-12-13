@@ -14,7 +14,9 @@
       "location": "Halton Hills",
       "src": "/images/company/094-halton-hills-maibec-siding-staining-front-after.webp",
       "width": 1200,
-      "height": 900
+      "height": 900,
+      "alt": "Maibec siding stain on a home exterior in Halton Hills, Ontario",
+      "imageTitle": "Maibec siding stain in Halton Hills, Ontario"
     },
     {
       "id": 31,
@@ -23,7 +25,9 @@
       "location": "Burlington",
       "src": "/images/company/031-after-house-painting-burlington-exterior.webp",
       "width": 1024,
-      "height": 768
+      "height": 768,
+      "alt": "Aluminum siding repaint on a home exterior in Burlington, Ontario",
+      "imageTitle": "Aluminum siding repaint in Burlington, Ontario"
     },
     {
       "id": 166,
@@ -32,7 +36,9 @@
       "location": "St. Catharines",
       "src": "/images/company/166-large-exterior-painting-siding-st-catharines.webp",
       "width": 1024,
-      "height": 771
+      "height": 771,
+      "alt": "Siding and window trim painting on a home exterior in St. Catharines, Ontario",
+      "imageTitle": "Siding and window trim painting in St. Catharines, Ontario"
     },
     {
       "id": 35,
@@ -41,7 +47,9 @@
       "location": "",
       "src": "/images/company/035-stunning-house-with-fresh-white-siding.webp",
       "width": 800,
-      "height": 600
+      "height": 600,
+      "alt": "White aluminum siding on a home exterior in Ontario",
+      "imageTitle": "White aluminum siding painting in Ontario"
     },
     {
       "id": 21,
@@ -50,7 +58,9 @@
       "location": "",
       "src": "/images/company/021-img-4925.webp",
       "width": 1024,
-      "height": 768
+      "height": 768,
+      "alt": "Olive siding with white trim on a home exterior in Ontario",
+      "imageTitle": "Olive siding and white trim painting in Ontario"
     },
     {
       "id": 25,
@@ -59,7 +69,9 @@
       "location": "",
       "src": "/images/company/025-img-5523.webp",
       "width": 1024,
-      "height": 768
+      "height": 768,
+      "alt": "Neutral siding with dark accents on a home exterior in Ontario",
+      "imageTitle": "Neutral siding with dark accents in Ontario"
     },
     {
       "id": 33,
@@ -68,7 +80,9 @@
       "location": "",
       "src": "/images/company/033-grey-house.webp",
       "width": 800,
-      "height": 530
+      "height": 530,
+      "alt": "Grey siding with white trim on a home exterior in Ontario",
+      "imageTitle": "Grey siding and white trim painting in Ontario"
     },
     {
       "id": 128,
@@ -77,7 +91,9 @@
       "location": "",
       "src": "/images/company/128-img-0545.webp",
       "width": 1024,
-      "height": 768
+      "height": 768,
+      "alt": "Charcoal siding on a home exterior in Ontario",
+      "imageTitle": "Charcoal siding painting in Ontario"
     },
     {
       "id": 130,
@@ -86,7 +102,9 @@
       "location": "",
       "src": "/images/company/130-img-0546.webp",
       "width": 1024,
-      "height": 768
+      "height": 768,
+      "alt": "Light grey siding on a home exterior in Ontario",
+      "imageTitle": "Light grey siding painting in Ontario"
     },
     {
       "id": 132,
@@ -95,7 +113,9 @@
       "location": "",
       "src": "/images/company/132-img-0760.webp",
       "width": 1024,
-      "height": 768
+      "height": 768,
+      "alt": "Blue-grey vinyl siding with brick on a home exterior in Ontario",
+      "imageTitle": "Blue-grey vinyl siding and brick painting in Ontario"
     },
     {
       "id": 134,
@@ -104,7 +124,9 @@
       "location": "",
       "src": "/images/company/134-img-0894.webp",
       "width": 1024,
-      "height": 768
+      "height": 768,
+      "alt": "Siding painted above a brick garage on a home exterior in Ontario",
+      "imageTitle": "Siding painting above a brick garage in Ontario"
     },
     {
       "id": 136,
@@ -113,7 +135,9 @@
       "location": "",
       "src": "/images/company/136-img-0913.webp",
       "width": 1024,
-      "height": 768
+      "height": 768,
+      "alt": "Two-storey siding repaint on a home exterior in Ontario",
+      "imageTitle": "Two-storey siding repaint in Ontario"
     },
     {
       "id": 140,
@@ -122,7 +146,9 @@
       "location": "",
       "src": "/images/company/140-img-5402.webp",
       "width": 1024,
-      "height": 768
+      "height": 768,
+      "alt": "Blue vinyl siding in Ontario — completed painting project",
+      "imageTitle": "Blue vinyl siding in Ontario — We Paint Siding project"
     },
     {
       "id": 142,
@@ -131,7 +157,9 @@
       "location": "",
       "src": "/images/company/142-img-5583.webp",
       "width": 960,
-      "height": 720
+      "height": 720,
+      "alt": "Dark siding on a bungalow in Ontario — completed painting project",
+      "imageTitle": "Dark siding on a bungalow in Ontario — We Paint Siding project"
     },
     {
       "id": 144,
@@ -140,7 +168,9 @@
       "location": "",
       "src": "/images/company/144-img-5584.webp",
       "width": 960,
-      "height": 720
+      "height": 720,
+      "alt": "Charcoal rear siding in Ontario — completed painting project",
+      "imageTitle": "Charcoal rear siding in Ontario — We Paint Siding project"
     },
     {
       "id": 146,
@@ -149,7 +179,9 @@
       "location": "",
       "src": "/images/company/146-img-5585.webp",
       "width": 1024,
-      "height": 768
+      "height": 768,
+      "alt": "Dark siding around a deck in Ontario — completed painting project",
+      "imageTitle": "Dark siding around a deck in Ontario — We Paint Siding project"
     },
     {
       "id": 150,
@@ -158,7 +190,9 @@
       "location": "",
       "src": "/images/company/150-img-6872.webp",
       "width": 964,
-      "height": 1024
+      "height": 1024,
+      "alt": "Grey siding and back deck in Ontario — completed painting project",
+      "imageTitle": "Grey siding and back deck in Ontario — We Paint Siding project"
     },
     {
       "id": 152,
@@ -167,7 +201,9 @@
       "location": "",
       "src": "/images/company/152-img-6873.webp",
       "width": 1024,
-      "height": 886
+      "height": 886,
+      "alt": "Two-tone vinyl exterior in Ontario — completed painting project",
+      "imageTitle": "Two-tone vinyl exterior in Ontario — We Paint Siding project"
     },
     {
       "id": 154,
@@ -176,7 +212,9 @@
       "location": "",
       "src": "/images/company/154-img-6874.webp",
       "width": 960,
-      "height": 821
+      "height": 821,
+      "alt": "Slate blue siding in Ontario — completed painting project",
+      "imageTitle": "Slate blue siding in Ontario — We Paint Siding project"
     },
     {
       "id": 161,
@@ -185,7 +223,9 @@
       "location": "",
       "src": "/images/company/161-img-9097s.webp",
       "width": 1024,
-      "height": 768
+      "height": 768,
+      "alt": "Siding and garage trim in Ontario — completed painting project",
+      "imageTitle": "Siding and garage trim in Ontario — We Paint Siding project"
     },
     {
       "id": 162,
@@ -194,7 +234,9 @@
       "location": "Etobicoke",
       "src": "/images/company/162-after-exterior-siding-painting.webp",
       "width": 1024,
-      "height": 768
+      "height": 768,
+      "alt": "Painted vinyl siding on a house exterior in Ontario",
+      "imageTitle": "Painted vinyl siding on a house exterior in Ontario"
     },
     {
       "id": 165,
@@ -203,7 +245,9 @@
       "location": "",
       "src": "/images/company/165-house-rear-spray-painted-grey-1024x768-1.webp",
       "width": 1200,
-      "height": 900
+      "height": 900,
+      "alt": "Painted grey siding on the rear of a house in Ontario",
+      "imageTitle": "Painted grey siding on the rear of a house in Ontario"
     },
     {
       "id": 168,
@@ -212,7 +256,9 @@
       "location": "",
       "src": "/images/company/168-vinyl-siding-olive-coloured-exterior-1024x768-1.webp",
       "width": 1200,
-      "height": 900
+      "height": 900,
+      "alt": "Olive green painted vinyl siding on a house exterior in Ontario",
+      "imageTitle": "Olive green painted vinyl siding on a house exterior in Ontario"
     },
     {
       "id": 212,
@@ -221,7 +267,9 @@
       "location": "",
       "src": "/images/company/212-img-1065.webp",
       "width": 1024,
-      "height": 768
+      "height": 768,
+      "alt": "Dark wood siding and garage doors in Ontario — completed painting project",
+      "imageTitle": "Dark wood siding and garage doors in Ontario — We Paint Siding project"
     },
     {
       "id": 225,
@@ -230,7 +278,9 @@
       "location": "",
       "src": "/images/company/225-img-9337.webp",
       "width": 1024,
-      "height": 768
+      "height": 768,
+      "alt": "Timber siding and porch trim in Ontario — completed painting project",
+      "imageTitle": "Timber siding and porch trim in Ontario — We Paint Siding project"
     },
     {
       "id": 229,
@@ -239,7 +289,9 @@
       "location": "",
       "src": "/images/company/229-blue-garage.webp",
       "width": 1024,
-      "height": 634
+      "height": 634,
+      "alt": "Blue wood-sided garage in Ontario — completed painting project",
+      "imageTitle": "Blue wood-sided garage in Ontario — We Paint Siding project"
     },
     {
       "id": 230,
@@ -248,7 +300,9 @@
       "location": "",
       "src": "/images/company/230-fresh-blue-siding-job-1536x1152-1-768x576.webp",
       "width": 768,
-      "height": 576
+      "height": 576,
+      "alt": "Blue wood siding with natural deck in Ontario — completed painting project",
+      "imageTitle": "Blue wood siding with natural deck in Ontario — We Paint Siding project"
     },
     {
       "id": 231,
@@ -257,7 +311,9 @@
       "location": "",
       "src": "/images/company/231-green-house-4.webp",
       "width": 1024,
-      "height": 680
+      "height": 680,
+      "alt": "Green wood siding in Ontario — completed painting project",
+      "imageTitle": "Green wood siding in Ontario — We Paint Siding project"
     },
     {
       "id": 232,
@@ -266,7 +322,9 @@
       "location": "",
       "src": "/images/company/232-green-siding-painted.webp",
       "width": 1024,
-      "height": 682
+      "height": 682,
+      "alt": "Green siding and dark garage doors in Ontario — completed painting project",
+      "imageTitle": "Green siding and dark garage doors in Ontario — We Paint Siding project"
     },
     {
       "id": 96,
@@ -275,7 +333,9 @@
       "location": "Orangeville",
       "src": "/images/company/096-orangeville-exterior-painting-front-after.webp",
       "width": 960,
-      "height": 720
+      "height": 720,
+      "alt": "Exterior repaint with white porch in Orangeville, Ontario — completed exterior painting project",
+      "imageTitle": "Exterior house painting before and after in Orangeville, Ontario"
     },
     {
       "id": 51,
@@ -284,7 +344,9 @@
       "location": "",
       "src": "/images/company/051-huge-house-after-brick-painting.webp",
       "width": 1002,
-      "height": 752
+      "height": 752,
+      "alt": "Dark painted brick exterior in Ontario — completed painting project",
+      "imageTitle": "Dark painted brick exterior in Ontario — We Paint Siding project"
     },
     {
       "id": 37,
@@ -293,7 +355,9 @@
       "location": "",
       "src": "/images/company/037-brick-painting.webp",
       "width": 1024,
-      "height": 768
+      "height": 768,
+      "alt": "Painted brick and garage doors in Ontario — completed painting project",
+      "imageTitle": "Painted brick and garage doors in Ontario — We Paint Siding project"
     },
     {
       "id": 38,
@@ -302,7 +366,9 @@
       "location": "",
       "src": "/images/company/038-brick-painting-1.webp",
       "width": 960,
-      "height": 720
+      "height": 720,
+      "alt": "Grey painted masonry in Ontario — completed painting project",
+      "imageTitle": "Grey painted masonry in Ontario — We Paint Siding project"
     },
     {
       "id": 45,
@@ -311,7 +377,9 @@
       "location": "",
       "src": "/images/company/045-img-2441-1.webp",
       "width": 1024,
-      "height": 768
+      "height": 768,
+      "alt": "White masonry finish in Ontario — completed painting project",
+      "imageTitle": "White masonry finish in Ontario — We Paint Siding project"
     },
     {
       "id": 46,
@@ -320,7 +388,9 @@
       "location": "",
       "src": "/images/company/046-img-6425.webp",
       "width": 1024,
-      "height": 768
+      "height": 768,
+      "alt": "Light painted brick with dark trim in Ontario — completed painting project",
+      "imageTitle": "Light painted brick with dark trim in Ontario — We Paint Siding project"
     },
     {
       "id": 107,
@@ -329,7 +399,9 @@
       "location": "",
       "src": "/images/company/107-img-0983.webp",
       "width": 800,
-      "height": 600
+      "height": 600,
+      "alt": "Stucco exterior with white trim in Ontario — completed painting project",
+      "imageTitle": "Stucco exterior with white trim in Ontario — We Paint Siding project"
     },
     {
       "id": 116,
@@ -338,7 +410,9 @@
       "location": "",
       "src": "/images/company/116-img-5460.webp",
       "width": 960,
-      "height": 720
+      "height": 720,
+      "alt": "Two-tone stucco and timber details in Ontario — completed painting project",
+      "imageTitle": "Two-tone stucco and timber details in Ontario — We Paint Siding project"
     },
     {
       "id": 118,
@@ -347,7 +421,9 @@
       "location": "",
       "src": "/images/company/118-img-5692.webp",
       "width": 800,
-      "height": 600
+      "height": 600,
+      "alt": "Stucco bungalow exterior in Ontario — completed painting project",
+      "imageTitle": "Stucco bungalow exterior in Ontario — We Paint Siding project"
     },
     {
       "id": 122,
@@ -356,7 +432,9 @@
       "location": "",
       "src": "/images/company/122-after-house-stucco-painting-white.webp",
       "width": 1280,
-      "height": 960
+      "height": 960,
+      "alt": "Stucco exterior after painting in white in Ontario",
+      "imageTitle": "Stucco painting before and after in Ontario"
     },
     {
       "id": 124,
@@ -365,7 +443,9 @@
       "location": "",
       "src": "/images/company/124-church-with-white-paint.webp",
       "width": 1024,
-      "height": 686
+      "height": 686,
+      "alt": "Painted church exterior in Ontario — completed painting project",
+      "imageTitle": "Painted church exterior in Ontario — We Paint Siding project"
     },
     {
       "id": 184,
@@ -374,7 +454,9 @@
       "location": "",
       "src": "/images/company/184-img-0229.webp",
       "width": 720,
-      "height": 960
+      "height": 960,
+      "alt": "Painted exterior window project in Ontario",
+      "imageTitle": "Painted exterior window project in Ontario"
     },
     {
       "id": 70,
@@ -383,7 +465,9 @@
       "location": "Oakville",
       "src": "/images/company/070-eavestroughs-spray-painting-black-oakville-1024x768-1-scaled.webp",
       "width": 1280,
-      "height": 960
+      "height": 960,
+      "alt": "Black painted eavestroughs, soffit and fascia on a house exterior",
+      "imageTitle": "Painting aluminum eavestroughs black"
     },
     {
       "id": 72,
@@ -392,7 +476,9 @@
       "location": "",
       "src": "/images/company/072-white-eavestrough-soffits-spray-painter.webp",
       "width": 1200,
-      "height": 900
+      "height": 900,
+      "alt": "White soffits and fascia in Ontario — completed painting project",
+      "imageTitle": "White soffits and fascia in Ontario — We Paint Siding project"
     },
     {
       "id": 171,
@@ -401,7 +487,9 @@
       "location": "",
       "src": "/images/company/171-img-0123.webp",
       "width": 800,
-      "height": 600
+      "height": 600,
+      "alt": "Dark window and exterior trim in Ontario — completed painting project",
+      "imageTitle": "Dark window and exterior trim in Ontario — We Paint Siding project"
     },
     {
       "id": 191,
@@ -410,7 +498,9 @@
       "location": "",
       "src": "/images/company/191-img-0681.webp",
       "width": 768,
-      "height": 1024
+      "height": 1024,
+      "alt": "Painted exterior preparation and protection in Ontario",
+      "imageTitle": "Painted exterior preparation and protection in Ontario"
     },
     {
       "id": 196,
@@ -419,7 +509,9 @@
       "location": "",
       "src": "/images/company/196-img-5430.webp",
       "width": 800,
-      "height": 600
+      "height": 600,
+      "alt": "Painted soffit and fascia on a house exterior in Ontario",
+      "imageTitle": "Soffit and fascia painting near me"
     },
     {
       "id": 197,
@@ -428,7 +520,9 @@
       "location": "",
       "src": "/images/company/197-img-5556.webp",
       "width": 960,
-      "height": 720
+      "height": 720,
+      "alt": "Dark trim on upper windows in Ontario — completed painting project",
+      "imageTitle": "Dark trim on upper windows in Ontario — We Paint Siding project"
     },
     {
       "id": 200,
@@ -437,7 +531,9 @@
       "location": "",
       "src": "/images/company/200-img-6941.webp",
       "width": 960,
-      "height": 720
+      "height": 720,
+      "alt": "Painted exterior door and window project in Ontario",
+      "imageTitle": "Painted exterior door and window project in Ontario"
     },
     {
       "id": 201,
@@ -446,7 +542,9 @@
       "location": "",
       "src": "/images/company/201-img-9336.webp",
       "width": 1024,
-      "height": 768
+      "height": 768,
+      "alt": "Dark double garage doors in Ontario — completed painting project",
+      "imageTitle": "Dark double garage doors in Ontario — We Paint Siding project"
     },
     {
       "id": 205,
@@ -455,7 +553,9 @@
       "location": "Milton",
       "src": "/images/company/205-milton-garage-painting.webp",
       "width": 1024,
-      "height": 768
+      "height": 768,
+      "alt": "Garage doors after repainting in Milton, Ontario",
+      "imageTitle": "Garage door painting before and after in Milton, Ontario"
     },
     {
       "id": 208,
@@ -464,7 +564,9 @@
       "location": "Hamilton",
       "src": "/images/company/208-eaves-soffits-windows-painted-hamilton.webp",
       "width": 1024,
-      "height": 1024
+      "height": 1024,
+      "alt": "Painted eaves, soffits and windows on a house exterior",
+      "imageTitle": "Painting soffit and fascia"
     },
     {
       "id": 209,
@@ -473,7 +575,9 @@
       "location": "",
       "src": "/images/company/209-exterior-vinyl-windows-painted-black.webp",
       "width": 960,
-      "height": 720
+      "height": 720,
+      "alt": "Black-painted vinyl windows in Ontario — completed painting project",
+      "imageTitle": "Black-painted vinyl windows in Ontario — We Paint Siding project"
     },
     {
       "id": 64,
@@ -482,7 +586,9 @@
       "location": "",
       "src": "/images/company/064-after-masonry-painting-commercial.webp",
       "width": 1280,
-      "height": 960
+      "height": 960,
+      "alt": "Commercial masonry repaint in Ontario — completed painting project",
+      "imageTitle": "Commercial masonry repaint in Ontario — We Paint Siding project"
     },
     {
       "id": 66,
@@ -491,7 +597,9 @@
       "location": "Georgetown",
       "src": "/images/company/066-commercial-painting-inc-georgetown-1536x1152-1.webp",
       "width": 1280,
-      "height": 960
+      "height": 960,
+      "alt": "Commercial exterior repaint in Georgetown, Ontario — completed painting project",
+      "imageTitle": "Commercial exterior repaint in Georgetown, Ontario — We Paint Siding project"
     },
     {
       "id": 67,
@@ -500,7 +608,9 @@
       "location": "Mississauga",
       "src": "/images/company/067-spray-paint-painting-mississauga.webp",
       "width": 1280,
-      "height": 960
+      "height": 960,
+      "alt": "Commercial building spray painting project by We Paint Siding",
+      "imageTitle": "Commercial spray painting project — We Paint Siding"
     },
     {
       "id": 83,
@@ -509,7 +619,9 @@
       "location": "",
       "src": "/images/company/083-img-5131-1024x768.webp",
       "width": 1024,
-      "height": 768
+      "height": 768,
+      "alt": "Commercial storefront repaint in Ontario — completed painting project",
+      "imageTitle": "Commercial storefront repaint in Ontario — We Paint Siding project"
     },
     {
       "id": 87,
@@ -518,7 +630,9 @@
       "location": "Nobleton",
       "src": "/images/company/087-pics-12-stokes-drive-nobleton-on2026-07-30-pictures-4.webp",
       "width": 1024,
-      "height": 768
+      "height": 768,
+      "alt": "Exterior finish with contrasting trim in Nobleton, Ontario — completed painting project",
+      "imageTitle": "Exterior finish with contrasting trim in Nobleton, Ontario — We Paint Siding project"
     },
     {
       "id": 125,
@@ -527,7 +641,9 @@
       "location": "",
       "src": "/images/company/125-commercial-job-4-1536x1024.webp",
       "width": 1024,
-      "height": 682
+      "height": 682,
+      "alt": "Commercial building painting project by We Paint Siding",
+      "imageTitle": "Commercial painting project — We Paint Siding"
     }
   ],
   "comparisons": [
@@ -537,12 +653,16 @@
       "before": {
         "src": "/images/projects/halton-hills-maibec-siding-staining-front-before.webp",
         "width": 1080,
-        "height": 810
+        "height": 810,
+        "alt": "Maibec siding before staining in Halton Hills, Ontario",
+        "imageTitle": "Maibec siding stain before painting in Halton Hills, Ontario"
       },
       "after": {
         "src": "/images/company/094-halton-hills-maibec-siding-staining-front-after.webp",
         "width": 1200,
-        "height": 900
+        "height": 900,
+        "alt": "Maibec siding stain after painting in Halton Hills, Ontario",
+        "imageTitle": "Maibec siding stain in Halton Hills, Ontario"
       }
     },
     {
@@ -551,12 +671,16 @@
       "before": {
         "src": "/images/projects/orangeville-exterior-painting-front-before.webp",
         "width": 1080,
-        "height": 810
+        "height": 810,
+        "alt": "Exterior and porch before repainting in Orangeville, Ontario",
+        "imageTitle": "Exterior and porch repaint before painting in Orangeville, Ontario"
       },
       "after": {
         "src": "/images/company/096-orangeville-exterior-painting-front-after.webp",
         "width": 960,
-        "height": 720
+        "height": 720,
+        "alt": "Exterior and porch repaint after painting in Orangeville, Ontario",
+        "imageTitle": "Exterior house painting before and after in Orangeville, Ontario"
       }
     },
     {
@@ -564,12 +688,16 @@
       "before": {
         "src": "/images/company/123-before-stucco-painting-dirty-house.webp",
         "width": 1280,
-        "height": 960
+        "height": 960,
+        "alt": "Stucco exterior before painting in Ontario",
+        "imageTitle": "Stucco painting before and after in Ontario"
       },
       "after": {
         "src": "/images/company/122-after-house-stucco-painting-white.webp",
         "width": 1280,
-        "height": 960
+        "height": 960,
+        "alt": "Stucco exterior after painting in white in Ontario",
+        "imageTitle": "Stucco painting before and after in Ontario"
       }
     },
     {
@@ -578,12 +706,16 @@
       "before": {
         "src": "/images/company/206-milton-garage-paintings.webp",
         "width": 800,
-        "height": 600
+        "height": 600,
+        "alt": "Garage doors before repainting in Milton, Ontario",
+        "imageTitle": "Garage door painting before and after in Milton, Ontario"
       },
       "after": {
         "src": "/images/company/205-milton-garage-painting.webp",
         "width": 1024,
-        "height": 768
+        "height": 768,
+        "alt": "Garage doors after repainting in Milton, Ontario",
+        "imageTitle": "Garage door painting before and after in Milton, Ontario"
       }
     }
   ]

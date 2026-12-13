@@ -46,287 +46,332 @@
   "aluminum-painting": {
     "overview": {
       "src": "/images/spray/siding-spray.webp",
-      "alt": "Illustrative professional airless spray painting on protected blue-gray exterior siding",
+      "alt": "Spray painting aluminum siding on a home exterior in Ontario",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "title": "Spray painting aluminum siding on a home exterior in Ontario"
     },
     "scope-0": {
       "src": "/images/vinyl-design/vinyl-detail.webp",
-      "alt": "Illustrative finished aluminum painting surface and architectural details",
+      "alt": "Aluminum lap siding painted in Ontario",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "title": "Aluminum lap siding painted in Ontario"
     },
     "coordinate": {
       "src": "/images/spray/window-trim-spray.webp",
-      "alt": "Illustrative professional spray finishing of white exterior window trim with surrounding surfaces masked",
+      "alt": "Spray finishing of white exterior window trim with surrounding surfaces masked in Ontario",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "title": "Spray finishing of white exterior window trim with surrounding surfaces masked in Ontario"
     },
     "faq": {
       "src": "/images/subservices/vinyl-siding-painting/hero.webp",
-      "alt": "Illustrative finished aluminum painting surface and architectural details",
+      "alt": "Chalk test on aluminum siding in Ontario",
       "width": 1440,
-      "height": 960
+      "height": 960,
+      "title": "Chalk test on aluminum siding in Ontario"
     }
   },
   "wood-siding-painting": {
     "overview": {
       "src": "/images/spray/siding-spray-detail.webp",
-      "alt": "Illustrative close-up of airless spray application beside masked exterior window trim",
+      "alt": "Spray painting wood siding on a home exterior in Ontario",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "title": "Spray painting wood siding on a home exterior in Ontario"
     },
     "scope-0": {
       "src": "/images/before-after/wood-after.webp",
-      "alt": "Illustrative finished wood siding painting surface and architectural details",
+      "alt": "Wood siding painting before and after in Ontario",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "title": "Wood siding painting before and after in Ontario"
     },
     "scope-1": {
       "src": "/images/spray/exterior-spray-equipment.webp",
-      "alt": "Illustrative airless paint sprayer, hose and spray gun on a protected porch",
+      "alt": "Wood siding preparation and masking in Ontario",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "title": "Wood siding preparation and masking in Ontario"
     },
     "coordinate": {
       "src": "/images/spray/window-trim-spray.webp",
-      "alt": "Illustrative professional spray finishing of white exterior window trim with surrounding surfaces masked",
+      "alt": "Spray finishing of white exterior window trim with surrounding surfaces masked in Ontario",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "title": "Spray finishing of white exterior window trim with surrounding surfaces masked in Ontario"
     },
     "process": {
       "src": "/images/spray/exterior-spray-team.webp",
-      "alt": "Illustrative spray-painting team working on carefully masked exterior siding",
+      "alt": "How to paint wood siding like a professional in Ontario",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "title": "How to paint wood siding like a professional in Ontario"
     },
     "faq": {
       "src": "/images/approved-home/slate-house.webp",
-      "alt": "Illustrative finished wood siding painting surface and architectural details",
+      "alt": "Paint or stain wood siding in Ontario",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "title": "Paint or stain wood siding in Ontario"
     }
   },
   "brick-painting": {
     "overview": {
       "src": "/images/spray/masonry-spray.webp",
-      "alt": "Illustrative professional spray application of masonry coating to an exterior brick wall",
+      "alt": "Spray painting brick on a home exterior in Ontario",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "title": "Spray painting brick on a home exterior in Ontario"
     },
     "scope-0": {
       "src": "/images/approved-home/brick.webp",
-      "alt": "Illustrative finished brick painting surface and architectural details",
+      "alt": "Freshly painted brick house in Ontario",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "title": "Freshly painted brick house in Ontario"
     },
     "coordinate": {
       "src": "/images/spray/window-trim-spray.webp",
-      "alt": "Illustrative professional spray finishing of white exterior window trim with surrounding surfaces masked",
+      "alt": "Spray finishing of white exterior window trim with surrounding surfaces masked in Ontario",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "title": "Spray finishing of white exterior window trim with surrounding surfaces masked in Ontario"
     },
     "faq": {
       "src": "/images/before-after/brick-after.webp",
-      "alt": "Illustrative finished brick painting surface and architectural details",
+      "alt": "Brick painting before and after in Ontario",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "title": "Brick painting before and after in Ontario"
     }
   },
   "exterior-stucco-painting": {
     "overview": {
       "src": "/images/spray/stucco-spray.webp",
-      "alt": "Illustrative airless spray application on a stucco wall beside a protected window",
+      "alt": "Airless spray painting stucco in Ontario",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "title": "Airless spray painting stucco in Ontario"
     },
     "scope-0": {
       "src": "/images/before-after/stucco-after.webp",
-      "alt": "Illustrative finished exterior stucco painting surface and architectural details",
+      "alt": "Stucco painting before and after in Ontario",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "title": "Stucco painting before and after in Ontario"
     },
     "scope-1": {
       "src": "/images/spray/exterior-spray-equipment.webp",
-      "alt": "Illustrative airless paint sprayer, hose and spray gun on a protected porch",
+      "alt": "Airless paint sprayer hose and spray gun for stucco painting in Ontario",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "title": "Airless paint sprayer hose and spray gun for stucco painting in Ontario"
     },
     "coordinate": {
       "src": "/images/spray/window-trim-spray.webp",
-      "alt": "Illustrative professional spray finishing of white exterior window trim with surrounding surfaces masked",
+      "alt": "Spray finishing of white exterior window trim with surrounding surfaces masked in Ontario",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "title": "Spray finishing of white exterior window trim with surrounding surfaces masked in Ontario"
     },
     "process": {
       "src": "/images/vinyl-design/vinyl-preparation.webp",
-      "alt": "Illustrative window protection and masking before exterior spray painting",
+      "alt": "Stucco painting preparation and masking in Ontario",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "title": "Stucco painting preparation and masking in Ontario"
     },
     "faq": {
       "src": "/images/subservices/brick-painting/hero.webp",
-      "alt": "Illustrative finished exterior stucco painting surface and architectural details",
+      "alt": "Freshly painted brick exterior on a home in Ontario",
       "width": 1440,
-      "height": 960
+      "height": 960,
+      "title": "Freshly painted brick exterior on a home in Ontario"
     }
   },
   "eavestrough-fascia-painting": {
     "overview": {
       "src": "/images/spray/fascia-spray.webp",
-      "alt": "Illustrative spray finishing of exterior fascia from a secure scaffold platform",
+      "alt": "Spray painting fascia on a house exterior",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "title": "How to paint aluminum eavestrough"
     },
     "scope-0": {
       "src": "/images/before-after/trim-after.webp",
-      "alt": "Illustrative finished eavestrough fascia painting surface and architectural details",
+      "alt": "Painted soffit and fascia on a house exterior",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "title": "Painting soffit and fascia"
     },
     "scope-1": {
       "src": "/images/spray/exterior-spray-equipment.webp",
-      "alt": "Illustrative airless paint sprayer, hose and spray gun on a protected porch",
+      "alt": "Spray equipment for painting eavestroughs",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "title": "Best paint for eavestrough"
     },
     "coordinate": {
       "src": "/images/spray/window-trim-spray.webp",
-      "alt": "Illustrative professional spray finishing of white exterior window trim with surrounding surfaces masked",
+      "alt": "Spray painting window trim beside painted fascia",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "title": "Painting soffit and fascia"
     },
     "process": {
       "src": "/images/vinyl-design/vinyl-preparation.webp",
-      "alt": "Illustrative window protection and masking before exterior spray painting",
+      "alt": "Preparing a vinyl surface for painting",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "title": "Can you paint aluminum eavestrough"
     },
     "faq": {
       "src": "/images/approved-home/house.webp",
-      "alt": "Illustrative finished eavestrough fascia painting surface and architectural details",
+      "alt": "Painted fascia and soffit on a house exterior",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "title": "Fascia and soffit painting"
     }
   },
   "window-painting": {
     "overview": {
       "src": "/images/spray/window-trim-spray.webp",
-      "alt": "Illustrative professional spray finishing of white exterior window trim with surrounding surfaces masked",
+      "alt": "Professional spray finishing of white exterior window trim with surrounding surfaces masked in Ontario",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "title": "Professional spray finishing of white exterior window trim with surrounding surfaces masked in Ontario"
     },
     "scope-0": {
       "src": "/images/approved-home/brick.webp",
-      "alt": "Illustrative finished window painting surface and architectural details",
+      "alt": "Finished exterior brick painting surface and architectural details in Ontario",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "title": "Finished exterior brick painting surface and architectural details in Ontario"
     },
     "scope-1": {
       "src": "/images/spray/exterior-spray-equipment.webp",
-      "alt": "Illustrative airless paint sprayer, hose and spray gun on a protected porch",
+      "alt": "Airless paint sprayer, hose and spray gun on a protected porch in Ontario",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "title": "Airless paint sprayer, hose and spray gun on a protected porch in Ontario"
     },
     "coordinate": {
       "src": "/images/spray/fascia-spray.webp",
-      "alt": "Illustrative spray finishing of exterior fascia from a secure scaffold platform",
+      "alt": "Spray finishing of exterior fascia from a scaffold platform in Ontario",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "title": "Spray finishing of exterior fascia from a scaffold platform in Ontario"
     },
     "process": {
       "src": "/images/vinyl-design/vinyl-preparation.webp",
-      "alt": "Illustrative window protection and masking before exterior spray painting",
+      "alt": "Window protection and masking before exterior spray painting in Ontario",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "title": "Window protection and masking before exterior spray painting in Ontario"
     },
     "after": {
       "src": "/images/v2/brick.webp",
-      "alt": "Illustrative finished window painting surface and architectural details",
+      "alt": "Finished exterior brick painting surface and architectural details in Ontario",
       "width": 1254,
-      "height": 1254
+      "height": 1254,
+      "title": "Finished exterior brick painting surface and architectural details in Ontario"
     },
     "faq": {
       "src": "/images/vinyl-design/vinyl-detail.webp",
-      "alt": "Illustrative finished window painting surface and architectural details",
+      "alt": "Finished exterior window painting surface and architectural details in Ontario",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "title": "Finished exterior window painting surface and architectural details in Ontario"
     }
   },
   "door-painting": {
     "overview": {
       "src": "/images/spray/exterior-door-spray.webp",
-      "alt": "Illustrative airless spray finishing of a navy exterior door on a protected porch",
+      "alt": "Airless spray finishing of a navy exterior door on a protected porch in Ontario",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "title": "Airless spray finishing of a navy exterior door on a protected porch in Ontario"
     },
     "scope-0": {
       "src": "/images/before-after/door-after.webp",
-      "alt": "Illustrative finished door painting surface and architectural details",
+      "alt": "Finished door painting surface and architectural details in Ontario",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "title": "Finished door painting surface and architectural details in Ontario"
     },
     "scope-1": {
       "src": "/images/spray/exterior-spray-equipment.webp",
-      "alt": "Illustrative airless paint sprayer, hose and spray gun on a protected porch",
+      "alt": "Airless paint sprayer, hose and spray gun ready for commercial exterior work",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "title": "Airless spray equipment for commercial exterior painting"
     },
     "coordinate": {
       "src": "/images/spray/window-trim-spray.webp",
-      "alt": "Illustrative professional spray finishing of white exterior window trim with surrounding surfaces masked",
+      "alt": "Professional spray finishing of commercial window trim with surrounding surfaces masked",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "title": "Spray finishing commercial window trim with surrounding surfaces masked"
     },
     "process": {
       "src": "/images/vinyl-design/vinyl-preparation.webp",
-      "alt": "Illustrative window protection and masking before exterior spray painting",
+      "alt": "Window protection and masking before commercial exterior spray painting",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "title": "Masking and protection before commercial spray painting"
     },
     "faq": {
       "src": "/images/v2/door.webp",
-      "alt": "Illustrative finished door painting surface and architectural details",
+      "alt": "Finished door painting surface and architectural details in Ontario",
       "width": 1254,
-      "height": 1254
+      "height": 1254,
+      "title": "Finished door painting surface and architectural details in Ontario"
     }
   },
   "commercial-painting": {
     "overview": {
       "src": "/images/spray/commercial-spray.webp",
-      "alt": "Illustrative airless spray finishing of commercial metal cladding beside masked storefront glass",
+      "alt": "Airless spray finishing of commercial metal cladding beside masked storefront glass",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "title": "Spray painting commercial metal cladding beside a masked storefront"
     },
     "scope-0": {
       "src": "/images/exterior/commercial.webp",
-      "alt": "Illustrative finished commercial painting surface and architectural details",
+      "alt": "Finished commercial painting surface with coordinated architectural details",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "title": "Finished commercial painting on a building exterior"
     },
     "scope-1": {
       "src": "/images/spray/exterior-spray-equipment.webp",
-      "alt": "Illustrative airless paint sprayer, hose and spray gun on a protected porch",
+      "alt": "Airless paint sprayer, hose and spray gun ready for commercial exterior work",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "title": "Airless spray equipment for commercial exterior painting"
     },
     "coordinate": {
       "src": "/images/spray/window-trim-spray.webp",
-      "alt": "Illustrative professional spray finishing of white exterior window trim with surrounding surfaces masked",
+      "alt": "Professional spray finishing of commercial window trim with surrounding surfaces masked",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "title": "Spray finishing commercial window trim with surrounding surfaces masked"
     },
     "process": {
       "src": "/images/vinyl-design/vinyl-preparation.webp",
-      "alt": "Illustrative window protection and masking before exterior spray painting",
+      "alt": "Window protection and masking before commercial exterior spray painting",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "title": "Masking and protection before commercial spray painting"
     },
     "faq": {
       "src": "/images/about/office.webp",
-      "alt": "Illustrative finished commercial painting surface and architectural details",
+      "alt": "Coordinated commercial reception in Ontario",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "title": "Coordinated commercial reception in Ontario"
     }
   }
 }

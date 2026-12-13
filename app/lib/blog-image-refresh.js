@@ -27,7 +27,7 @@ export function refreshBlogImages(db) {
       const photo = bySection.get(++section);
       if (!photo) return closingTag;
       return closingTag + '<img src="' + escapeHtml(photo.src) + '" alt="' +
-        escapeHtml(photo.alt) + '" loading="lazy">';
+        escapeHtml(photo.alt) + '" title="' + escapeHtml(photo.title || photo.alt) + '" loading="lazy">';
     });
 
     if (section < Math.max(...bySection.keys())) {

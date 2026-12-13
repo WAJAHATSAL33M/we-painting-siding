@@ -7,7 +7,7 @@ const description = 'Siding painting for sound vinyl, aluminum and wood. We Pain
 const url = 'https://wepaintsiding.com/';
 const image = {
   url: '/images/company/035-stunning-house-with-fresh-white-siding.webp',
-  alt: 'White siding and a covered porch on a two-storey home',
+  alt: 'White aluminum siding on a home exterior in Ontario',
 };
 
 export const metadata = {
