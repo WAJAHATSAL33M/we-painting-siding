@@ -9,7 +9,7 @@ export default function RelatedProjectGrid({ projects }) {
     <div className="project-grid">
       {projects.slice(0, limit).map(project => <article key={project.id}>
         <a href={'/our-work#' + project.id}>
-          <ProjectPhoto photo={project.cover} alt={project.cover.alt} crop/>
+          <ProjectPhoto photo={project.cover} alt={project.cover.alt}/>
           <div className="project-card-copy">
             <h3>{project.title}</h3>
             {project.location && <p>{project.location}</p>}

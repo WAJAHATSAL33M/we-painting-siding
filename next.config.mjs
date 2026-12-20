@@ -29,11 +29,6 @@ function contentSecurityPolicy(measurementEnabled) {
 
 export default {
   poweredByHeader: false,
-  images: {
-    deviceSizes: [480, 640, 750, 828, 960, 1080, 1280, 1440, 1680, 1920, 2048, 2560, 3840],
-    imageSizes: [32, 48, 64, 96, 128, 256, 320, 384],
-    qualities: [75, 82],
-  },
   async redirects() {
     return [
       // Existing redirects (unchanged, 23 Nov 2026)
