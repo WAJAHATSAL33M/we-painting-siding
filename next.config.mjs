@@ -95,6 +95,10 @@ export default {
           { key: 'Content-Security-Policy', value: contentSecurityPolicy(true) },
         ],
       },
+      {
+        source: '/images/project-gallery/:path*',
+        headers: [{ key: 'Cache-Control', value: 'public, max-age=31536000, immutable' }],
+      },
       ...['/admin-wps/:path*', '/api/:path*'].map(source => ({
         source,
         headers: [{ key: 'Content-Security-Policy', value: contentSecurityPolicy(false) }],

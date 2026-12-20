@@ -1,7 +1,7 @@
 import { SiteHeader, SiteFooter } from '../components/site-chrome';
 import { ProjectGallery, ProjectPhoto } from './project-gallery';
-import Comparison from './comparison';
-import projects from '../data/work-projects.json';
+import { ComparisonGallery } from './comparison';
+import { workProjects, legacyProjects, comparisons } from '../lib/project-gallery';
 import '../approved-homepage.css';
 import './work.css';
 
@@ -12,7 +12,7 @@ export const metadata = {
 };
 
 export default function WorkPage() {
-  const hero = projects.gallery.find(project => project.id === projects.featured[0]);
+  const hero = legacyProjects.gallery.find(project => project.id === legacyProjects.featured[0]);
   return <div className="approved-site project-site">
     <a className="ah-skip" href="#main-content">Skip to content</a>
     <SiteHeader/>
@@ -28,17 +28,12 @@ export default function WorkPage() {
           <figure><ProjectPhoto photo={hero} alt={hero.alt||hero.title} title={hero.imageTitle||hero.title} priority/><figcaption>{hero.title} · {hero.location}</figcaption></figure>
         </div>
       </section>
-      <ProjectGallery projects={projects.gallery}/>
+      <ProjectGallery projects={[...workProjects, ...legacyProjects.gallery]}/>
       <section className="project-compare-section" id="comparisons" aria-labelledby="project-compare-title">
         <div className="ah-container">
           <h2 id="project-compare-title">Before and after</h2>
           <p>Drag the slider or use your arrow keys to compare photos of the same property.</p>
-          <div className="project-compare-grid">
-            {projects.comparisons.map(pair => <article key={pair.title}>
-              <Comparison pair={pair} title={pair.title}/>
-              <div className="project-card-copy"><h3>{pair.title}</h3>{pair.location&&<p>{pair.location}</p>}</div>
-            </article>)}
-          </div>
+          <ComparisonGallery pairs={comparisons}/>
         </div>
       </section>
       <section className="project-cta"><div className="ah-container"><div><h2>Planning a repaint?</h2><p>Send photos of your property and tell us what you’d like to change.</p></div><a className="ah-button" href="/contact#quote">Request a Free Quote</a></div></section>
