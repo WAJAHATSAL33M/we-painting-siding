@@ -21,6 +21,7 @@ const names = {
 
 export const workProjects = portfolio.projects.map(project => ({
   ...project,
+  cover: project.photos.find(photo => photo.width >= 1000 && photo.height >= 700) ?? project.photos[0],
   categories: Array.from(new Set(project.services.map(service => names[service]).filter(Boolean))),
 }));
 

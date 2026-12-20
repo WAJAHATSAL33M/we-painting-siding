@@ -25,10 +25,13 @@ export default function WorkPage() {
             <p>See how we’ve refreshed siding, brick, trim and commercial buildings across the GTA and surrounding areas.</p>
             <div className="project-actions"><a className="ah-button" href="#painting-gallery">Browse project photos</a><a className="ah-text-link" href="#comparisons">See before and after ↓</a></div>
           </div>
-          <figure><ProjectPhoto photo={hero} alt={hero.alt||hero.title} title={hero.imageTitle||hero.title} priority/><figcaption>{hero.title} · {hero.location}</figcaption></figure>
+          <figure><ProjectPhoto photo={hero} alt={hero.alt||hero.title} title={hero.imageTitle||hero.title} priority sizes="(max-width: 767px) 95vw, (max-width: 1760px) 52vw, 880px"/><figcaption>{hero.title} · {hero.location}</figcaption></figure>
         </div>
       </section>
-      <ProjectGallery projects={[...workProjects, ...legacyProjects.gallery]}/>
+      <ProjectGallery projects={[
+        ...workProjects.map(({ id, title, location, categories, cover }) => ({ id, title, location, categories, cover })),
+        ...legacyProjects.gallery,
+      ]}/>
       <section className="project-compare-section" id="comparisons" aria-labelledby="project-compare-title">
         <div className="ah-container">
           <h2 id="project-compare-title">Before and after</h2>
