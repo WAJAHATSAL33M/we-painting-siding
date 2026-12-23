@@ -231,13 +231,85 @@ body .project-site .project-hero figcaption { color: #e4f1f8; padding: 8px 14px;
   body .project-site .project-hero figure img { height: clamp(220px, 55vw, 380px); min-height: 0; }
 }
 
-body .approved-site .wps-early-quote {
-  padding-block: clamp(26px, 4vw, 52px);
-  scroll-margin-top: 96px;
+body .approved-site .wps-hero-quote-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, min(46%, 490px));
+  grid-template-areas: "copy quote" "media quote";
+  grid-template-rows: auto 1fr;
+  align-items: start;
+  column-gap: clamp(24px, 4vw, 64px);
+  row-gap: 20px;
 }
 
-@media (max-width: 767px) {
-  body .approved-site .wps-early-quote form {
-    grid-row: 1;
+body .approved-site .wps-hero-quote-copy { grid-area: copy; min-width: 0; }
+body .approved-site .wps-hero-quote-media { grid-area: media; min-width: 0; min-height: 0; }
+body .approved-site .wps-hero-quote-layout > .wps-hero-quote-card { grid-area: quote; }
+body .approved-site .wps-hero-quote-card,
+body .project-site .wps-hero-quote-work > .wps-hero-quote-card {
+  align-self: start;
+  width: 100%;
+  min-width: 0;
+  padding: 0;
+  scroll-margin-top: 100px;
+}
+
+body .approved-site .wps-hero-quote-card .wps-quote {
+  padding: clamp(16px, 2.4vw, 28px);
+  scroll-margin-top: 100px;
+}
+body .approved-site .wps-hero-quote-card .wps-quote fieldset { margin-block: 10px; }
+body .approved-site .wps-hero-quote-card .wps-quote textarea { min-height: 66px; height: 66px; }
+body .approved-site .wps-hero-quote-card .wps-quote .ah-button { margin-top: 10px; }
+body .approved-site .wps-hero-quote-card .wps-quote-error { color: #9b1b30; }
+body .approved-site .wps-hero-quote-card .wps-quote-consent a { color: #0865a6; }
+
+body .approved-site .wps-hero-quote-home {
+  grid-template-areas: "copy quote";
+  grid-template-rows: auto;
+  align-items: center;
+}
+body .approved-site .wps-hero-quote-home .ah-hero-panel { width: auto; }
+body .approved-site .wps-hero-quote-home .wps-hero-quote-card { align-self: center; }
+
+body .approved-site .wps-hero-quote-location .lm-hero-copy { width: auto; }
+body .approved-site .wps-hero-quote-location .lm-hero-photo {
+  position: relative;
+  inset: auto;
+  z-index: 0;
+  aspect-ratio: auto;
+}
+
+body .approved-site :is(.wps-hero-quote-hub, .wps-hero-quote-about, .wps-hero-quote-work) {
+  padding: clamp(20px, 3vw, 44px);
+}
+body .approved-site :is(.wps-hero-quote-hub, .wps-hero-quote-about, .wps-hero-quote-work) .wps-hero-quote-copy {
+  padding: 0;
+}
+body .approved-site .wps-hero-quote-media img {
+  display: block;
+  width: 100%;
+  height: clamp(200px, 24vw, 370px);
+  min-height: 0;
+  max-height: none;
+  aspect-ratio: auto;
+  object-fit: cover;
+  border-radius: 6px;
+}
+body .approved-site .wps-hero-quote-work .wps-hero-quote-media img { height: clamp(200px, 24vw, 370px); }
+body .approved-site .warranty-hero-inner.wps-hero-quote-layout { align-items: start; }
+
+@media (max-width: 800px) {
+  body .approved-site .wps-hero-quote-layout {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "copy" "quote" "media";
+    grid-template-rows: auto;
+    gap: 20px;
+  }
+  body .approved-site .wps-hero-quote-home {
+    grid-template-areas: "copy" "quote";
+    padding-block-end: 24px;
+  }
+  body .approved-site .wps-hero-quote-layout .wps-hero-quote-media img {
+    height: clamp(200px, 55vw, 335px);
   }
 }
