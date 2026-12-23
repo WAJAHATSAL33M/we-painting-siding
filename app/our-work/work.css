@@ -46,8 +46,6 @@
   .project-grid { grid-template-columns: 1fr; }
 }
 
-.project-related { background: #edf5fb; }
-.project-related .project-grid { margin-top: 22px; }
 .project-card-open { display: block; width: 100%; padding: 0; border: 0; text-align: left; background: transparent; color: inherit; }
 .project-grid :is(a, button):focus-visible { outline: 3px solid #0766aa; outline-offset: -3px; }
 .project-dialog {
