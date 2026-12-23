@@ -1,4 +1,5 @@
 'use client';
+import EarlyServiceQuote from '../components/early-service-quote';
 import ServiceWarranty from '../components/service-warranty';
 import { exteriorServicePath } from '../data/exterior-service-path';
 import CompanyImage from '../components/company-image';
@@ -11,7 +12,7 @@ import AreaMap from '../components/area-map';
 import {SiteFooter} from '../components/site-chrome';
 import {Navigation} from '../components/approved-homepage';
 import {Icon} from '../components/site-home';
-const quote='/contact#quote';
+const quote='#quote';
 function Arrow(){return <svg className="ah-arrow" viewBox="0 0 28 16" fill="none" aria-hidden="true"><path d="M1 8h24M19 2l6 6-6 6" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"/></svg>}
 function Button({href=quote,children,outline=false}){return <a href={href} className={'ah-button'+(outline?' ah-outline':'')}>{children}<Arrow/></a>}
 function Photo({src,alt,title,priority=false}){return <CompanyImage src={'/images/'+src+'.webp'} alt={alt} title={title||alt} width="1536" height="1024" loading={priority?'eager':'lazy'} fetchPriority={priority?'high':undefined}/>}
@@ -27,6 +28,7 @@ const faqs=[['Which exterior surfaces can be painted?','We can paint most exteri
 function Footer(){return <SiteFooter/>}
 export default function ReferenceExterior({ projects }){return <div className="approved-site re-exterior"><a className="ah-skip" href="#main-content">Skip to content</a><Navigation current="exterior" quoteHref={quote}/><main id="main-content">
 <section className="re-hero"><div className="ah-container"><nav className="re-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span>Exterior Painting</span></nav><div className="re-hero-grid"><div className="re-hero-copy"><Eyebrow>Exterior Painting · Ontario</Eyebrow><h1>A fresh look.<br/>{' '}<em>A lasting impression.</em></h1><p>Exterior painting for homes and commercial properties across Ontario.</p><div className="re-actions"><Button>Request an Exterior Painting Quote</Button><Button href="#exterior-services" outline>Explore Our Services</Button></div><div className="re-hero-marks">{[['home','Siding & masonry'],['cabinet','Windows & doors'],['building','Residential & commercial']].map(([icon,text])=><div key={text}><SurfaceIcon name={icon}/><span>{text}</span></div>)}</div></div><div className="re-hero-photo"><Photo src="contact/house" alt="Fresh white and charcoal exterior on a contemporary Ontario home" title="Freshly painted exterior on a contemporary Ontario home" priority/></div></div></div></section>
+<EarlyServiceQuote title="Exterior Painting"/>
 <div className="re-service-rail"><div className="ah-container">{[['home','Siding & masonry'],['cabinet','Windows & doors'],['building','Residential & commercial']].map(([icon,text])=><div key={text}><SurfaceIcon name={icon}/><span>{text}</span></div>)}</div></div>
 <section className="re-section"><div className="ah-container re-split re-intro"><Photo src="approved-home/door" alt="Crisp exterior trim, painted double doors and a welcoming front porch in Ontario" title="Crisp exterior trim, painted double doors and a welcoming front porch in Ontario"/><div><Eyebrow>Exterior Painting</Eyebrow><Heading first="Bring out the best" second="in your exterior."/><p className="re-lead">We take a coordinated approach to siding, masonry, trim and exterior features. We assess the surface condition and choose a suitable coating system so your home looks its best and feels refreshed.</p><div className="re-features">{[['layers','A considered colour scheme','We help you select colours that complement your home’s architecture and surroundings.'],['paint','Preparation for your surfaces','We properly clean, repair and prime so coatings adhere evenly and look their best.'],['home','Attention to the finishing details','From trim and soffits to doors, railings and other features, we deliver a clean, consistent finish.']].map(([icon,title,text])=><div key={title}><span><SurfaceIcon name={icon}/></span><div><h3>{title}</h3><p>{text}</p></div></div>)}</div><Button href="#exterior-services">Find the right exterior service</Button></div></div></section>
 <SurfaceGuide kind="exterior"/>

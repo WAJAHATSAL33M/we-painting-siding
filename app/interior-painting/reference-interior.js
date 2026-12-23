@@ -1,4 +1,5 @@
 'use client';
+import EarlyServiceQuote from '../components/early-service-quote';
 import ServiceWarranty from '../components/service-warranty';
 import CompanyImage from '../components/company-image';
 import cabinetPhoto from '../data/company-photo-metadata.json';
@@ -10,7 +11,7 @@ import AreaMap from '../components/area-map';
 import {SiteFooter} from '../components/site-chrome';
 import {Navigation} from '../components/approved-homepage';
 import {Icon} from '../components/site-home';
-const quote='/contact#quote';
+const quote='#quote';
 function Arrow(){return <svg className="ah-arrow" viewBox="0 0 28 16" fill="none" aria-hidden="true"><path d="M1 8h24M19 2l6 6-6 6" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"/></svg>}
 function Button({href=quote,children,outline=false}){return <a href={href} className={'ah-button'+(outline?' ah-outline':'')}>{children}<Arrow/></a>}
 function Photo({src,alt,title,priority=false}){
@@ -37,6 +38,7 @@ const faqs=[['Which interior surfaces can you paint?','We paint interior walls, 
 function Footer(){return <SiteFooter/>}
 export default function ReferenceInterior(){return <div className="approved-site re-exterior ri-interior"><a className="ah-skip" href="#main-content">Skip to content</a><Navigation current="interior" quoteHref={quote}/><main id="main-content">
 <section className="re-hero"><div className="ah-container"><nav className="re-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span>Interior Painting</span></nav><div className="re-hero-grid"><div className="re-hero-copy"><p className="ah-eyebrow">Interior Painting · Ontario</p><h1>A fresh feel.<br/>{' '}<em>In every room.</em></h1><p>Interior painting for homes and commercial spaces across Ontario.</p><div className="re-actions"><Button>Request an Interior Painting Quote</Button><Button href="#interior-services" outline>Explore Interior Services</Button></div><div className="re-hero-marks">{[['home','Walls & ceilings'],['cabinet','Trim & doors'],['drawer','Cabinets & more']].map(([icon,text])=><div key={text}><Mark name={icon}/><span>{text}</span></div>)}</div></div><div className="re-hero-photo"><Photo src="approved-home/living" alt="Freshly painted living room with white trim in Ontario" title="Interior painting in Ontario — freshly painted living room with white trim" priority/></div></div></div></section>
+<EarlyServiceQuote title="Interior Painting"/>
 <section className="re-section"><div className="ah-container re-split re-intro"><Photo src="interior-reference/hallway" alt="Bright freshly painted hallway with white doors and trim in Ontario" title="Bright freshly painted hallway with white doors and trim in Ontario"/><div><Heading first="Make your space" second="feel like you."/><p className="re-lead">Coordinated painting for walls, ceilings, trim and cabinetry to create a cohesive and inviting interior throughout your home.</p><p>Planning a bigger refresh? Read our guide to <a href="/blog/choosing-a-colour-for-your-home">choosing paint colours for your home</a>, and see how <a href="/blog/cabinet-painting-or-replacement">cabinet painting compares with replacement</a>.</p><div className="re-features">{[['layers','Colours that work together','Guidance to choose a balanced palette that flows beautifully from room to room.'],['paint','Preparation for each surface','The right prep for walls, ceilings, trim and cabinetry to deliver a smooth, even finish.'],['home','Attention to everyday details','Clean lines, consistent finishes and careful care around your home and furnishings.']].map(([icon,title,text])=><div key={title}><span><Mark name={icon}/></span><div><h3>{title}</h3><p>{text}</p></div></div>)}</div><Button href="#interior-services">Explore the Possibilities</Button></div></div></section>
 <SurfaceGuide kind="interior"/>
 <section className="re-section re-services ri-services" id="interior-services"><div className="ah-container"><div className="re-centered"><Heading first="Interior painting," second="from room to detail."/><p className="re-subtitle">Explore the surfaces and spaces we can help refresh.</p></div><div className="re-service-grid">{services.map(s=><article key={s.slug} id={s.slug}><Photo src={s.src} alt={s.alt} title={s.photoTitle}/><div><h3>{s.title}</h3><p>{s.text}</p><a href={s.href||'/interior-painting/'+s.slug} className="ah-text-link" aria-label={'Learn more about '+s.title}>Learn More<Arrow/></a></div></article>)}</div></div></section>

@@ -1,7 +1,7 @@
 import { SiteHeader, SiteFooter } from '../components/site-chrome';
-import { ProjectGallery, ProjectPhoto } from './project-gallery';
+import { ProjectGallery } from './project-gallery';
 import { ComparisonGallery } from './comparison';
-import { workProjects, legacyProjects, comparisons } from '../lib/project-gallery';
+import { galleryProjects, comparisons } from '../lib/project-gallery';
 import '../approved-homepage.css';
 import './work.css';
 
@@ -12,7 +12,8 @@ export const metadata = {
 };
 
 export default function WorkPage() {
-  const hero = legacyProjects.gallery.find(project => project.id === legacyProjects.featured[0]);
+  const featured = galleryProjects[0];
+  const hero = featured.photos[0];
   return <div className="approved-site project-site">
     <a className="ah-skip" href="#main-content">Skip to content</a>
     <SiteHeader/>
@@ -25,10 +26,10 @@ export default function WorkPage() {
             <p>See how we’ve refreshed siding, brick, trim and commercial buildings across the GTA and surrounding areas.</p>
             <div className="project-actions"><a className="ah-button" href="#painting-gallery">Browse project photos</a><a className="ah-text-link" href="#comparisons">See before and after ↓</a></div>
           </div>
-          <figure><ProjectPhoto photo={hero} alt={hero.alt||hero.title} title={hero.imageTitle||hero.title} priority/><figcaption>{hero.title} · {hero.location}</figcaption></figure>
+          <figure><img src={hero.src} width={hero.width} height={hero.height} alt={hero.alt} title={featured.title} fetchPriority="high" decoding="async"/><figcaption>{featured.title} · {featured.location}</figcaption></figure>
         </div>
       </section>
-      <ProjectGallery projects={[...workProjects, ...legacyProjects.gallery]}/>
+      <ProjectGallery projects={galleryProjects}/>
       <section className="project-compare-section" id="comparisons" aria-labelledby="project-compare-title">
         <div className="ah-container">
           <h2 id="project-compare-title">Before and after</h2>

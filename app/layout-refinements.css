@@ -230,3 +230,14 @@ body .project-site .project-hero figcaption { color: #e4f1f8; padding: 8px 14px;
   body .ra-about .ra-hero-media img,
   body .project-site .project-hero figure img { height: clamp(220px, 55vw, 380px); min-height: 0; }
 }
+
+body .approved-site .wps-early-quote {
+  padding-block: clamp(26px, 4vw, 52px);
+  scroll-margin-top: 96px;
+}
+
+@media (max-width: 767px) {
+  body .approved-site .wps-early-quote form {
+    grid-row: 1;
+  }
+}
