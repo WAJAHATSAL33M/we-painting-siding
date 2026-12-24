@@ -1,4 +1,5 @@
 'use client';
+import SeoImage from './seo-image';
 import { exteriorServicePath } from '../data/exterior-service-path';
 import QuoteForm from './quote-form';
 import photoMetadata from '../data/company-photo-metadata.json';
@@ -22,7 +23,7 @@ function Photo({name,alt,title,className='',priority=false,position}){
   const photo=replacement||photoMetadata[src];
   const [width,height]=photo?[photo.width,photo.height]:imageDimensions[name]||[1536,1024];
   const description=photo?.alt||alt;
-  return <img className={className} src={replacement?.src||src} alt={description} title={title||photo?.title||description}
+  return <SeoImage className={className} src={replacement?.src||src} alt={description} title={title||photo?.title||description}
     width={width} height={height} loading={priority?undefined:'lazy'} fetchPriority={priority?'high':undefined}
     decoding="async" data-photo-origin={replacement?'generated-spray':photo?.origin}
     style={position?{objectPosition:position}:undefined}/>;

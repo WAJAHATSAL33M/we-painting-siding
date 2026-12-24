@@ -1,0 +1,466 @@
+{
+  "/images/about-reference/community.webp": {
+    "title": "Ontario residential streetscape",
+    "alt": "Leafy residential street lined with detached houses and front gardens"
+  },
+  "/images/about-reference/team.webp": {
+    "title": "Exterior painting team at a doorway",
+    "alt": "Two painters in white workwear reviewing the finish at a doorway"
+  },
+  "/images/about/office.webp": {
+    "title": "Commercial reception finishes",
+    "alt": "Reception desk with dark feature walls and wood flooring"
+  },
+  "/images/approved-home/brick.webp": {
+    "title": "Painted white brick exterior",
+    "alt": "White painted brick with dark window frames and flowering shrubs"
+  },
+  "/images/approved-home/cabinet-feature.webp": {
+    "title": "Painted blue kitchen cabinetry",
+    "alt": "Blue painted kitchen cabinets and an island with pendant lighting"
+  },
+  "/images/approved-home/door.webp": {
+    "title": "Painted double front doors",
+    "alt": "Dark painted double front doors with brass hardware and white casing"
+  },
+  "/images/approved-home/house.webp": {
+    "title": "White siding and exterior trim",
+    "alt": "White siding with dark windows, a black garage door and a natural timber porch"
+  },
+  "/images/approved-home/kitchen.webp": {
+    "title": "White and navy cabinet finishes",
+    "alt": "White upper kitchen cabinets and navy base cabinets with brass hardware"
+  },
+  "/images/approved-home/living.webp": {
+    "title": "Living room walls and trim",
+    "alt": "Light painted living room walls with white trim and black-framed windows"
+  },
+  "/images/approved-home/slate-house.webp": {
+    "title": "Dark siding and white trim",
+    "alt": "Dark blue siding with white trim and a timber porch"
+  },
+  "/images/approved-home/vanity.webp": {
+    "title": "Painted bathroom vanity",
+    "alt": "Navy painted vanity cabinets with brass pulls and a pale countertop"
+  },
+  "/images/before-after/brick-after.webp": {
+    "title": "Painted brick and dark garage door",
+    "alt": "Light painted brick with a dark double garage door and window frames"
+  },
+  "/images/before-after/stucco-after.webp": {
+    "title": "White stucco exterior finish",
+    "alt": "White stucco facade with an arched entry and black window frames"
+  },
+  "/images/before-after/trim-after.webp": {
+    "title": "Painted fascia and soffit detail",
+    "alt": "White fascia and soffit against dark gable siding"
+  },
+  "/images/before-after/wood-after.webp": {
+    "title": "Blue wood siding and white trim",
+    "alt": "Blue siding with white window trim and a garden in front"
+  },
+  "/images/cabinet-subservices/finish.webp": {
+    "title": "Painted cabinet door detail",
+    "alt": "Smooth painted cabinet door with a brass handle"
+  },
+  "/images/cabinet/builtins.webp": {
+    "title": "Painted shelving and cabinetry",
+    "alt": "White painted built-in shelving and base cabinets beside a fireplace"
+  },
+  "/images/cabinet/kitchen.webp": {
+    "title": "Painted cabinets and navy island",
+    "alt": "Painted kitchen cabinets with a navy island and a white countertop"
+  },
+  "/images/company/025-img-5523.webp": {
+    "title": "Neutral siding with dark accents",
+    "alt": "Single-storey house with light siding and dark window accents"
+  },
+  "/images/company/030-img-9245s.webp": {
+    "title": "Painted aluminum siding above brick",
+    "alt": "Pale aluminum siding on a bungalow above the brick facade"
+  },
+  "/images/company/031-after-house-painting-burlington-exterior.webp": {
+    "title": "Burlington aluminum siding repaint",
+    "alt": "Painted aluminum siding on a Burlington house"
+  },
+  "/images/company/034-masking-preparation-painting-contractor-exterior.webp": {
+    "title": "Masking before aluminum siding painting",
+    "alt": "Protective masking around the trim of a house before aluminum siding painting"
+  },
+  "/images/company/035-stunning-house-with-fresh-white-siding.webp": {
+    "title": "White siding with dark shutters",
+    "alt": "White-sided house with dark shutters and a landscaped front garden"
+  },
+  "/images/company/040-img-1144.webp": {
+    "title": "Brick painting preparation",
+    "alt": "Painting crew working along a brick exterior beside a protected driveway"
+  },
+  "/images/company/042-img-1165.webp": {
+    "title": "Exterior painting preparation",
+    "alt": "Painter preparing a light-coloured exterior wall beside masked windows"
+  },
+  "/images/company/045-img-2441-1.webp": {
+    "title": "Painted white masonry",
+    "alt": "White painted masonry walls with dark deck railings"
+  },
+  "/images/company/046-img-6425.webp": {
+    "title": "Painted brick with dark trim",
+    "alt": "Light painted brick with dark fascia and window frames"
+  },
+  "/images/company/051-huge-house-after-brick-painting.webp": {
+    "title": "Dark painted brick exterior",
+    "alt": "Dark painted brick facade with black window frames"
+  },
+  "/images/company/052-painted-grey-brick-black-trim.webp": {
+    "title": "Grey brick painting and black trim",
+    "alt": "Dark grey painted brick with black windows and exterior trim"
+  },
+  "/images/company/062-freshly-painted-kitchen-cabinet-project-819x1024.webp": {
+    "title": "Painted sage kitchen cabinets",
+    "alt": "Sage painted cabinets below a tiled kitchen backsplash"
+  },
+  "/images/company/063-oakville-paint-sprayer-near-me.webp": {
+    "title": "Commercial exterior painting project",
+    "alt": "Low-rise commercial building with a light exterior and dark entrance"
+  },
+  "/images/company/064-after-masonry-painting-commercial.webp": {
+    "title": "Commercial masonry repaint",
+    "alt": "Commercial building with painted masonry exterior walls"
+  },
+  "/images/company/067-spray-paint-painting-mississauga.webp": {
+    "title": "Painted commercial metal siding",
+    "alt": "Grey painted metal cladding on a commercial building"
+  },
+  "/images/company/070-eavestroughs-spray-painting-black-oakville-1024x768-1-scaled.webp": {
+    "title": "Black fascia and eavestroughs",
+    "alt": "Black fascia and eavestroughs along a house roofline"
+  },
+  "/images/company/071-masking-exterior-house-spray-painter.webp": {
+    "title": "Exterior masking before spraying",
+    "alt": "Windows and nearby surfaces masked before exterior spray painting"
+  },
+  "/images/company/094-halton-hills-maibec-siding-staining-front-after.webp": {
+    "title": "Maibec wood siding stain",
+    "alt": "Grey-stained Maibec wood siding and white trim on a garage exterior"
+  },
+  "/images/company/096-orangeville-exterior-painting-front-after.webp": {
+    "title": "Orangeville exterior repaint",
+    "alt": "Painted siding and a white porch on a home in Orangeville"
+  },
+  "/images/company/098-we-paint-siding-gta-898x1024-1.webp": {
+    "title": "We Paint Siding crew on site",
+    "alt": "We Paint Siding van beside a house being prepared for exterior painting"
+  },
+  "/images/company/104-grey-aluminum-siding-painting-front.webp": {
+    "title": "Grey aluminum siding finish",
+    "alt": "Grey aluminum siding above a matching garage door and beside brick"
+  },
+  "/images/company/116-img-5460.webp": {
+    "title": "Stucco exterior with contrasting trim",
+    "alt": "Stucco exterior with dark trim and decorative timber accents"
+  },
+  "/images/company/118-img-5692.webp": {
+    "title": "Stucco bungalow exterior",
+    "alt": "Low stucco house with a lawn and covered front entrance"
+  },
+  "/images/company/120-img-9037.webp": {
+    "title": "Painted stucco around a garage",
+    "alt": "Blue-grey stucco and trim above two garage doors"
+  },
+  "/images/company/125-commercial-job-4-1536x1024.webp": {
+    "title": "Commercial storefront repaint",
+    "alt": "Commercial storefront with dark exterior trim and a painted facade"
+  },
+  "/images/company/162-after-exterior-siding-painting.webp": {
+    "title": "Painted vinyl siding and trim",
+    "alt": "Dark painted vinyl siding with white trim on a two-storey home"
+  },
+  "/images/company/165-house-rear-spray-painted-grey-1024x768-1.webp": {
+    "title": "Grey painted siding at rear elevation",
+    "alt": "Grey painted siding around rear windows and patio doors"
+  },
+  "/images/company/166-large-exterior-painting-siding-st-catharines.webp": {
+    "title": "St. Catharines siding and trim repaint",
+    "alt": "Painted siding and window trim above brick on a house in St. Catharines"
+  },
+  "/images/company/167-side-house-vinyl-siding-exterior.webp": {
+    "title": "Dark vinyl siding finish",
+    "alt": "Dark painted vinyl siding with white trim above brick"
+  },
+  "/images/company/168-vinyl-siding-olive-coloured-exterior-1024x768-1.webp": {
+    "title": "Olive vinyl siding above brick",
+    "alt": "Olive-grey painted vinyl siding around a window beside brickwork"
+  },
+  "/images/company/180-img-0202.webp": {
+    "title": "Garage door and exterior trim",
+    "alt": "Dark painted garage door beneath light exterior trim"
+  },
+  "/images/company/184-img-0229.webp": {
+    "title": "Painted front door in a brick entry",
+    "alt": "Dark painted front door set into a brick entry"
+  },
+  "/images/company/191-img-0681.webp": {
+    "title": "Masking around an exterior entry",
+    "alt": "Exterior door and adjacent brickwork protected before painting"
+  },
+  "/images/company/196-img-5430.webp": {
+    "title": "Painted exterior soffit and fascia",
+    "alt": "Dark painted fascia and soffit above a glass-sided porch"
+  },
+  "/images/company/200-img-6941.webp": {
+    "title": "Painted garage siding and door trim",
+    "alt": "Brown painted siding and door trim on a detached garage"
+  },
+  "/images/company/204-img-9948.webp": {
+    "title": "Exterior door and brick surround",
+    "alt": "Painted glazed double doors in a brick wall"
+  },
+  "/images/company/208-eaves-soffits-windows-painted-hamilton.webp": {
+    "title": "Hamilton eaves, soffits and window repaint",
+    "alt": "Dark painted eaves, soffits and windows on a Hamilton brick house"
+  },
+  "/images/company/209-exterior-vinyl-windows-painted-black.webp": {
+    "title": "Vinyl window frame painting",
+    "alt": "Dark painted vinyl window frames beside brick and masking"
+  },
+  "/images/company/225-img-9337.webp": {
+    "title": "Painted timber siding and porch trim",
+    "alt": "Dark timber siding and coordinated trim around a covered porch"
+  },
+  "/images/company/229-blue-garage.webp": {
+    "title": "Blue painted wood garage siding",
+    "alt": "Blue wood siding with white trim on a detached garage"
+  },
+  "/images/company/230-fresh-blue-siding-job-1536x1152-1-768x576.webp": {
+    "title": "Blue wood siding with natural deck",
+    "alt": "Blue painted wood siding beside a natural timber deck"
+  },
+  "/images/contact/house.webp": {
+    "title": "Exterior siding and timber entry",
+    "alt": "Charcoal siding with a natural timber entry, black windows and garage doors"
+  },
+  "/images/contact/kitchen.webp": {
+    "title": "Painted kitchen island and cabinets",
+    "alt": "Navy painted kitchen island paired with light cabinets"
+  },
+  "/images/exterior/commercial.webp": {
+    "title": "Commercial building exterior finish",
+    "alt": "Dark trim and light cladding around commercial storefront windows"
+  },
+  "/images/exterior/house.webp": {
+    "title": "Blue siding and contrasting trim",
+    "alt": "Blue siding with white trim and a timber-accented porch"
+  },
+  "/images/exterior/skyline.webp": {
+    "title": "Toronto waterfront skyline",
+    "alt": "Toronto skyline seen across the waterfront"
+  },
+  "/images/home-v3/interior-overview.webp": {
+    "title": "Freshly painted living room walls",
+    "alt": "Soft blue painted living room walls and white window trim"
+  },
+  "/images/home-v3/interior.webp": {
+    "title": "Painted living room finishes",
+    "alt": "Light painted walls and white trim in a furnished living room"
+  },
+  "/images/interior-design/basement-room.webp": {
+    "title": "Finished basement walls and trim",
+    "alt": "Finished basement with painted walls, white trim and recessed lighting"
+  },
+  "/images/interior-design/cabinet-detail.webp": {
+    "title": "Painted cabinet finish detail",
+    "alt": "Close-up of muted green painted cabinet faces and brass pulls"
+  },
+  "/images/interior-design/cabinet-protection.webp": {
+    "title": "Kitchen cabinet painting preparation",
+    "alt": "Counters and flooring protected with masking before cabinet painting"
+  },
+  "/images/interior-design/cabinet-room.webp": {
+    "title": "Painted kitchen cabinets and trim",
+    "alt": "Muted green painted kitchen cabinets beneath light walls"
+  },
+  "/images/interior-reference/ceiling.webp": {
+    "title": "White ceiling and crown moulding",
+    "alt": "Freshly painted ceiling with crown moulding and recessed lights"
+  },
+  "/images/interior-reference/dining.webp": {
+    "title": "Painted dining room walls and trim",
+    "alt": "Muted painted dining room walls with white window casing"
+  },
+  "/images/interior-reference/door.webp": {
+    "title": "Painted interior door and trim",
+    "alt": "Dark painted interior door with white casing and baseboards"
+  },
+  "/images/interior-reference/hallway.webp": {
+    "title": "Painted hallway walls and trim",
+    "alt": "Coordinated painted walls, doors and trim along a hallway"
+  },
+  "/images/interior-reference/trim.webp": {
+    "title": "Painted baseboard and door casing",
+    "alt": "White painted baseboard and casing against a muted wall"
+  },
+  "/images/locations-reference/consultation.webp": {
+    "title": "Painting colour consultation",
+    "alt": "Painter and homeowner comparing colour samples outside an entry"
+  },
+  "/images/locations-reference/hamilton.webp": {
+    "title": "Ontario valley and cityscape",
+    "alt": "View over a wooded river valley toward an Ontario cityscape"
+  },
+  "/images/locations-reference/lakeshore.webp": {
+    "title": "Ontario waterfront community",
+    "alt": "Buildings and trees seen across an Ontario waterfront"
+  },
+  "/images/locations-reference/niagara.webp": {
+    "title": "Niagara Horseshoe Falls",
+    "alt": "Water flowing over Niagara’s Horseshoe Falls"
+  },
+  "/images/locations-reference/waterloo.webp": {
+    "title": "Ontario stone civic architecture",
+    "alt": "Historic limestone building with towers and a landscaped lawn"
+  },
+  "/images/locations/community.webp": {
+    "title": "Ontario residential street",
+    "alt": "Tree-lined street with detached houses and front lawns"
+  },
+  "/images/locations/exterior.webp": {
+    "title": "Grey siding and white exterior trim",
+    "alt": "Grey siding, white window trim and a white garage door on a house"
+  },
+  "/images/locations/interior.webp": {
+    "title": "Painted walls and trim in a living room",
+    "alt": "Light painted living room walls beside a white fireplace and trim"
+  },
+  "/images/spray/commercial-spray.webp": {
+    "title": "Spray application on commercial cladding",
+    "alt": "Painter spraying dark commercial cladding beside masked glass"
+  },
+  "/images/spray/exterior-spray-equipment.webp": {
+    "title": "Exterior spray painting equipment",
+    "alt": "Paint sprayer and hoses set up beside a protected home exterior"
+  },
+  "/images/spray/exterior-spray-team.webp": {
+    "title": "Exterior siding spray application",
+    "alt": "Painter applying a coating to exterior siding on a protected porch"
+  },
+  "/images/spray/fascia-spray.webp": {
+    "title": "Spray painting exterior fascia",
+    "alt": "Painter spraying dark fascia below the edge of a roof"
+  },
+  "/images/spray/masonry-spray.webp": {
+    "title": "Brick and masonry spray application",
+    "alt": "Painter applying a coating to masonry beside a masked doorway"
+  },
+  "/images/spray/siding-spray-detail.webp": {
+    "title": "Detail of exterior siding spray painting",
+    "alt": "Close view of a spray gun applying a coating to blue siding"
+  },
+  "/images/spray/siding-spray.webp": {
+    "title": "Spray painting protected siding",
+    "alt": "Painter using a spray gun on blue exterior siding beside a masked window"
+  },
+  "/images/spray/stucco-spray.webp": {
+    "title": "Spray application on exterior stucco",
+    "alt": "Painter spraying stucco around a protected window"
+  },
+  "/images/spray/window-trim-spray.webp": {
+    "title": "Exterior window trim spray painting",
+    "alt": "Painter spraying blue window trim beside a masked pane"
+  },
+  "/images/subservice-reference/interior-application.webp": {
+    "title": "Roller application on interior walls",
+    "alt": "Painter using a roller on an interior wall over protected flooring"
+  },
+  "/images/subservice-reference/interior-protection.webp": {
+    "title": "Room protection before painting",
+    "alt": "Furniture and floors covered before interior painting"
+  },
+  "/images/subservice-reference/surface-assessment.webp": {
+    "title": "Siding surface assessment",
+    "alt": "Hand checking the surface of grey lap siding beside a window"
+  },
+  "/images/subservices/aluminum-painting/hero.webp": {
+    "title": "Freshly painted aluminum siding",
+    "alt": "Blue-grey aluminum siding with white window trim on a bungalow"
+  },
+  "/images/subservices/brick-painting/hero.webp": {
+    "title": "Brick exterior painting finish",
+    "alt": "Light painted brick exterior with dark arched windows"
+  },
+  "/images/subservices/commercial-painting/hero.webp": {
+    "title": "Commercial painting and exterior trim",
+    "alt": "Commercial building with dark trim and broad storefront windows"
+  },
+  "/images/subservices/eavestrough-fascia-painting/hero.webp": {
+    "title": "Coordinated fascia, soffits and trim",
+    "alt": "Dark roofline trim and white columns on a painted house exterior"
+  },
+  "/images/subservices/exterior-stucco-painting/hero.webp": {
+    "title": "Freshly painted stucco facade",
+    "alt": "Light painted stucco facade with dark window frames and a recessed entrance"
+  },
+  "/images/subservices/siding-painting/hero.webp": {
+    "title": "Siding painting and exterior trim",
+    "alt": "Dark blue siding, white trim and a timber porch on a house exterior"
+  },
+  "/images/subservices/vinyl-siding-painting/hero.webp": {
+    "title": "Vinyl siding repaint and white trim",
+    "alt": "Light vinyl siding with white exterior trim and garage doors"
+  },
+  "/images/subservices/window-painting/hero.webp": {
+    "title": "Painted exterior window frames",
+    "alt": "Dark painted exterior window frames against light masonry"
+  },
+  "/images/subservices/wood-siding-painting/hero.webp": {
+    "title": "Painted wood siding and timber porch",
+    "alt": "Blue painted wood siding and white window trim beside a timber porch"
+  },
+  "/images/surface-guide/exterior.webp": {
+    "title": "Exterior painting surface guide",
+    "alt": "House exterior showing siding, brick, windows, a door and roofline trim"
+  },
+  "/images/surface-guide/interior.webp": {
+    "title": "Interior painting surface guide",
+    "alt": "Interior showing walls, ceiling, trim, a door and cabinets"
+  },
+  "/images/surface-guide/roof-edge.webp": {
+    "title": "Fascia, soffit and eavestrough detail",
+    "alt": "Dark eavestrough and fascia above a light soffit"
+  },
+  "/images/v2/brick.webp": {
+    "title": "Painted brick and arched window",
+    "alt": "Dark arched window frame set into a light painted brick exterior"
+  },
+  "/images/v2/house.webp": {
+    "title": "White siding and dark exterior trim",
+    "alt": "White siding with dark window frames and a timber porch"
+  },
+  "/images/v2/living.webp": {
+    "title": "Painted living room walls and fireplace trim",
+    "alt": "Light painted living room walls, built-in shelving and white fireplace trim"
+  },
+  "/images/vinyl-design/ontario-neighbourhood.webp": {
+    "title": "Vinyl-sided homes and exterior trim",
+    "alt": "Tree-lined residential street with homes featuring siding and exterior trim"
+  },
+  "/images/vinyl-design/vinyl-detail.webp": {
+    "title": "Painted vinyl lap siding",
+    "alt": "Grey painted vinyl lap siding with white window trim"
+  },
+  "/images/vinyl-design/vinyl-house.webp": {
+    "title": "Vinyl siding and exterior window trim",
+    "alt": "Sage-grey vinyl siding with dark window frames and a dark garage door"
+  },
+  "/images/vinyl-design/vinyl-preparation.webp": {
+    "title": "Window masking before vinyl siding painting",
+    "alt": "Painter masking a window before painting the surrounding vinyl siding"
+  },
+  "/images/vinyl-design/vinyl-transformation.webp": {
+    "title": "Vinyl siding colour comparison",
+    "alt": "Side-by-side views of a house showing two vinyl siding colours"
+  },
+  "/images/we-paint-siding-logo.jpg": {
+    "title": "We Paint Siding company logo",
+    "alt": "We Paint Siding"
+  }
+}

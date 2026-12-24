@@ -1,3 +1,4 @@
+import SeoImage from './seo-image';
 import sidingPhotos from '../data/siding-page-photos.json';
 import CompanyImage from './company-image';
 import ServiceWarranty from './service-warranty';
@@ -25,7 +26,7 @@ function Button({href='#quote',children,outline=false}){return <a className={'ah
 function ServicePhoto({service,profile,name,alt,title,className='',priority=false,variant,context}){const vinyl=service.slug==='vinyl-siding-painting',m=media[service.path];if(service.slug==='siding-painting'){
  const photo=sidingPhotos[context||name];
  const {width,height}=photoMetadata[photo.src];
- return <img className={className} src={photo.src} alt={photo.alt} title={photo.title||photo.alt} width={width} height={height} loading={priority?'eager':'lazy'} fetchPriority={priority?'high':undefined} decoding="async"/>;
+ return <SeoImage className={className} src={photo.src} alt={photo.alt} title={photo.title||photo.alt} width={width} height={height} loading={priority?'eager':'lazy'} fetchPriority={priority?'high':undefined} decoding="async"/>;
 }if(vinyl)return <CompanyImage className={className} src={'/images/vinyl-design/'+name+'.webp'} alt={alt} title={title||alt} width={name==='vinyl-transformation'?2172:1536} height={name==='vinyl-transformation'?724:1024} loading={priority?'eager':'lazy'} fetchPriority={priority?'high':undefined} decoding="async"/>;const slots={'vinyl-house':m.hero,'vinyl-detail':m.overview,'vinyl-preparation':['siding-painting','exterior-stucco-painting','eavestrough-fascia-painting','commercial-painting'].includes(service.slug)?m.overview:m.scope[1], 'ontario-neighbourhood':m.gallery[2],'vinyl-transformation':m.gallery[variant==='after'?1:0],'vinyl-scope-photo':m.scope[0],'vinyl-colour-photo':m.scope[3],'vinyl-quote-photo':m.quote},photo=slots[name]||m.hero,chosen=(sprayReplacements[photo.src]&&spraySlots[service.slug]?.[context])||photo,dimensions=photoMetadata[chosen.src]||{width:chosen.width||1440,height:chosen.height||960};return <CompanyImage className={className} src={chosen.src} alt={chosen.alt} title={chosen.title} width={dimensions.width} height={dimensions.height} loading={priority?'eager':'lazy'} fetchPriority={priority?'high':undefined} decoding="async"/>}
 function Feature({icon,title,children}){return <div className="vp-feature"><span className="vp-icon"><Icon name={icon}/></span><div><h3>{title}</h3><p>{children}</p></div></div>}
 function CheckList({items}){return <ul className="vp-checks">{items.map(t=><li key={t}><span aria-hidden="true">✓</span>{t}</li>)}</ul>}

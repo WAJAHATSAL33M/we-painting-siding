@@ -1,3 +1,4 @@
+import { PageImageSeo, withPageSeo } from '../lib/page-seo';
 import MainServiceSchema from '../components/main-service-schema';
 import metaTitles from '../data/service-meta-titles.json';
 import ReferenceInterior from './reference-interior';
@@ -15,7 +16,7 @@ const image = {
   alt: 'Living room with white trim and garden-facing windows',
 };
 
-export const metadata = {
+const baselineMetadata = {
   title,
   description,
   alternates: { canonical: url },
@@ -23,6 +24,8 @@ export const metadata = {
   twitter: { card: 'summary_large_image', title, description, images: [image] },
 };
 
+export const metadata = withPageSeo('/interior-painting', baselineMetadata);
+
 export default function InteriorPage() {
-  return <><ReferenceInterior /><MainServiceSchema name="Interior Painting" path="/interior-painting" description={description} /></>;
+  return <PageImageSeo path="/interior-painting"><><ReferenceInterior /><MainServiceSchema name="Interior Painting" path="/interior-painting" description={description} /></></PageImageSeo>
 }

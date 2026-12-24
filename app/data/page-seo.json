@@ -1,0 +1,290 @@
+{
+  "/": {
+    "title": "Exterior & Siding Painting in Ontario | We Paint Siding",
+    "description": "Repaint vinyl, aluminum or wood siding, brick and exterior trim across the GTA and Ontario. Request a free exterior painting quote.",
+    "heroTitle": "Exterior siding painting in Ontario",
+    "heroSrc": "/images/approved-home/house.webp"
+  },
+  "/siding-painting": {
+    "title": "Siding Painting in Toronto & the GTA | We Paint Siding",
+    "description": "Can siding be painted? We repaint sound vinyl, aluminum and wood siding across Toronto and the GTA. Request a free siding painting quote.",
+    "heroTitle": "Siding painting for house exteriors",
+    "heroSrc": "/images/company/035-stunning-house-with-fresh-white-siding.webp"
+  },
+  "/exterior-painting": {
+    "title": "Exterior House Painting in Toronto & GTA | We Paint Siding",
+    "description": "Exterior house painting for siding, brick, stucco, trim, doors and windows across Toronto and the GTA. Request a free painting quote.",
+    "heroTitle": "Exterior house painting and trim",
+    "heroSrc": "/images/contact/house.webp"
+  },
+  "/interior-painting": {
+    "title": "Interior House Painting in Ontario | We Paint Siding",
+    "description": "Interior painting for walls, ceilings, doors, trim and kitchen cabinets. Tell us which rooms you want painted and request a free quote in Ontario.",
+    "heroTitle": "Interior house painting and painted trim",
+    "heroSrc": "/images/approved-home/living.webp"
+  },
+  "/exterior-painting/vinyl-siding-painting": {
+    "title": "Vinyl Siding Painting in Ontario | We Paint Siding",
+    "description": "Can vinyl siding be painted? Get help assessing the surface and choosing a coating and colour suited to your vinyl siding. Request a free quote.",
+    "heroTitle": "Painted vinyl siding on a house exterior",
+    "heroSrc": "/images/vinyl-design/vinyl-house.webp"
+  },
+  "/exterior-painting/aluminum-painting": {
+    "title": "Aluminum Siding Painting in Ontario | We Paint Siding",
+    "description": "Repaint faded aluminum siding. We assess chalking, existing paint and trim so the preparation suits the surface. Request a free quote in Ontario.",
+    "heroTitle": "Aluminum siding painting for home exteriors",
+    "heroSrc": "/images/subservices/aluminum-painting/hero.webp"
+  },
+  "/exterior-painting/wood-siding-painting": {
+    "title": "Wood Siding Painting & Staining | We Paint Siding",
+    "description": "Planning to paint or stain wood siding? Discuss the existing finish, protection and preparation for your Ontario home. Request a free quote.",
+    "heroTitle": "Wood siding painting and porch trim",
+    "heroSrc": "/images/subservices/wood-siding-painting/hero.webp"
+  },
+  "/exterior-painting/brick-painting": {
+    "title": "Brick Painting in Toronto & the GTA | We Paint Siding",
+    "description": "Can exterior brick be painted? Discuss brick preparation, existing coatings and finish options for your home. Request a free brick painting quote.",
+    "heroTitle": "Exterior brick painting and architectural trim",
+    "heroSrc": "/images/subservices/brick-painting/hero.webp"
+  },
+  "/exterior-painting/exterior-stucco-painting": {
+    "title": "Stucco Painting in Toronto & the GTA | We Paint Siding",
+    "description": "Refresh your stucco exterior. We assess the existing coating and surface condition before planning preparation and colour. Request a free quote.",
+    "heroTitle": "Exterior stucco painting on a home",
+    "heroSrc": "/images/subservices/exterior-stucco-painting/hero.webp"
+  },
+  "/exterior-painting/window-painting": {
+    "title": "Exterior Window Frame Painting | We Paint Siding",
+    "description": "Repaint exterior window frames and trim. We assess the frame material and existing finish before planning a suitable coating. Request a free quote.",
+    "heroTitle": "Exterior window frame and trim painting",
+    "heroSrc": "/images/subservices/window-painting/hero.webp"
+  },
+  "/exterior-painting/door-painting": {
+    "title": "Front Door & Exterior Door Painting | We Paint Siding",
+    "description": "Refresh your front door, exterior doors and surrounding trim. Get help choosing preparation and a finish suited to your door. Request a free quote.",
+    "heroTitle": "Front door and exterior trim painting",
+    "heroSrc": "/images/approved-home/door.webp"
+  },
+  "/exterior-painting/eavestrough-fascia-painting": {
+    "title": "Eavestrough, Soffit & Fascia Painting | We Paint Siding",
+    "description": "Paint eavestroughs, soffits and fascia to coordinate with siding and trim. Tell us about the roofline and existing finish for a free quote.",
+    "heroTitle": "Eavestrough, soffit and fascia painting",
+    "heroSrc": "/images/subservices/eavestrough-fascia-painting/hero.webp"
+  },
+  "/exterior-painting/commercial-painting": {
+    "title": "Commercial Painting in Ontario | We Paint Siding",
+    "description": "Commercial painting for storefronts, offices and multi-unit properties. Tell us about the surfaces, access and scope. Request a free quote.",
+    "heroTitle": "Commercial exterior painting",
+    "heroSrc": "/images/subservices/commercial-painting/hero.webp"
+  },
+  "/interior-painting/cabinet-painting": {
+    "title": "Kitchen Cabinet Painting in Toronto & GTA | We Paint Siding",
+    "description": "Refresh sound kitchen cabinets with a painted finish. Discuss doors, drawer fronts, frames, preparation and colour. Request a free cabinet painting quote.",
+    "heroTitle": "Kitchen cabinet painting and refinishing",
+    "heroSrc": "/images/approved-home/cabinet-feature.webp"
+  },
+  "/interior-painting/wall-painting": {
+    "title": "Interior Wall Painting in Ontario | We Paint Siding",
+    "description": "Plan wall painting for your home. Discuss repairs, preparation, colour and sheen for the rooms you want painted. Request a free quote in Ontario.",
+    "heroTitle": "Interior wall painting and colour",
+    "heroSrc": "/images/home-v3/interior-overview.webp"
+  },
+  "/interior-painting/ceiling-painting": {
+    "title": "Ceiling Painting in Ontario | We Paint Siding",
+    "description": "Repaint interior ceilings and discuss surface condition, protection and finish options for your rooms. Request a free ceiling painting quote.",
+    "heroTitle": "Interior ceiling painting",
+    "heroSrc": "/images/interior-reference/ceiling.webp"
+  },
+  "/interior-painting/door-painting": {
+    "title": "Interior Door Painting in Ontario | We Paint Siding",
+    "description": "Refresh interior doors and painted frames. Tell us which doors and trim are included and discuss preparation and sheen. Request a free quote.",
+    "heroTitle": "Interior door and frame painting",
+    "heroSrc": "/images/interior-reference/door.webp"
+  },
+  "/interior-painting/trim-painting": {
+    "title": "Trim & Baseboard Painting in Ontario | We Paint Siding",
+    "description": "Repaint baseboards, door casings and interior trim. Get help planning preparation, sheen and a finish that coordinates with your walls. Request a free quote.",
+    "heroTitle": "Baseboard and interior trim painting",
+    "heroSrc": "/images/interior-reference/trim.webp"
+  },
+  "/interior-painting/basement-painting": {
+    "title": "Basement Painting in Ontario | We Paint Siding",
+    "description": "Repaint finished basement walls, ceilings and trim. Share the room layout, surface condition and access details for a free basement painting quote.",
+    "heroTitle": "Finished basement painting",
+    "heroSrc": "/images/interior-design/basement-room.webp"
+  },
+  "/locations": {
+    "title": "House Painters Across Toronto & the GTA | We Paint Siding",
+    "description": "Find house painters serving Toronto, the GTA and nearby Ontario communities. Explore local painting services and request a free quote for your address.",
+    "heroTitle": "House painting inspiration for Ontario communities",
+    "heroSrc": "/images/about-reference/community.webp"
+  },
+  "/about": {
+    "title": "About We Paint Siding | Ontario Painting Company",
+    "description": "Meet We Paint Siding, an Ontario painting company. Learn how our team assesses surfaces, protects your property and plans exterior and interior work.",
+    "heroTitle": "We Paint Siding at an exterior project",
+    "heroSrc": "/images/company/098-we-paint-siding-gta-898x1024-1.webp"
+  },
+  "/contact": {
+    "title": "Free Painting Quote in Toronto & the GTA | We Paint Siding",
+    "description": "Request a free painting quote from We Paint Siding. Send your property address and project details for exterior or interior painting across the GTA.",
+    "heroTitle": "Get a quote for exterior house painting",
+    "heroSrc": "/images/approved-home/house.webp"
+  },
+  "/our-work": {
+    "title": "Our Work: Painting Project Gallery | We Paint Siding",
+    "description": "See completed painting projects and before-and-after photos. Browse siding, brick, trim and commercial exterior work across Ontario.",
+    "heroTitle": "Completed exterior painting project",
+    "heroSrc": "/images/project-gallery/1bc22cc1782d66f2830d4b9b8f53.webp"
+  },
+  "/locations/aurora": {
+    "title": "House Painters in Aurora, Ontario | We Paint Siding",
+    "description": "House painters serving Aurora, Ontario. Explore siding, trim and interior rooms. Share your project details for a free quote.",
+    "heroTitle": "Aurora house painting guide: exterior inspiration",
+    "heroSrc": "/images/approved-home/house.webp"
+  },
+  "/locations/barrie": {
+    "title": "House Painters in Barrie, Ontario | We Paint Siding",
+    "description": "House painters serving Barrie, Ontario. Explore exterior siding, trim and interior walls. Share your project details for a free quote.",
+    "heroTitle": "Barrie house painting guide: exterior inspiration",
+    "heroSrc": "/images/contact/house.webp"
+  },
+  "/locations/brantford": {
+    "title": "House Painters in Brantford, Ontario | We Paint Siding",
+    "description": "House painters serving Brantford, Ontario. Plan exterior repainting, siding and trim with attention to preparation and access. Request a free quote.",
+    "heroTitle": "Brantford house painting guide: exterior inspiration",
+    "heroSrc": "/images/v2/house.webp"
+  },
+  "/locations/burlington": {
+    "title": "House Painters in Burlington, Ontario | We Paint Siding",
+    "description": "House painters serving Burlington, Ontario. Plan siding, trim and interior painting with attention to surface preparation and protection. Request a free quote.",
+    "heroTitle": "Burlington house painting guide: exterior inspiration",
+    "heroSrc": "/images/exterior/house.webp"
+  },
+  "/locations/caledon": {
+    "title": "House Painters in Caledon, Ontario | We Paint Siding",
+    "description": "House painters serving Caledon, Ontario. Plan siding, doors, trim and interior rooms with attention to property access and preparation. Request a free quote.",
+    "heroTitle": "Caledon house painting guide: exterior inspiration",
+    "heroSrc": "/images/contact/house.webp"
+  },
+  "/locations/cambridge": {
+    "title": "House Painters in Cambridge, Ontario | We Paint Siding",
+    "description": "House painters serving Cambridge, Ontario. Plan exterior and interior house painting with attention to the existing coating and finish. Request a free quote.",
+    "heroTitle": "Cambridge house painting guide: exterior inspiration",
+    "heroSrc": "/images/approved-home/slate-house.webp"
+  },
+  "/locations/etobicoke": {
+    "title": "House Painters in Etobicoke, Ontario | We Paint Siding",
+    "description": "House painters serving Etobicoke, Ontario. Plan siding, trim and interior painting with attention to side-yard access and protection. Request a free quote.",
+    "heroTitle": "Etobicoke house painting guide: exterior inspiration",
+    "heroSrc": "/images/contact/house.webp"
+  },
+  "/locations/guelph": {
+    "title": "House Painters in Guelph, Ontario | We Paint Siding",
+    "description": "House painters serving Guelph, Ontario. Plan siding, exterior trim and kitchen cabinets with attention to condition and finish options. Request a free quote.",
+    "heroTitle": "Guelph house painting guide: exterior inspiration",
+    "heroSrc": "/images/v2/house.webp"
+  },
+  "/locations/hamilton": {
+    "title": "House Painters in Hamilton, Ontario | We Paint Siding",
+    "description": "House painters serving Hamilton, Ontario. Explore siding, exterior trim and cabinet painting. Share your project details for a free quote.",
+    "heroTitle": "Hamilton house painting guide: exterior inspiration",
+    "heroSrc": "/images/contact/house.webp"
+  },
+  "/locations/king-city": {
+    "title": "House Painters in King City, Ontario | We Paint Siding",
+    "description": "House painters serving King City, Ontario. Plan exterior painting, siding and trim with attention to scope and property access. Request a free quote.",
+    "heroTitle": "King City house painting guide: exterior inspiration",
+    "heroSrc": "/images/approved-home/slate-house.webp"
+  },
+  "/locations/kitchener": {
+    "title": "House Painters in Kitchener, Ontario | We Paint Siding",
+    "description": "House painters serving Kitchener, Ontario. Plan house painting for exteriors and interiors with attention to preparation and protection. Request a free quote.",
+    "heroTitle": "Kitchener house painting guide: exterior inspiration",
+    "heroSrc": "/images/approved-home/house.webp"
+  },
+  "/locations/london": {
+    "title": "House Painters in London, Ontario | We Paint Siding",
+    "description": "House painters serving London, Ontario. Plan exterior painting, trim and interior rooms with attention to preparation and a clear scope. Request a free quote.",
+    "heroTitle": "London house painting guide: exterior inspiration",
+    "heroSrc": "/images/v2/house.webp"
+  },
+  "/locations/markham": {
+    "title": "House Painters in Markham, Ontario | We Paint Siding",
+    "description": "House painters serving Markham, Ontario. Plan exterior painting, doors and trim with attention to the condition of each surface. Request a free quote.",
+    "heroTitle": "Markham house painting guide: exterior inspiration",
+    "heroSrc": "/images/contact/house.webp"
+  },
+  "/locations/milton": {
+    "title": "House Painters in Milton, Ontario | We Paint Siding",
+    "description": "House painters serving Milton, Ontario. Plan siding, trim and front door painting with attention to exterior preparation and colour. Request a free quote.",
+    "heroTitle": "Milton house painting guide: exterior inspiration",
+    "heroSrc": "/images/approved-home/slate-house.webp"
+  },
+  "/locations/mississauga": {
+    "title": "House Painters in Mississauga, Ontario | We Paint Siding",
+    "description": "House painters serving Mississauga, Ontario. Explore siding, exterior trim and interior painting. Share your project details for a free quote.",
+    "heroTitle": "Mississauga house painting guide: exterior inspiration",
+    "heroSrc": "/images/v2/house.webp"
+  },
+  "/locations/newmarket": {
+    "title": "House Painters in Newmarket, Ontario | We Paint Siding",
+    "description": "House painters serving Newmarket, Ontario. Plan exterior siding, doors and trim with attention to preparation and colour choices. Request a free quote.",
+    "heroTitle": "Newmarket house painting guide: exterior inspiration",
+    "heroSrc": "/images/exterior/house.webp"
+  },
+  "/locations/niagara-falls": {
+    "title": "House Painters in Niagara Falls, Ontario | We Paint Siding",
+    "description": "House painters serving Niagara Falls, Ontario. Plan exterior and interior house painting with attention to surface condition and access. Request a free quote.",
+    "heroTitle": "Niagara Falls house painting guide: exterior inspiration",
+    "heroSrc": "/images/approved-home/house.webp"
+  },
+  "/locations/north-york": {
+    "title": "House Painters in North York, Ontario | We Paint Siding",
+    "description": "House painters serving North York, Ontario. Plan house siding, trim and interior rooms with attention to preparation and a clear scope. Request a free quote.",
+    "heroTitle": "North York house painting guide: exterior inspiration",
+    "heroSrc": "/images/approved-home/house.webp"
+  },
+  "/locations/oakville": {
+    "title": "House Painters in Oakville, Ontario | We Paint Siding",
+    "description": "House painters serving Oakville, Ontario. Plan window frames, siding and interior painting with attention to trim and finish choices. Request a free quote.",
+    "heroTitle": "Oakville house painting guide: exterior inspiration",
+    "heroSrc": "/images/approved-home/house.webp"
+  },
+  "/locations/richmond-hill": {
+    "title": "House Painters in Richmond Hill, Ontario | We Paint Siding",
+    "description": "House painters serving Richmond Hill, Ontario. Explore house painting for siding, trim and rooms. Share your project details for a free quote.",
+    "heroTitle": "Richmond Hill house painting guide: exterior inspiration",
+    "heroSrc": "/images/v2/house.webp"
+  },
+  "/locations/st-catharines": {
+    "title": "House Painters in St. Catharines, Ontario | We Paint Siding",
+    "description": "House painters serving St. Catharines, Ontario. Explore exterior siding and interior house painting. Share your project details for a free quote.",
+    "heroTitle": "St. Catharines house painting guide: exterior inspiration",
+    "heroSrc": "/images/exterior/house.webp"
+  },
+  "/locations/toronto": {
+    "title": "House Painters in Toronto, Ontario | We Paint Siding",
+    "description": "House painters serving Toronto, Ontario. Plan exterior brick, siding, trim and interiors with attention to surface condition and access. Request a free quote.",
+    "heroTitle": "Toronto house painting guide: exterior inspiration",
+    "heroSrc": "/images/exterior/house.webp"
+  },
+  "/locations/vaughan": {
+    "title": "House Painters in Vaughan, Ontario | We Paint Siding",
+    "description": "House painters serving Vaughan, Ontario. Plan exterior painting, siding, doors and trim with attention to preparation and coverage. Request a free quote.",
+    "heroTitle": "Vaughan house painting guide: exterior inspiration",
+    "heroSrc": "/images/approved-home/slate-house.webp"
+  },
+  "/locations/waterloo": {
+    "title": "House Painters in Waterloo, Ontario | We Paint Siding",
+    "description": "House painters serving Waterloo, Ontario. Plan siding, trim and interior house painting with attention to surface preparation and colour. Request a free quote.",
+    "heroTitle": "Waterloo house painting guide: exterior inspiration",
+    "heroSrc": "/images/exterior/house.webp"
+  },
+  "/locations/welland": {
+    "title": "House Painters in Welland, Ontario | We Paint Siding",
+    "description": "House painters serving Welland, Ontario. Explore exterior siding, trim and interior painting. Share your project details for a free quote.",
+    "heroTitle": "Welland house painting guide: exterior inspiration",
+    "heroSrc": "/images/approved-home/slate-house.webp"
+  }
+}

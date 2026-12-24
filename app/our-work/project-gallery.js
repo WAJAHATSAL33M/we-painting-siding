@@ -1,14 +1,17 @@
 'use client';
 
 import Image from 'next/image';
+import { useImageSeo } from '../components/seo-image';
 import { useEffect, useRef, useState } from 'react';
 
 const pageSize = 12;
 const cardSizes = '(max-width: 380px) 92vw, (max-width: 760px) 46vw, (max-width: 1720px) 31vw, 540px';
 
 export function ProjectPhoto({ photo, alt, title, priority = false, className, sizes = cardSizes }) {
+  const text = useImageSeo(photo.src, alt, title ?? photo.imageTitle ?? alt);
+  const comparison = className === 'project-after' || /before painting$/i.test(title || '');
   const props = {
-    src: photo.src, alt, title, className, width: photo.width, height: photo.height,
+    src: photo.src, ...(comparison ? { alt, title } : text), className, width: photo.width, height: photo.height,
     loading: priority ? 'eager' : 'lazy', fetchPriority: priority ? 'high' : undefined, decoding: 'async',
   };
   return photo.src.startsWith('/images/project-gallery/')

@@ -1,4 +1,5 @@
 'use client';
+import SeoImage from '../components/seo-image';
 import QuoteForm from '../components/quote-form';
 import ServiceWarranty from '../components/service-warranty';
 import CompanyImage from '../components/company-image';
@@ -18,7 +19,7 @@ function Photo({src,alt,title,priority=false}){
   if (src.startsWith('company/')) {
     const path='/images/'+src+'.webp';
     const {width,height}=cabinetPhoto[path];
-    return <img src={path} alt={alt} title={title} width={width} height={height} loading="lazy" decoding="async"/>;
+    return <SeoImage src={path} alt={alt} title={title} width={width} height={height} loading="lazy" decoding="async"/>;
   }
   return <CompanyImage src={'/images/'+src+'.webp'} alt={alt} title={title} width="1536" height="1024" loading={priority?'eager':'lazy'} fetchPriority={priority?'high':undefined}/>}
 function Heading({first,second}){return <h2>{first} <em>{second}</em></h2>}

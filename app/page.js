@@ -1,3 +1,4 @@
+import { PageImageSeo, withPageSeo } from './lib/page-seo';
 import ApprovedHomepage from './components/approved-homepage';
 import { LocalBusinessSchema } from './components/seo-jsonld';
 import './approved-homepage.css';
@@ -10,7 +11,7 @@ const image = {
   alt: 'White aluminum siding on a home exterior in Ontario',
 };
 
-export const metadata = {
+const baselineMetadata = {
   title,
   description,
   alternates: { canonical: url },
@@ -18,6 +19,8 @@ export const metadata = {
   twitter: { card: 'summary_large_image', title, description, images: [image] },
 };
 
+export const metadata = withPageSeo('/', baselineMetadata);
+
 export default function Home() {
-  return <><ApprovedHomepage /><LocalBusinessSchema /></>;
+  return <PageImageSeo path="/"><><ApprovedHomepage /><LocalBusinessSchema /></></PageImageSeo>
 }
