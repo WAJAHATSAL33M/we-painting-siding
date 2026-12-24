@@ -1,11 +1,11 @@
 // Shared sitemap helpers: per-path lastmod dates and an XML sitemap response builder.
-// Lastmod basis (24 Nov 2026): git commit dates of each route's source file, except blog
-// posts, which use their own `updated` field from blog-posts.json (2026-10-12). Pages whose
-// content changed in the Nov 2026 SEO batches carry 2026-11-24.
+// Lastmod basis (24 Dec 2026): git commit dates of each route's source/content files.
+// Default reflects the 23-24 Dec 2026 site-wide copy/headings/metadata refresh
+// (commits dd98555..0f68338); policy pages unchanged since 22 Nov 2026. Blog posts
+// use their own `updated` field from the blog store (see app/sitemap.js).
 const ORIGIN = 'https://wepaintsiding.com';
-export const LASTMOD_DEFAULT = '2026-11-24';
+export const LASTMOD_DEFAULT = '2026-12-24';
 export const LASTMOD_BY_PATH = {
-  '/our-work': '2026-11-21',
   '/privacy-policy': '2026-11-22',
   '/cookies-policy': '2026-11-22',
   '/disclaimer': '2026-11-22',
