@@ -9,3 +9,11 @@ export const quoteFields = {
 };
 export const quoteServices = ['Exterior', 'Interior', 'Exterior & Interior', 'Other'];
 export const projectTypes = ['Residential', 'Commercial'];
+
+export const shortQuoteFields = {
+  'Full Name': quoteFields['Full Name'],
+  'Email Address': quoteFields['Email Address'],
+  'Phone Number': quoteFields['Phone Number'],
+  'Full Address': quoteFields['Full Address'],
+  'Project Details': quoteFields['Additional Details'],
+};

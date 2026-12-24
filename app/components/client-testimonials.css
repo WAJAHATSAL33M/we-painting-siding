@@ -68,3 +68,28 @@
     width: min(100%, 380px, 48svh);
   }
 }
+
+.approved-site .wps-review-videos {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: clamp(22px, 4vw, 56px);
+  padding-block: clamp(36px, 5vw, 64px);
+  align-items: start;
+}
+
+.approved-site .wps-review-videos > section {
+  min-width: 0;
+  padding: 0;
+  background: transparent;
+}
+
+.wps-review-videos > section > .ah-container { padding-inline: 0; }
+.wps-review-videos .gr-heading { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+.wps-review-videos .gr-review-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+@media (max-width: 900px) {
+  .approved-site .wps-review-videos { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 600px) {
+  .wps-review-videos .gr-review-grid { grid-template-columns: minmax(0, 1fr); }
+}

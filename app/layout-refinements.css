@@ -277,16 +277,29 @@ body .approved-site .wps-hero-quote-card .wps-quote-error { color: #9b1b30; }
 body .approved-site .wps-hero-quote-card .wps-quote-consent a { color: #0865a6; }
 
 body .approved-site .wps-hero-quote-home {
-  grid-template-areas: "copy quote";
-  grid-template-rows: auto;
-  align-items: stretch;
+  padding-block: clamp(24px, 4vw, 52px);
 }
 body .approved-site .wps-hero-quote-home .ah-hero-panel {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-self: stretch;
   width: auto;
+  padding: 0;
+  color: var(--ah-navy);
+  background: transparent;
+}
+body .approved-site .wps-hero-quote-home .ah-hero-panel::before { display: none; }
+body .approved-site .wps-hero-quote-home .ah-hero-panel h1,
+body .approved-site .wps-hero-quote-home .ah-hero-panel :is(.ah-hero-description, .ah-hero-benefits, .ah-eyebrow) { color: var(--ah-navy); }
+body .approved-site .wps-hero-quote-home .ah-hero-panel em { color: var(--ah-blue); }
+body .approved-site .wps-hero-quote-home .ah-hero-panel .ah-outline {
+  color: var(--ah-blue);
+  border-color: var(--ah-blue);
+}
+body .approved-site .ah-hero:has(.wps-hero-quote-home) { background: #f3f7fa; }
+body .approved-site .wps-hero-quote-home .ah-hero-image {
+  position: relative;
+  inset: auto;
+  z-index: auto;
+  aspect-ratio: auto;
+  order: 0;
 }
 
 body .approved-site .wps-hero-quote-location .lm-hero-copy { width: auto; }
@@ -331,16 +344,15 @@ body .approved-site .warranty-hero-inner.wps-hero-quote-layout { align-items: st
     contain: size;
   }
   body .approved-site .warranty-hero-inner .warranty-shield { align-self: end; }
-  body .rc-contact .rc-intro-grid { align-items: stretch; }
+  body .rc-contact .rc-intro-grid { align-items: start; }
   body .rc-contact .rc-intro-copy {
     display: flex;
     flex-direction: column;
     align-items: stretch;
   }
   body .rc-contact .rc-intro-image {
-    flex: 1;
-    height: 0;
-    min-height: clamp(185px, 20vw, 320px);
+    height: clamp(160px, 17vw, 235px);
+    min-height: 0;
     object-fit: cover;
   }
 }
@@ -348,15 +360,71 @@ body .approved-site .warranty-hero-inner.wps-hero-quote-layout { align-items: st
 @media (max-width: 800px) {
   body .approved-site .wps-hero-quote-layout {
     grid-template-columns: minmax(0, 1fr);
-    grid-template-areas: "copy" "quote" "media";
+    grid-template-areas: "copy" "media" "quote";
     grid-template-rows: auto;
     gap: 20px;
   }
   body .approved-site .wps-hero-quote-home {
-    grid-template-areas: "copy" "quote";
     padding-block-end: 24px;
   }
   body .approved-site .wps-hero-quote-layout .wps-hero-quote-media img {
     height: clamp(200px, 55vw, 335px);
   }
+}
+
+/* Keep the secondary banners aligned with the service page palette. */
+body .ra-about .ra-hero,
+body .project-site .project-intro { background: #f3f7fa; }
+
+body .ra-about .wps-hero-quote-about,
+body .project-site .wps-hero-quote-work { background: transparent; }
+
+body .ra-about .ra-hero-copy :is(h1, p, .ra-breadcrumb),
+body .project-site .project-hero :is(h1, nav, p, figcaption) { color: var(--ah-navy); }
+body .ra-about .ra-hero-copy :is(em, .ra-outline),
+body .project-site .project-hero .ah-text-link {
+  color: var(--ah-blue);
+  border-color: var(--ah-blue);
+}
+
+body .ra-about .ra-hero-media img {
+  object-fit: contain;
+  background: #e8f1f8;
+}
+
+body .approved-site .wps-hero-quote-layout > .wps-hero-quote-card .wps-quote > label {
+  margin-block: 10px;
+}
+
+.wps-header .wps-desktop-services:has(> :only-child) { grid-template-columns: minmax(0, 1fr); }
+
+@media (max-width: 800px) {
+  body .approved-site .wps-hero-quote-layout .wps-hero-quote-media img {
+    height: auto;
+    min-height: 0;
+    max-height: 400px;
+    aspect-ratio: auto;
+    object-fit: contain;
+  }
+  body .approved-site.lc-location .wps-hero-quote-location .lm-hero-photo { height: auto; }
+  body .approved-site .wps-hero-quote-home { padding-top: 26px; }
+}
+
+/* The compact form ends at its last field instead of stretching with the photo. */
+body .approved-site .wps-hero-quote-layout > .wps-hero-quote-card,
+body .project-site .wps-hero-quote-work > .wps-hero-quote-card {
+  align-self: start;
+}
+body .approved-site .wps-hero-quote-card .wps-quote .ah-button { margin-top: 4px; }
+
+body .project-site .wps-hero-quote-work .wps-hero-quote-copy :is(nav, p),
+body .ra-about .wps-hero-quote-about .wps-hero-quote-copy :is(nav, p),
+body .approved-site .wps-hero-quote-home .ah-hero-benefits :is(strong, span) {
+  color: var(--ah-navy);
+}
+
+body .approved-site .wps-hero-quote-home .ah-hero-benefits svg { color: var(--ah-blue); }
+body .project-site .wps-hero-quote-work .wps-hero-quote-media img {
+  object-fit: contain;
+  background: #e8f1f8;
 }

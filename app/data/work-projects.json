@@ -648,42 +648,6 @@
   ],
   "comparisons": [
     {
-      "title": "Maibec siding stain",
-      "location": "Halton Hills",
-      "before": {
-        "src": "/images/projects/halton-hills-maibec-siding-staining-front-before.webp",
-        "width": 1080,
-        "height": 810,
-        "alt": "Maibec siding before staining in Halton Hills, Ontario",
-        "imageTitle": "Maibec siding stain before painting in Halton Hills, Ontario"
-      },
-      "after": {
-        "src": "/images/company/094-halton-hills-maibec-siding-staining-front-after.webp",
-        "width": 1200,
-        "height": 900,
-        "alt": "Maibec siding stain after painting in Halton Hills, Ontario",
-        "imageTitle": "Maibec siding stain in Halton Hills, Ontario"
-      }
-    },
-    {
-      "title": "Exterior and porch repaint",
-      "location": "Orangeville",
-      "before": {
-        "src": "/images/projects/orangeville-exterior-painting-front-before.webp",
-        "width": 1080,
-        "height": 810,
-        "alt": "Exterior and porch before repainting in Orangeville, Ontario",
-        "imageTitle": "Exterior and porch repaint before painting in Orangeville, Ontario"
-      },
-      "after": {
-        "src": "/images/company/096-orangeville-exterior-painting-front-after.webp",
-        "width": 960,
-        "height": 720,
-        "alt": "Exterior and porch repaint after painting in Orangeville, Ontario",
-        "imageTitle": "Exterior house painting before and after in Orangeville, Ontario"
-      }
-    },
-    {
       "title": "Stucco and exterior trim",
       "before": {
         "src": "/images/company/123-before-stucco-painting-dirty-house.webp",
@@ -698,24 +662,6 @@
         "height": 960,
         "alt": "Stucco exterior after painting in white in Ontario",
         "imageTitle": "Stucco painting before and after in Ontario"
-      }
-    },
-    {
-      "title": "Garage door repaint",
-      "location": "Milton",
-      "before": {
-        "src": "/images/company/206-milton-garage-paintings.webp",
-        "width": 800,
-        "height": 600,
-        "alt": "Garage doors before repainting in Milton, Ontario",
-        "imageTitle": "Garage door painting before and after in Milton, Ontario"
-      },
-      "after": {
-        "src": "/images/company/205-milton-garage-painting.webp",
-        "width": 1024,
-        "height": 768,
-        "alt": "Garage doors after repainting in Milton, Ontario",
-        "imageTitle": "Garage door painting before and after in Milton, Ontario"
       }
     }
   ]

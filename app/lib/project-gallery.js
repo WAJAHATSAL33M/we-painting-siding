@@ -7,22 +7,10 @@ const names = {
   doors: 'Doors', garage: 'Garage doors', commercial: 'Commercial',
 };
 
-const coverPhotos = {
-  'project-cavendish-area-exterior-project': '/images/project-gallery/01512c86791364095bb665df100d.webp',
-  'project-hamilton-exterior-trim-and-window-repaint': '/images/project-gallery/59f75ea5979e80e98697bed7c0e4.webp',
-};
-
-const workProjects = portfolio.projects.map(project => {
-  const cover = project.photos.find(photo => photo.src === coverPhotos[project.id]);
-  const photos = cover
-    ? [cover, ...project.photos.filter(photo => photo !== cover)]
-    : project.photos;
-  return {
-    ...project,
-    photos,
-    categories: Array.from(new Set(project.services.map(service => names[service]).filter(Boolean))),
-  };
-});
+const workProjects = portfolio.projects.map(project => ({
+  ...project,
+  categories: Array.from(new Set(project.services.map(service => names[service]).filter(Boolean))),
+}));
 
 function arrangeWithEndpoints(entries, firstId, lastId) {
   const first = entries.find(entry => entry.id === firstId);

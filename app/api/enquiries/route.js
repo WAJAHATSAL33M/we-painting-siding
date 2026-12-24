@@ -1,5 +1,5 @@
 import nodemailer from 'nodemailer';
-import { projectTypes, quoteFields, quoteServices } from '../../lib/quote-fields.js';
+import { projectTypes, quoteFields, quoteServices, shortQuoteFields } from '../../lib/quote-fields.js';
 import { recordEnquiry } from '../../lib/wps-store';
 import { maxPhotos, maxPhotoBytes, maxTotalPhotoBytes } from '../../lib/enquiry-limits.js';
 
@@ -134,8 +134,9 @@ export async function POST(request) {
 
   const kind = data.get('kind');
   if (typeof kind !== 'string' || !Object.hasOwn(forms, kind)) return reject('Invalid form.');
-  const uniform = data.get('formVersion') === 'quote-v2' || data.has('Full Address');
-  const fields = uniform ? quoteFields : forms[kind];
+  const shortQuote = data.get('formVersion') === 'quote-v3';
+  const uniform = shortQuote || data.get('formVersion') === 'quote-v2' || data.has('Full Address');
+  const fields = shortQuote ? shortQuoteFields : uniform ? quoteFields : forms[kind];
   const lines = [];
   let email;
   for (const [field, limit] of Object.entries(fields)) {
@@ -159,14 +160,16 @@ export async function POST(request) {
   }
 
   const consentFields = ['emailMarketingConsent', 'smsMarketingConsent'];
-  const consent = consentFields.map(field => data.getAll(field));
+  const consent = consentFields.map(field => shortQuote ? [] : data.getAll(field));
   if (consent.some(values => values.length > 1 || values.some(value => value !== 'yes'))) {
     return reject('Invalid marketing preferences.');
   }
   const [emailMarketingConsent, smsMarketingConsent] = consent.map(values => values.length === 1);
-  lines.push('Marketing email consent: ' + (emailMarketingConsent ? 'Yes' : 'No'));
-  lines.push('Marketing SMS consent: ' + (smsMarketingConsent ? 'Yes' : 'No'));
-  lines.push('Marketing consent form: v1; recorded at ' + new Date(now).toISOString());
+  if (!shortQuote) {
+    lines.push('Marketing email consent: ' + (emailMarketingConsent ? 'Yes' : 'No'));
+    lines.push('Marketing SMS consent: ' + (smsMarketingConsent ? 'Yes' : 'No'));
+    lines.push('Marketing consent form: v1; recorded at ' + new Date(now).toISOString());
+  }
 
   const photos = data.getAll('photos');
   if ((kind === 'home' && photos.length) || photos.length > maxPhotos ||

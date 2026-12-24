@@ -1,4 +1,3 @@
-import ClientTestimonials from '../components/client-testimonials';
 import QuoteForm from '../components/quote-form';
 import { SiteHeader, SiteFooter } from '../components/site-chrome';
 import { ProjectGallery } from './project-gallery';
@@ -32,7 +31,6 @@ export default function WorkPage() {
           <figure className="wps-hero-quote-media"><img src={hero.src} width={hero.width} height={hero.height} alt={hero.alt} title={featured.title} fetchPriority="high" decoding="async"/><figcaption>{featured.title} · {featured.location}</figcaption></figure>
         </div>
       </section>
-      <ClientTestimonials/>
       <ProjectGallery projects={galleryProjects}/>
       <section className="project-compare-section" id="comparisons" aria-labelledby="project-compare-title">
         <div className="ah-container">
