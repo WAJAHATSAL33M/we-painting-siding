@@ -1,12 +1,11 @@
+import { PageImageSeo, withPageSeo } from '../lib/page-seo';
 import QuoteForm from '../components/quote-form';
 import PageShell, { Breadcrumb } from '../support/page-shell';
 import './warranty.css';
 
-export const metadata = {
-  title: 'Painting Warranty | We Paint Siding',
-  description: 'Review the We Paint Siding warranty periods, covered surfaces, exclusions, and how to request warranty service.',
+export const metadata = withPageSeo('/warranty', {
   alternates: { canonical: 'https://wepaintsiding.com/warranty' },
-};
+});
 
 const coverage = [
   ['10 years', 'Warranty coverage · aluminum & vinyl'],
@@ -23,7 +22,7 @@ function Disclosure({ title, open = false, children }) {
 }
 
 export default function WarrantyPage() {
-  return <PageShell quoteHref="#quote">
+  return <PageImageSeo path="/warranty"><PageShell quoteHref="#quote">
     <section className="warranty-hero">
       <div className="ah-container warranty-hero-inner wps-hero-quote-layout">
         <div className="wps-hero-quote-copy">
@@ -109,5 +108,5 @@ export default function WarrantyPage() {
         </section>
       </div>
     </div>
-  </PageShell>;
+  </PageShell></PageImageSeo>;
 }

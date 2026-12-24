@@ -286,5 +286,13 @@
     "description": "House painters serving Welland, Ontario. Explore exterior siding, trim and interior painting. Share your project details for a free quote.",
     "heroTitle": "Welland house painting guide: exterior inspiration",
     "heroSrc": "/images/approved-home/slate-house.webp"
+  },
+  "/faq": {
+    "title": "Painting FAQs | Quotes & Preparation | We Paint Siding",
+    "description": "Find answers about exterior painting, service areas, surface preparation, project timelines and what to include in a free painting quote request."
+  },
+  "/warranty": {
+    "title": "Painting Warranty & Coverage | We Paint Siding",
+    "description": "Check We Paint Siding warranty periods, covered siding and other surfaces, exclusions, and what to include when requesting warranty service."
   }
 }
