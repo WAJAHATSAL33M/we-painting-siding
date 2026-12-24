@@ -1,0 +1,130 @@
+{
+  "/siding-painting": {
+    "name": "Siding Painting",
+    "overview": "Painting Vinyl, Aluminum and Wood Siding",
+    "scope": "What a Siding Repaint Includes",
+    "process": "Siding Preparation and Painting",
+    "finish": "Siding Colours and Coating Choices",
+    "assessment": "Siding Condition and Preparation"
+  },
+  "/exterior-painting/vinyl-siding-painting": {
+    "name": "Vinyl Siding Painting",
+    "overview": "Can You Paint Vinyl Siding?",
+    "scope": "What a Vinyl Siding Repaint Includes",
+    "process": "How We Prepare and Paint Vinyl Siding",
+    "finish": "Choosing Paint Colours for Vinyl Siding",
+    "assessment": "Checking the Condition of Vinyl Siding"
+  },
+  "/exterior-painting/aluminum-painting": {
+    "name": "Aluminum Siding Painting",
+    "overview": "Can You Paint Aluminum Siding?",
+    "scope": "What Aluminum Siding Painting Includes",
+    "process": "Cleaning and Preparing Aluminum Siding",
+    "finish": "Choosing a Finish for Aluminum Siding",
+    "assessment": "Checking Aluminum Siding for Chalking"
+  },
+  "/exterior-painting/wood-siding-painting": {
+    "name": "Wood Siding Painting and Staining",
+    "overview": "Should You Paint or Stain Wood Siding?",
+    "scope": "What a Wood Siding Repaint Includes",
+    "process": "Preparing Wood Siding for Paint or Stain",
+    "finish": "Paint and Stain Finishes for Wood Siding",
+    "assessment": "Weathered Wood and Existing Finishes"
+  },
+  "/exterior-painting/brick-painting": {
+    "name": "Brick Painting and Staining",
+    "overview": "Can Exterior Brick Be Painted?",
+    "scope": "What Exterior Brick Painting Includes",
+    "process": "Preparing Brick for Paint or Stain",
+    "finish": "Brick Painting and Staining Options",
+    "assessment": "Brick and Mortar Condition"
+  },
+  "/exterior-painting/exterior-stucco-painting": {
+    "name": "Stucco Painting",
+    "overview": "Can You Paint Exterior Stucco?",
+    "scope": "What a Stucco Repaint Includes",
+    "process": "Stucco Condition and Preparation",
+    "finish": "Paint and Finish Choices for Stucco",
+    "assessment": "Checking the Existing Stucco Finish"
+  },
+  "/exterior-painting/eavestrough-fascia-painting": {
+    "name": "Soffit, Fascia and Eavestrough Painting",
+    "overview": "Can You Paint Eavestroughs, Fascia and Soffits?",
+    "scope": "What Roofline Painting Includes",
+    "process": "Preparing Soffits, Fascia and Gutters for Painting",
+    "finish": "Coordinating the Roofline Finish",
+    "assessment": "Identifying the Roofline Materials"
+  },
+  "/exterior-painting/window-painting": {
+    "name": "Exterior Window Frame Painting",
+    "overview": "Can You Paint Exterior Window Frames?",
+    "scope": "What Window Frame and Trim Painting Includes",
+    "process": "Preparing Exterior Window Frames",
+    "finish": "Choosing a Window Frame Finish",
+    "assessment": "Checking Frame Materials and Factory Finishes"
+  },
+  "/exterior-painting/door-painting": {
+    "name": "Exterior Door Painting",
+    "overview": "Can You Paint Your Front Door?",
+    "scope": "What Exterior Door Painting Includes",
+    "process": "Preparing an Exterior Door for Painting",
+    "finish": "Front Door Colours and Finishes",
+    "assessment": "Checking the Door Material and Existing Finish"
+  },
+  "/exterior-painting/commercial-painting": {
+    "name": "Commercial Painting",
+    "overview": "Commercial Painting for Business Properties",
+    "scope": "What a Commercial Exterior Repaint Includes",
+    "process": "Site Access and Preparation for Commercial Painters",
+    "finish": "Finish Choices for Commercial Exteriors",
+    "assessment": "Assessing the Building Surfaces"
+  },
+  "/interior-painting/basement-painting": {
+    "name": "Basement Painting",
+    "overview": "Is Your Basement Ready for Painting?",
+    "scope": "Painting Basement Walls, Ceilings and Trim",
+    "process": "Preparing Finished Basement Surfaces",
+    "finish": "Basement Paint Colours and Finishes",
+    "assessment": "Check Basement Surfaces for Moisture"
+  },
+  "/interior-painting/cabinet-painting": {
+    "name": "Kitchen Cabinet Painting",
+    "overview": "Can You Paint Kitchen Cabinets Instead of Replacing Them?",
+    "scope": "What Cabinet Painting Includes",
+    "process": "Kitchen Cabinet Preparation and Painting",
+    "finish": "Choosing a Cabinet Paint Finish",
+    "assessment": "Assess the Installed Kitchen Cabinets"
+  },
+  "/interior-painting/wall-painting": {
+    "name": "Interior Wall Painting",
+    "overview": "A Fresh Finish for Interior Walls",
+    "scope": "What Interior Wall Painting Includes",
+    "process": "Preparing Walls for Painting",
+    "finish": "Choosing Wall Paint Colours and Sheens",
+    "assessment": "Check Wall Texture and Existing Paint"
+  },
+  "/interior-painting/ceiling-painting": {
+    "name": "Ceiling Painting",
+    "overview": "Planning a Ceiling Repaint",
+    "scope": "What Ceiling Painting Includes",
+    "process": "Preparing and Painting Ceilings",
+    "finish": "Choosing a Ceiling Paint Finish",
+    "assessment": "Check for Stains and Ceiling Texture"
+  },
+  "/interior-painting/trim-painting": {
+    "name": "Trim and Baseboard Painting",
+    "overview": "Planning an Interior Trim Repaint",
+    "scope": "What Trim and Baseboard Painting Includes",
+    "process": "Preparing Interior Trim and Baseboards",
+    "finish": "Choosing a Trim Paint Finish",
+    "assessment": "Check the Condition of Trim and Baseboards"
+  },
+  "/interior-painting/door-painting": {
+    "name": "Interior Door Painting",
+    "overview": "Repainting Your Interior Doors",
+    "scope": "What Interior Door Painting Includes",
+    "process": "Preparing Interior Doors and Frames",
+    "finish": "Choosing an Interior Door Paint Finish",
+    "assessment": "Check the Door Material and Finish"
+  }
+}

@@ -38,12 +38,12 @@ export default function WorkPage() {
       <ProjectGallery projects={galleryProjects}/>
       <section className="project-compare-section" id="comparisons" aria-labelledby="project-compare-title">
         <div className="ah-container">
-          <h2 id="project-compare-title">Before and after</h2>
+          <h2 id="project-compare-title">Before-and-After Painting Projects</h2>
           <p>Drag the slider or use your arrow keys to compare photos of the same property.</p>
           <ComparisonGallery pairs={comparisons}/>
         </div>
       </section>
-      <section className="project-cta"><div className="ah-container"><div><h2>Planning a repaint?</h2><p>Send photos of your property and tell us what you’d like to change.</p></div><a className="ah-button" href="#quote">Request a Free Quote</a></div></section>
+      <section className="project-cta"><div className="ah-container"><div><h2>Planning an Exterior Repaint?</h2><p>Send photos of your property and tell us what you’d like to change.</p></div><a className="ah-button" href="#quote">Request a Free Quote</a></div></section>
     </main>
     <SiteFooter/>
   </div></PageImageSeo>;
