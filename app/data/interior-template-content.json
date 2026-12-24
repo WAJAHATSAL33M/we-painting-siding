@@ -2,12 +2,12 @@
   "basement-painting": {
     "accent": "Basement",
     "rest": " Painting",
-    "lead": "Make the lower level feel like part of the home.",
+    "lead": "Refresh finished basement walls and ceilings.",
     "heading": [
       "A brighter basement starts with ",
       "sound, dry surfaces."
     ],
-    "overview": "A finished basement has its own light, ceiling heights and access. Start by reviewing the existing walls and any history of dampness before choosing a decorative finish.",
+    "overview": "Basement painting works best on sound, dry surfaces. Tell us how you use the rooms and which doors, ceilings or trim should be included in the quote.",
     "good": [
       "Finished surfaces are sound and dry.",
       "You want coordinated wall, ceiling and trim colours.",
@@ -33,20 +33,20 @@
       ]
     ],
     "local": "Tell us your community, the finished rooms to include and how the basement is accessed. Wider photos and close-ups of stains help separate decorative work from moisture or repair concerns.",
-    "cost": "Room count, stairwells, bulkheads and the condition of existing finishes affect preparation and access.",
+    "cost": "Basement painting costs depend on the rooms, surface condition, preparation and finish.",
     "timing": "Resolve moisture sources, allow suitable drying and agree on access before scheduling the decorative work.",
     "photoPrompt": "Finished rooms, stairwell walls, bulkheads and any stains or damaged areas.",
     "scopeNote": "Only suitable dry surfaces are included. Moisture investigation, waterproofing and larger repairs are discussed separately.",
     "title": "Basement Painting",
     "surface": "basement walls, ceilings and trim",
-    "intro": "Give your basement a brighter, more welcoming feel with coordinated wall, ceiling and trim finishes. We review light, room use and surface condition before planning preparation and colour.",
+    "intro": "Planning a basement repaint? Show us which walls, ceilings and trim need work. Point out stains or damp patches so we can assess the surfaces before painting.",
     "paragraphs": [
       "Finished drywall, masonry and previously coated surfaces need individual assessment. We confirm which surfaces are suitable and select a compatible coating system.",
       "Identify finished rooms, stairwell walls, ceilings, doors and trim to include. Share ceiling heights, access and any history of moisture."
     ],
-    "condition": "Damp patches, efflorescence, flaking coatings and musty areas need assessment. Resolve moisture sources and allow surfaces to dry before painting; a decorative coating is not waterproofing.",
-    "material": "Finished drywall, masonry and previously coated surfaces need individual assessment. We confirm which surfaces are suitable and select a compatible coating system.",
-    "goals": "Identify finished rooms, stairwell walls, ceilings, doors and trim to include. Share ceiling heights, access and any history of moisture.",
+    "condition": "If you see moisture marks, peeling or a patch that keeps returning, flag it before choosing paint. Those areas may need attention before the basement is ready.",
+    "material": "Wall material, repairs and ceiling texture affect preparation. Include close-ups of patched areas and photos that show the room’s lighting.",
+    "goals": "We plan room protection, prepare the surfaces and discuss ventilation and drying before painting the finished basement.",
     "scope": [
       [
         "Finished basement walls",
@@ -153,12 +153,12 @@
   "wall-painting": {
     "accent": "Wall",
     "rest": " Painting",
-    "lead": "Bring rooms together with colour chosen for the way you live.",
+    "lead": "Refresh interior walls with a colour and sheen suited to the room.",
     "heading": [
       "Fresh colour, planned around ",
       "your walls."
     ],
-    "overview": "A single room, feature wall or connected living area can change with a considered finish. The light, existing surface and everyday use guide the preparation and sheen.",
+    "overview": "A new wall colour can change a room without replacing its finishes. Check samples against the flooring and trim you’re keeping, and look at them in different light.",
     "good": [
       "Walls have a sound, suitable existing finish.",
       "You want to refresh a room or coordinate connected spaces.",
@@ -184,20 +184,20 @@
       ]
     ],
     "local": "Share your Ontario community, room list and photos showing furniture, ceiling height and existing wall condition. Include any feature-wall or colour-transition ideas.",
-    "cost": "Room sizes, colour changes, wall condition and the amount of protection shape a wall-painting scope.",
+    "cost": "Wall painting costs depend on room size, wall condition and the preparation included.",
     "timing": "Discuss room access, ventilation, drying intervals and furniture arrangements before work begins.",
     "photoPrompt": "Room views, feature walls, colour transitions and close-ups of dents or stains.",
     "scopeNote": "Ceilings, doors and trim can be coordinated, but each included surface is listed separately.",
     "title": "Wall Painting",
     "surface": "interior walls",
-    "intro": "Refresh a single room, a feature wall or the walls throughout your home. We plan colours, preparation and sheen around the light, wall condition and everyday use of each space.",
+    "intro": "For interior wall painting, tell us which rooms are in scope and show any cracks, patches or worn areas. We’ll review preparation, colour and sheen before you decide.",
     "paragraphs": [
       "Plaster, drywall and previously painted surfaces can need different preparation. We review the existing coating and agree on a suitable primer and finish.",
       "Identify rooms, feature walls and colour transitions, and note where the existing trim and ceiling colour will remain."
     ],
-    "condition": "Dents, nail holes, loose coatings and stains affect preparation. Larger cracks or signs of active moisture need assessment before a new finish is applied.",
-    "material": "Plaster, drywall and previously painted surfaces can need different preparation. We review the existing coating and agree on a suitable primer and finish.",
-    "goals": "Identify rooms, feature walls and colour transitions, and note where the existing trim and ceiling colour will remain.",
+    "condition": "Show us patched spots and high-wear areas on your walls. The existing texture and finish help us work out how to prepare them for paint.",
+    "material": "Wall paint sheen affects how a finish looks in the light and how easily it can be wiped. Consider how each room is used.",
+    "goals": "We protect the room, prep the walls and roll the finish where suitable. Then we check coverage.",
     "scope": [
       [
         "Room walls",
@@ -302,12 +302,12 @@
   "ceiling-painting": {
     "accent": "Ceiling",
     "rest": " Painting",
-    "lead": "A consistent finish overhead can change the feel of the whole room.",
+    "lead": "Refresh flat or textured ceilings with a finish suited to the surface.",
     "heading": [
       "Look up to a ",
       "more considered finish."
     ],
-    "overview": "Ceiling light, texture and existing coatings affect the result. Review the surface and any visible marks before deciding how to prepare and finish it.",
+    "overview": "We assess the existing ceiling before painting. Include photos of the texture, any repairs and the edges where the ceiling meets the walls.",
     "good": [
       "The existing ceiling finish is sound and suitable.",
       "You want a coordinated colour across connected ceiling areas.",
@@ -333,20 +333,20 @@
       ]
     ],
     "local": "Include your community, ceiling heights and photos showing texture, coves, bulkheads and stains. Those details help define access and protection before an estimate.",
-    "cost": "Ceiling height, connected areas, texture, existing marks and the access equipment affect the work.",
+    "cost": "Ceiling painting costs reflect height, access, surface condition and room protection.",
     "timing": "Plan protection, access and drying around the room’s use. Repairs and stain causes need attention first.",
     "photoPrompt": "Whole ceiling views, texture, bulkheads, high areas and any water staining.",
     "scopeNote": "Texture removal, structural repairs and investigation of suspect older materials are separate from decorative painting.",
     "title": "Ceiling Painting",
     "surface": "ceilings",
-    "intro": "A clean ceiling colour can make the whole room feel more settled. We assess existing texture, coatings and visible marks, then plan protection and preparation for the ceilings in your scope.",
+    "intro": "Ceiling painting can brighten a room or tie it in with newly painted walls. Tell us the ceiling height, texture and where you’ve noticed stains or peeling.",
     "paragraphs": [
       "Smooth, textured and previously coated ceilings are assessed separately. Suspect older materials need appropriate assessment before any disturbance.",
       "Share ceiling height, room access and whether coves, bulkheads or connected ceilings should be included."
     ],
-    "condition": "Stains, flaking and cracking need review. If a stain comes from a leak, its cause needs to be resolved before preparation and painting.",
-    "material": "Smooth, textured and previously coated ceilings are assessed separately. Suspect older materials need appropriate assessment before any disturbance.",
-    "goals": "Share ceiling height, room access and whether coves, bulkheads or connected ceilings should be included.",
+    "condition": "Tell us about old leaks, repairs or ceiling stains that keep returning. The cause should be resolved before painting.",
+    "material": "Texture and room lighting affect how ceiling paint looks, so we review the surface before choosing a finish.",
+    "goals": "We protect the room, prepare the ceiling and review the agreed finish once applied.",
     "scope": [
       [
         "Smooth ceilings",
@@ -449,12 +449,12 @@
   "trim-painting": {
     "accent": "Trim",
     "rest": " Painting",
-    "lead": "Clean, coordinated details that frame your rooms.",
+    "lead": "Refresh baseboards, casings and interior trim.",
     "heading": [
       "Give everyday details ",
       "a fresh finish."
     ],
-    "overview": "Baseboards, casings and mouldings bring structure to an interior. Define the profiles and rooms to include, then review the material and existing coating.",
+    "overview": "Include the baseboards and the white trim around door or window openings in your photos. We’ll confirm which pieces need preparation and paint.",
     "good": [
       "Trim is sound and securely installed.",
       "You want to coordinate baseboards, casings or mouldings.",
@@ -480,20 +480,20 @@
       ]
     ],
     "local": "Share your location, room list and photos showing the trim profiles, joints and adjoining floors. Include any areas with swelling or failing paint.",
-    "cost": "The amount of trim, profile complexity, existing finish and access around furniture affect preparation and application.",
+    "cost": "Trim painting costs reflect the pieces included, their profile, condition and access.",
     "timing": "Plan protection and drying so painted profiles can be left clear before normal use and cleaning.",
     "photoPrompt": "Baseboards, casings, decorative profiles, joints and worn edges.",
     "scopeNote": "Wall repainting, replacement trim and larger repairs are agreed separately. Define any touch-ups before work begins.",
     "title": "Trim Painting",
     "surface": "trim and baseboards",
-    "intro": "Refresh the details that frame your interior. We coordinate baseboards, casings and suitable mouldings with your wall colours, while planning preparation around the existing material and finish.",
+    "intro": "Trim and baseboard painting can clean up the edges of a room. Tell us which mouldings and casings are included, and flag any chips or worn areas.",
     "paragraphs": [
       "Solid wood, MDF and previously finished trim can require different primers and preparation. Swollen or damaged material may need replacement.",
       "List baseboards, casings, crown moulding and other profiles so the quote identifies the exact lengths and rooms included."
     ],
-    "condition": "Scuffs, open joints, damaged edges and unstable paint affect the work needed. Repairs and any joint treatment should be agreed before coating.",
-    "material": "Solid wood, MDF and previously finished trim can require different primers and preparation. Swollen or damaged material may need replacement.",
-    "goals": "List baseboards, casings, crown moulding and other profiles so the quote identifies the exact lengths and rooms included.",
+    "condition": "Check high-wear spots for chips, loose paint and previous repairs. The condition helps us decide what needs preparation before repainting trim.",
+    "material": "The trim material and existing finish matter when choosing paint. Compare sheen with the walls and doors that will stay.",
+    "goals": "We protect adjoining walls and floors, prepare the trim and review the edges once the finish is applied.",
     "scope": [
       [
         "Baseboards",
@@ -598,12 +598,12 @@
   "door-painting": {
     "accent": "Interior Door",
     "rest": " Painting",
-    "lead": "A coordinated finish for the doors that connect your rooms.",
+    "lead": "Refresh the interior doors and frames you already have.",
     "heading": [
       "Refresh the opening, ",
       "keep the character."
     ],
-    "overview": "Door construction, existing coatings and everyday access guide the work. Confirm which faces, edges and frames are included before choosing a finish.",
+    "overview": "Sound interior doors can often be repainted. We check how they’re made and review the existing finish before discussing preparation and colour.",
     "good": [
       "Doors and frames are sound and working properly.",
       "The existing finish can be prepared for a compatible coating.",
@@ -629,20 +629,20 @@
       ]
     ],
     "local": "Tell us your community, door count and the rooms involved. Photos of door profiles, frames and worn edges help define protection and preparation.",
-    "cost": "Door count, panel profiles, included faces, frames and existing finish affect the project scope.",
+    "cost": "Interior door painting costs depend on door count, condition, frames and the finish.",
     "timing": "Agree on access and drying arrangements so doors and hardware return to use according to the coating guidance.",
     "photoPrompt": "Door faces, profiles, frames, edges and damaged finish.",
     "scopeNote": "Alignment, sticking, structural repairs and hardware changes need separate agreement.",
     "title": "Door Painting",
     "surface": "interior doors",
-    "intro": "Update the doors that connect your rooms. From a coordinated neutral to a darker focal point, we review door materials, existing coatings and access before agreeing on the finish.",
+    "intro": "Interior door painting can bring room and closet doors into the same colour scheme. Show which doors, edges, frames and casings you want painted.",
     "paragraphs": [
       "Solid timber, composite and factory-finished doors have different preparation needs. Existing finishes and product compatibility guide the approach.",
       "Confirm door count, both faces or one, edges, frames and whether closet doors are included."
     ],
-    "condition": "Worn edges, loose coatings and damaged door skins need assessment. Painting changes the finish; it does not correct sticking, alignment or structural damage.",
-    "material": "Solid timber, composite and factory-finished doors have different preparation needs. Existing finishes and product compatibility guide the approach.",
-    "goals": "Confirm door count, both faces or one, edges, frames and whether closet doors are included.",
+    "condition": "Look for wear around handles, chips at the edges and old repairs. Point these out so we can discuss what needs attention before painting.",
+    "material": "We review the door surface and frame separately. They may have different existing coatings or need different preparation.",
+    "goals": "We protect nearby surfaces, prep the doors and allow time for the paint to dry.",
     "scope": [
       [
         "Door faces",
@@ -747,12 +747,12 @@
   "cabinet-painting": {
     "accent": "Cabinet",
     "rest": " Painting",
-    "lead": "A fresh finish for the cabinetry that already works for you.",
+    "lead": "Give sound kitchen cabinets a new colour while keeping the layout.",
     "heading": [
       "Keep the layout. ",
       "Reconsider the finish."
     ],
-    "overview": "Sound kitchen cabinets, bathroom vanities and built-in storage can be considered for a new colour. Review the material, existing finish and components before planning a cabinet coating.",
+    "overview": "If your layout works, repainting may be an option. We check the cabinets and old coating before recommending preparation and a sprayed finish where suitable.",
     "good": [
       "The cabinetry is sound and still meets your storage needs.",
       "The material and existing finish suit a compatible coating.",
@@ -778,20 +778,20 @@
       ]
     ],
     "local": "Share your Ontario community and photos of the installed cabinetry, full room and worn areas. Identify kitchens, vanities and built-ins so the components and room access can be discussed.",
-    "cost": "The number of doors and drawer fronts, exposed frame and panel area, condition and room protection affect the work.",
+    "cost": "Cabinet painting costs depend on doors, drawers, frames, panels and the prep they need.",
     "timing": "Discuss room access, ventilation and the coating’s drying and curing guidance before returning the cabinetry to everyday use.",
     "photoPrompt": "Installed cabinets, visible frames and panels, complete room views and worn areas.",
     "scopeNote": "Cabinet interiors, shelves, repairs and hardware changes are discussed separately.",
     "title": "Cabinet Painting",
     "surface": "cabinetry",
-    "intro": "Refresh suitable kitchen cabinets, bathroom vanities and built-in storage with a coordinated painted finish. Cabinet painting is part of our interior painting service, with preparation and coverage defined for the cabinetry you have.",
+    "intro": "Kitchen cabinet painting can refresh doors, drawer fronts and visible frames. Send photos of worn areas and show which fixed pieces, such as the island or exposed end panels, you want included.",
     "paragraphs": [
       "Compare colour samples with flooring, worktops and other fixed materials before choosing a cabinet finish. A suitable coating can update the appearance while retaining sound existing storage.",
       "Doors, drawer fronts, frames and exposed panels need a clear scope. Cabinet interiors, shelves, repairs and hardware changes are discussed separately."
     ],
-    "condition": "Peeling films, swelling, moisture damage and structural problems may need repair or replacement before painting is considered.",
-    "material": "Wood, MDF, laminate and factory finishes need individual assessment for adhesion and coating compatibility.",
-    "goals": "Identify the cabinet components you want included and how you need to use the room during painting and curing.",
+    "condition": "Show loose edges, worn handles and damaged surfaces. We’ll review what needs attention before painting the cabinets.",
+    "material": "Cabinet material and existing coatings matter when choosing a primer and finish.",
+    "goals": "We protect the kitchen, prepare the agreed cabinet parts and explain how long the finish needs to dry.",
     "scope": [
       [
         "Kitchen cabinets",

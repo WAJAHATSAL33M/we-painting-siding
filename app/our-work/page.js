@@ -28,7 +28,7 @@ export default function WorkPage() {
           <div className="wps-hero-quote-copy">
             <nav aria-label="Breadcrumb"><a href="/">Home</a> / <span aria-current="page">Our Work</span></nav>
             <h1>Our Work</h1>
-            <p>See how we’ve refreshed siding, brick, trim and commercial buildings across the GTA and surrounding areas.</p>
+            <p>Browse exterior painting projects on siding, brick, trim and commercial buildings.</p>
             <div className="project-actions"><a className="ah-button" href="#painting-gallery">Browse project photos</a><a className="ah-text-link" href="#comparisons">See before and after ↓</a></div>
           </div>
           <div className="wps-hero-quote-card" id="quote"><QuoteForm kind="service"/></div>
@@ -39,11 +39,11 @@ export default function WorkPage() {
       <section className="project-compare-section" id="comparisons" aria-labelledby="project-compare-title">
         <div className="ah-container">
           <h2 id="project-compare-title">Before-and-After Painting Projects</h2>
-          <p>Drag the slider or use your arrow keys to compare photos of the same property.</p>
+          <p>Drag the slider or use the arrow keys to see before and after.</p>
           <ComparisonGallery pairs={comparisons}/>
         </div>
       </section>
-      <section className="project-cta"><div className="ah-container"><div><h2>Planning an Exterior Repaint?</h2><p>Send photos of your property and tell us what you’d like to change.</p></div><a className="ah-button" href="#quote">Request a Free Quote</a></div></section>
+      <section className="project-cta"><div className="ah-container"><div><h2>Planning an Exterior Repaint?</h2><p>Send photos and tell us which siding, trim or other exterior surfaces you want painted.</p></div><a className="ah-button" href="#quote">Request a Free Quote</a></div></section>
     </main>
     <SiteFooter/>
   </div></PageImageSeo>;

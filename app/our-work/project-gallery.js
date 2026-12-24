@@ -69,7 +69,7 @@ export function ProjectGallery({ projects }) {
   return <section id="painting-gallery" className="project-gallery" aria-labelledby="project-gallery-title">
     <div className="ah-container">
       <div className="project-gallery-title">
-        <div><h2 id="project-gallery-title">Exterior Painting Project Gallery</h2><p>Browse painting projects by surface or location.</p></div>
+        <div><h2 id="project-gallery-title">Exterior Painting Project Gallery</h2><p>Filter painting projects by surface or city.</p></div>
         <label>Location<select value={location} onChange={event => { setLocation(event.target.value); setLimit(pageSize); }}>
           <option value="">All locations</option>{locations.map(city => <option key={city}>{city}</option>)}
         </select></label>
