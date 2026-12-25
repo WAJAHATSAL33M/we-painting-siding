@@ -345,4 +345,3 @@ body .approved-site .wps-hero-quote-copy.ed-intro { padding-block: 12px; }
   body .approved-site .warranty-hero-inner.wps-hero-quote-layout { grid-template-areas: "copy" "quote"; }
   body .approved-site .warranty-hero-inner.wps-hero-quote-layout > .warranty-shield { display: none; }
 }
-.wps-header .wps-desktop-services:has(> :only-child) { grid-template-columns: minmax(0, 1fr); }
