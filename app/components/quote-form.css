@@ -4,14 +4,14 @@ body .approved-site .wps-quote, .wps-quote {
   container-type: inline-size;
   display: flex;
   flex-direction: column;
-  gap: 22px;
+  gap: 14px;
   align-self: start;
   min-width: 0;
   width: 100%;
-  padding: clamp(22px, 3vw, 36px);
+  padding: clamp(20px, 2vw, 26px);
   border: 1px solid #d0e0eb;
   border-top: 4px solid #0865a6;
-  border-radius: 14px;
+  border-radius: 12px;
   background: #fff;
   color: #10324c;
   box-shadow: 0 14px 42px #10324c14, 0 2px 8px #10324c08;
@@ -19,28 +19,28 @@ body .approved-site .wps-quote, .wps-quote {
   font: 15px/1.5 Poppins, Arial, sans-serif;
 }
 body .approved-site .wps-quote .wps-quote-heading h2, .wps-quote-heading h2 {
-  margin: 0 0 8px;
+  margin: 0 0 5px;
   color: #10324c;
-  font: 750 clamp(23px, 2.1vw, 31px)/1.22 Poppins, Arial, sans-serif;
+  font: 750 clamp(22px, 1.75vw, 27px)/1.22 Poppins, Arial, sans-serif;
   letter-spacing: -.035em;
   overflow-wrap: anywhere;
 }
 body .approved-site .wps-quote .wps-quote-heading p, .wps-quote-heading p {
   color: #526779;
-  font: 14px/1.6 Poppins, Arial, sans-serif;
+  font: 13px/1.5 Poppins, Arial, sans-serif;
   margin: 0;
 }
 .wps-quote .wps-quote-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 18px 16px;
+  gap: 11px 12px;
 }
 .wps-quote .wps-quote-wide { grid-column: 1 / -1; }
 body .approved-site .wps-quote label, .wps-quote label {
   display: block;
   min-width: 0;
   color: #10324c;
-  font: 600 14px/1.45 Poppins, Arial, sans-serif;
+  font: 600 13px/1.4 Poppins, Arial, sans-serif;
   margin: 0;
 }
 .wps-quote small { display: block; margin-top: 6px; color: #526779; font-size: 12px; font-weight: 400; }
@@ -50,18 +50,18 @@ body .approved-site .wps-quote :is(input:not([type=radio], [type=checkbox]), sel
   display: block;
   width: 100%;
   max-width: 100%;
-  min-height: 52px;
-  margin: 7px 0 0;
+  min-height: 46px;
+  margin: 5px 0 0;
   border: 1px solid #b8ccdc;
   border-radius: 7px;
-  padding: 12px 13px;
+  padding: 10px 11px;
   background: #f8fafc;
   color: #10324c;
   font: 16px/1.4 Poppins, Arial, sans-serif;
   transition: border-color .16s, box-shadow .16s, background .16s;
 }
 .wps-quote :is(input, textarea)::placeholder { color: #657a8b; opacity: 1; }
-body .approved-site .wps-quote textarea, .wps-quote textarea { min-height: 118px; height: auto; resize: vertical; }
+body .approved-site .wps-quote textarea, .wps-quote textarea { min-height: 84px; height: auto; resize: vertical; }
 .wps-quote [hidden], .wps-quote input[type=hidden] { display: none !important; }
 .wps-quote :focus-visible { outline: 2px solid #0865a6; outline-offset: 2px; }
 body .approved-site .wps-quote :is(input, textarea):focus { background: white; border-color: #0865a6; }
@@ -72,9 +72,9 @@ body .approved-site .wps-quote .ah-button, .wps-quote .ah-button {
   justify-content: center;
   gap: 12px;
   width: 100%;
-  min-height: 56px;
+  min-height: 50px;
   margin: 0;
-  padding: 12px 16px;
+  padding: 10px 14px;
   border: 1px solid #0865a6;
   border-radius: 7px;
   background: #0865a6;
@@ -88,9 +88,9 @@ body .approved-site .wps-quote .ah-button, .wps-quote .ah-button {
 body .approved-site .wps-quote .ah-button:hover:not(:disabled) { background: #064d80; border-color: #064d80; }
 .wps-quote .ah-button span { font-size: 21px; line-height: 1; color: inherit; }
 .wps-quote .ah-button:disabled { cursor: wait; opacity: .7; }
-@container (max-width: 380px) { .wps-quote .wps-quote-grid { grid-template-columns: minmax(0, 1fr); } }
+@container (max-width: 330px) { .wps-quote .wps-quote-grid { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 500px) {
-  body .approved-site .wps-quote, .wps-quote { padding: 20px; gap: 18px; }
-  .wps-quote .wps-quote-grid { grid-template-columns: minmax(0, 1fr); gap: 15px; }
+  body .approved-site .wps-quote, .wps-quote { padding: 18px; gap: 14px; }
+  .wps-quote .wps-quote-grid { grid-template-columns: minmax(0, 1fr); gap: 11px; }
 }
 @media (prefers-reduced-motion: reduce) { .wps-quote :is(input, textarea) { transition: none; } }

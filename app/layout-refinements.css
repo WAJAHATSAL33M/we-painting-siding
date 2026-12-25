@@ -234,12 +234,12 @@ body .project-site .project-hero figcaption { color: #e4f1f8; padding: 8px 14px;
 /* Shared conversion hero. The form never inherits a fixed height from its image. */
 body .approved-site .wps-hero-quote-layout {
   display: grid;
-  grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr) minmax(360px, min(40%, 480px));
   grid-template-areas: "copy quote" "media quote";
-  grid-template-rows: auto 1fr;
+  grid-template-rows: auto minmax(0, 1fr);
   align-items: start;
-  column-gap: clamp(28px, 4vw, 68px);
-  row-gap: 24px;
+  column-gap: clamp(28px, 4.5vw, 72px);
+  row-gap: 18px;
   min-height: 0;
 }
 body .approved-site .wps-hero-quote-copy { grid-area: copy; min-width: 0; width: auto; }
@@ -258,7 +258,7 @@ body .approved-site .wps-hero-quote-layout:not(:has(> .wps-hero-quote-media)) {
   grid-template-rows: auto;
   align-items: center;
 }
-body .approved-site .wps-hero-quote-home { padding-block: clamp(30px, 4vw, 60px); }
+body .approved-site .wps-hero-quote-home { padding-block: clamp(24px, 3vw, 44px); }
 body .approved-site .wps-hero-quote-home .ah-hero-panel {
   width: auto; max-width: none; padding: 0; color: var(--ah-navy); background: transparent;
 }
@@ -285,8 +285,8 @@ body .approved-site .wps-hero-quote-layout > :is(div, figure).wps-hero-quote-med
 }
 body .approved-site .wps-hero-quote-layout > .wps-hero-quote-media img,
 body .approved-site .wps-hero-quote-layout > img.wps-hero-quote-media {
-  display: block; width: 100%; height: clamp(220px, 22vw, 340px); min-height: 0; margin: 0;
-  max-height: none; aspect-ratio: auto; object-fit: cover; border-radius: 12px;
+  display: block; width: 100%; height: clamp(170px, 18vw, 255px); min-height: 0; margin: 0;
+  max-height: none; aspect-ratio: auto; object-fit: cover; object-position: center 48%; border-radius: 10px;
 }
 body .ra-about .wps-hero-quote-about,
 body .project-site .wps-hero-quote-work { background: transparent; }
@@ -304,20 +304,39 @@ body .approved-site .ed-hero .wps-hero-quote-layout { margin-bottom: 30px; }
 body .approved-site .wps-article-hero .wps-hero-quote-layout { overflow-wrap: normal; }
 body .approved-site .wps-article-hero .wps-hero-quote-copy { overflow-wrap: anywhere; }
 
-@media (max-width: 900px) {
+/* Keep the copy and landscape photo compact; the form is the main action. */
+body .approved-site .wps-hero-quote-copy .ah-eyebrow { margin-bottom: 14px; }
+body .approved-site .wps-hero-quote-home .ah-hero-description { margin-block: 16px 20px; }
+body .approved-site .wps-hero-quote-home .ah-hero-benefits { margin-top: 22px; }
+body .approved-site .wps-hero-quote-copy :is(.vp-actions, .re-actions, .lm-actions, .ah-actions) { margin-block: 18px; }
+body .approved-site .wps-hero-quote-copy :is(.vp-hero-facts, .in-facts, .lc-hero-marks) { margin-top: 18px; }
+body .approved-site .wps-hero-quote-copy :is(.vp-breadcrumb, .rc-breadcrumb) { margin-bottom: 18px; }
+body .approved-site .wps-hero-quote-copy > .vp-lead { margin-top: 16px; }
+body .approved-site .wps-hero-quote-copy > p:not(.ah-eyebrow) { max-width: 68ch; }
+body .approved-site .wps-hero-quote-layout:not(:has(> .wps-hero-quote-media)) > .wps-hero-quote-copy { align-self: center; }
+body .approved-site .wps-hero-quote-copy.rc-intro-copy > p:not(.ah-eyebrow) { margin-top: 16px; }
+body .approved-site .wps-hero-quote-copy .rc-services { margin-top: 20px; }
+body .approved-site .wps-hero-quote-copy.ed-intro { padding-block: 12px; }
+@media (min-width: 1024px) {
+  body .approved-site .wps-hero-quote-layout > :is(div, figure).wps-hero-quote-media {
+    max-width: 850px;
+  }
+}
+@media (max-width: 1023px) {
   body .approved-site .wps-hero-quote-layout,
   body .approved-site .wps-hero-quote-layout:not(:has(> .wps-hero-quote-media)) {
     grid-template-columns: minmax(0, 1fr);
     grid-template-areas: "copy" "quote" "media";
     grid-template-rows: auto;
-    gap: 24px;
+    gap: 20px;
   }
+  body .approved-site .wps-hero-quote-layout > .wps-hero-quote-card { max-width: 600px; justify-self: center; }
   body .approved-site .wps-hero-quote-layout:not(:has(> .wps-hero-quote-media)) {
     grid-template-areas: "copy" "quote";
   }
   body .approved-site .wps-hero-quote-layout > .wps-hero-quote-media img,
   body .approved-site .wps-hero-quote-layout > img.wps-hero-quote-media {
-    height: auto; max-height: 420px; aspect-ratio: 1.65; object-fit: cover;
+    height: auto; max-height: 310px; aspect-ratio: 1.9; object-fit: cover;
   }
   body .approved-site :is(.wps-hero-quote-hub, .wps-hero-quote-about, .wps-hero-quote-work) { padding-inline: 0; }
   body .approved-site .wps-hero-quote-home { padding-block: 28px; }
