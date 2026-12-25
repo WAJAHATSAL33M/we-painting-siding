@@ -24,22 +24,31 @@ export default function QuoteForm({ kind, id, heading = 'Request a Free Quote', 
   }
 
   return <form id={id} className="wps-quote" method="post" onSubmit={submit} aria-labelledby={uid + '-heading'} aria-busy={busy}>
-    <h2 id={uid + '-heading'}>{heading}</h2>
+    <div className="wps-quote-heading">
+      <h2 id={uid + '-heading'}>{heading}</h2>
+      <p>Tell us about your painting project. All fields are required.</p>
+    </div>
     <div className="wps-quote-grid">
-      <label>Full name <input name="Full Name" autoComplete="name" required maxLength={shortQuoteFields['Full Name']}/></label>
-      <label>Email <input name="Email Address" type="email" autoComplete="email" required maxLength={shortQuoteFields['Email Address']}/></label>
-      <label>Phone number <input name="Phone Number" type="tel" autoComplete="tel" required maxLength={shortQuoteFields['Phone Number']}/></label>
-      <label>Project address (with city)
-        <input name="Full Address" autoComplete="street-address" placeholder="e.g. 123 Main St, Oakville" required maxLength={shortQuoteFields['Full Address']} aria-describedby={city ? uid + '-city' : undefined}/>
+      <label className="wps-quote-wide">Full name
+        <input name="Full Name" autoComplete="name" placeholder="Your full name" required maxLength={shortQuoteFields['Full Name']}/>
+      </label>
+      <label>Email address
+        <input name="Email Address" type="email" autoComplete="email" placeholder="you@example.com" required maxLength={shortQuoteFields['Email Address']}/>
+      </label>
+      <label>Phone number
+        <input name="Phone Number" type="tel" autoComplete="tel" placeholder="(555) 000-0000" required maxLength={shortQuoteFields['Phone Number']}/>
+      </label>
+      <label className="wps-quote-wide">Project address (with city)
+        <input name="Full Address" autoComplete="street-address" placeholder="Street address, city" required maxLength={shortQuoteFields['Full Address']} aria-describedby={city ? uid + '-city' : undefined}/>
         {city && <small id={uid + '-city'}>Include {city} if it’s the project city.</small>}
       </label>
+      <label className="wps-quote-wide">Project details
+        <textarea name="Project Details" rows={4} placeholder="What would you like us to paint?" required maxLength={shortQuoteFields['Project Details']}/>
+      </label>
     </div>
-    <label>Project Details
-      <textarea name="Project Details" rows={3} required maxLength={shortQuoteFields['Project Details']}/>
-    </label>
     <input type="hidden" name="formVersion" value="quote-v3"/>
     <input type="text" name="website" hidden tabIndex={-1} autoComplete="off"/>
     {error && <p className="wps-quote-error" role="alert">{error}</p>}
-    <button className="ah-button" type="submit" disabled={busy}>{busy ? 'Sending…' : 'Request a Free Quote'}</button>
+    <button className="ah-button" type="submit" disabled={busy}>{busy ? 'Sending…' : 'Request a Free Quote'}{!busy && <span aria-hidden="true">→</span>}</button>
   </form>;
 }

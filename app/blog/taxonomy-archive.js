@@ -1,3 +1,4 @@
+import QuoteForm from '../components/quote-form';
 import { notFound } from 'next/navigation';
 import { getPosts } from '../lib/wps-store';
 import { blogTerms } from '../lib/blog-taxonomy';
@@ -17,10 +18,10 @@ export function archiveMetadata(kind, slug) {
 export default function TaxonomyArchive({ kind, slug }) {
   const term = blogTerms(getPosts('published'), kind).get(slug);
   if (!term) notFound();
-  return <PageShell>
+  return <PageShell quoteHref="#quote">
     <section className="ed-hero"><div className="ah-container">
       <Breadcrumb title={term.label} blog/>
-      <div className="ed-intro"><h1>{term.label}</h1></div>
+      <div className="wps-hero-quote-layout"><div className="ed-intro wps-hero-quote-copy"><h1>{term.label}</h1></div><div className="wps-hero-quote-card" id="quote"><QuoteForm kind="service"/></div></div>
     </div></section>
     <section className="ed-section ah-container"><div className="blog-grid">
       {term.posts.map(post => <PostCard key={post.id} post={post}/>)}

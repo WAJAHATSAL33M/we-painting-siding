@@ -1,4 +1,5 @@
 import { notFound } from 'next/navigation';
+import QuoteForm from '../../components/quote-form';
 import CompanyImage from '../../components/company-image';
 import { ArticleSchema } from '../../components/seo-jsonld';
 import { SiteHeader, SiteFooter } from '../../components/site-chrome';
@@ -28,13 +29,13 @@ export default async function BlogPost({ params }) {
   return (
     <div className="approved-site wps-article-page">
       <a className="ah-skip" href="#main-content">Skip to content</a>
-      <SiteHeader />
+      <SiteHeader quoteHref="#quote" />
       <main id="main-content" className="wps-article-main">
         <ArticleSchema post={post} />
         <article>
           <header className="wps-article-hero">
-            <div className={post.image ? "wps-article-frame wps-article-split" : "wps-article-frame"}>
-              <div className="wps-article-intro">
+            <div className="wps-article-frame wps-hero-quote-layout">
+              <div className="wps-article-intro wps-hero-quote-copy">
                 <nav className="wps-article-breadcrumb" aria-label="Breadcrumb">
                   <a href="/blog">Blog</a>
                   {post.category && <>
@@ -46,9 +47,10 @@ export default async function BlogPost({ params }) {
                 {post.excerpt && <p className="wps-article-excerpt">{post.excerpt}</p>}
                 <p className="wps-article-byline">We Paint Siding <span aria-hidden="true">·</span> {readingTime(post)} min read</p>
               </div>
+              <div className="wps-hero-quote-card" id="quote"><QuoteForm kind="service"/></div>
               {post.image && (
                 <CompanyImage
-                  className="wps-article-cover"
+                  className="wps-article-cover wps-hero-quote-media"
                   src={post.image}
                   alt={post.alt}
                   title={post.title}
