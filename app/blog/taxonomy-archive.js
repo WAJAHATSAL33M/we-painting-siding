@@ -1,3 +1,4 @@
+import {withPageSeo} from '../lib/page-seo';
 import {heroBanner} from '../lib/hero-banner';
 import {blogCategoryHero} from '../lib/blog-hero';
 import QuoteForm from '../components/quote-form';
@@ -10,11 +11,12 @@ import { PostCard } from './shared';
 export function archiveMetadata(kind, slug) {
   const term = blogTerms(exteriorPosts(), kind).get(slug);
   if (!term) return { robots: { index: false } };
-  return {
+  const path = '/blog/' + kind + '/' + slug;
+  return withPageSeo(path, {
     title: term.label + ' | Painting Guides | We Paint Siding',
-    description: 'Browse We Paint Siding guides about ' + term.label + '.',
-    alternates: { canonical: 'https://wepaintsiding.com/blog/' + kind + '/' + slug },
-  };
+    description: 'Browse We Paint Siding exterior painting guides about ' + term.label.toLowerCase() + '.',
+    alternates: { canonical: 'https://wepaintsiding.com' + path },
+  });
 }
 
 export default function TaxonomyArchive({ kind, slug }) {

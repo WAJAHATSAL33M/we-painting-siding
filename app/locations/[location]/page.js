@@ -9,5 +9,5 @@ import '../reference-locations.css';
 import '../local-page.css';
 export const dynamicParams=false;
 export function generateStaticParams(){return locations.map(({slug})=>({location:slug}))}
-export async function generateMetadata({params}){const {location}=await params;const city=locations.find(l=>l.slug===location);return city?withPageSeo(`/locations/${location}`,{title:`Exterior Painting in ${city.name} | We Paint Siding`,description:`Plan exterior and siding painting in ${city.name}, Ontario. Explore siding, brick, stucco and exterior trim painting, preparation and local project options with We Paint Siding.`,alternates:{canonical:`https://wepaintsiding.com/locations/${location}`}}):{}}
+export async function generateMetadata({params}){const {location}=await params;const city=locations.find(l=>l.slug===location);return city?withPageSeo(`/locations/${location}`,{title:`Exterior Painting in ${city.name} | We Paint Siding`,description:content[location].description,alternates:{canonical:`https://wepaintsiding.com/locations/${location}`}}):{}}
 export default async function LocationPage({params}){const {location}=await params;const city=locations.find(l=>l.slug===location);if(!city)notFound();return <PageImageSeo path={`/locations/${location}`}><LocalPage city={city} local={content[location]}/></PageImageSeo>}

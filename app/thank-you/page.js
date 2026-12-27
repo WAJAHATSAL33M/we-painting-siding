@@ -5,6 +5,7 @@ import './thank-you.css';
 
 export const metadata = {
   title: 'Request Received | We Paint Siding',
+  description: 'Your painting enquiry has been received by We Paint Siding.',
   robots: { index: false, follow: true },
 };
 

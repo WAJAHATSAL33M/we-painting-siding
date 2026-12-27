@@ -1,3 +1,4 @@
+import {withPageSeo} from '../../lib/page-seo';
 import {heroBanner} from '../../lib/hero-banner';
 import {blogHero} from '../../lib/blog-hero';
 import { notFound } from 'next/navigation';
@@ -15,7 +16,7 @@ import ArticleActions from './article-actions';
 
 export const dynamic = 'force-dynamic';
 
-export async function generateMetadata({params}){const {slug}=await params;const post=publicPost(slug);return post?{title:post.seoTitle || post.title, description:post.seoDescription || post.excerpt,alternates:{canonical:'https://wepaintsiding.com/blog/'+slug},openGraph:{type:'article',title:post.seoTitle || post.title,description:post.seoDescription || post.excerpt,url:'https://wepaintsiding.com/blog/'+slug,images:post.image?[{url:'https://wepaintsiding.com'+post.image,alt:post.alt||post.title}]:undefined}}:{}}
+export async function generateMetadata({params}){const {slug}=await params;const post=publicPost(slug);return post?withPageSeo('/blog/'+slug,{title:post.seoTitle || post.title, description:post.seoDescription || post.excerpt,alternates:{canonical:'https://wepaintsiding.com/blog/'+slug},openGraph:{type:'article',title:post.seoTitle || post.title,description:post.seoDescription || post.excerpt,url:'https://wepaintsiding.com/blog/'+slug,images:post.image?[{url:'https://wepaintsiding.com'+post.image,alt:post.alt||post.title}]:undefined}}):{}}
 
 export default async function BlogPost({ params }) {
   const { slug } = await params;

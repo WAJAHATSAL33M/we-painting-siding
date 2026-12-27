@@ -21,8 +21,15 @@ export function withPageSeo(path, baseline) {
   return {
     ...baseline,
     ...social,
-    ...(baseline.openGraph && { openGraph: { ...baseline.openGraph, ...social, images: socialImages(baseline.openGraph.images) } }),
-    ...(baseline.twitter && { twitter: { ...baseline.twitter, ...social, images: socialImages(baseline.twitter.images) } }),
+    openGraph: {
+      type: 'website', locale: 'en_CA', siteName: 'We Paint Siding',
+      ...baseline.openGraph, ...social,
+      images: socialImages(baseline.openGraph?.images ?? [{url: '/images/exterior/house.webp', width:1536, height:1024, alt:'Freshly painted exterior on an Ontario home'}]),
+    },
+    twitter: {
+      card: 'summary_large_image', ...baseline.twitter, ...social,
+      images: socialImages(baseline.twitter?.images ?? baseline.openGraph?.images ?? ['/images/exterior/house.webp']),
+    },
   };
 }
 

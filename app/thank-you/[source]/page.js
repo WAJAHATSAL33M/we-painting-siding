@@ -49,6 +49,7 @@ export async function generateMetadata({ params }) {
   if (!Object.hasOwn(confirmations, source)) notFound();
   return {
     title: confirmations[source].title + ' | We Paint Siding',
+    description: confirmations[source].intro,
     robots: { index: false, follow: true },
   };
 }
