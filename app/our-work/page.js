@@ -1,4 +1,4 @@
-import SeoImage from '../components/seo-image';
+import {heroBanner} from '../lib/hero-banner';
 import { PageImageSeo, withPageSeo } from '../lib/page-seo';
 import QuoteForm from '../components/quote-form';
 import { SiteHeader, SiteFooter } from '../components/site-chrome';
@@ -23,7 +23,7 @@ export default function WorkPage() {
     <a className="ah-skip" href="#main-content">Skip to content</a>
     <SiteHeader quoteHref="#quote"/>
     <main id="main-content">
-      <section className="project-intro">
+      <section className="project-intro wps-banner-hero" style={heroBanner(hero.src)}>
         <div className="ah-container project-hero wps-hero-quote-layout wps-hero-quote-work">
           <div className="wps-hero-quote-copy">
             <nav aria-label="Breadcrumb"><a href="/">Home</a> / <span aria-current="page">Our Work</span></nav>
@@ -32,7 +32,6 @@ export default function WorkPage() {
             <div className="project-actions"><a className="ah-button" href="#painting-gallery">Browse project photos</a><a className="ah-text-link" href="#comparisons">See before and after ↓</a></div>
           </div>
           <div className="wps-hero-quote-card" id="quote"><QuoteForm kind="service"/></div>
-          <figure className="wps-hero-quote-media"><SeoImage src={hero.src} width={hero.width} height={hero.height} alt={hero.alt} title={featured.title} fetchPriority="high" decoding="async"/><figcaption>{featured.title} · {featured.location}</figcaption></figure>
         </div>
       </section>
       <ProjectGallery projects={galleryProjects}/>

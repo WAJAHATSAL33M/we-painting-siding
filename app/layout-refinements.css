@@ -231,117 +231,119 @@ body .project-site .project-hero figcaption { color: #e4f1f8; padding: 8px 14px;
   body .project-site .project-hero figure img { height: clamp(220px, 55vw, 380px); min-height: 0; }
 }
 
-/* Shared conversion hero. The form never inherits a fixed height from its image. */
-body .approved-site .wps-hero-quote-layout {
+/* Public hero banners: one full-bleed photo, readable copy and the existing quote card. */
+body .approved-site main .wps-banner-hero {
+  position: relative;
+  isolation: isolate;
+  background-color: #102f47;
+  background-image: linear-gradient(90deg, rgba(7, 28, 43, .89) 0%, rgba(7, 28, 43, .78) 38%, rgba(7, 28, 43, .40) 72%, rgba(7, 28, 43, .18) 100%), var(--wps-hero-image);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: var(--wps-hero-position, center);
+  padding-block: clamp(28px, 4.2vw, 64px);
+}
+body .approved-site main .wps-banner-hero::after { content: none; }
+body .approved-site main .wps-banner-hero .wps-hero-quote-layout {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(360px, min(40%, 480px));
-  grid-template-areas: "copy quote" "media quote";
-  grid-template-rows: auto minmax(0, 1fr);
-  align-items: start;
-  column-gap: clamp(28px, 4.5vw, 72px);
-  row-gap: 18px;
+  grid-template-columns: minmax(0, 1fr) minmax(360px, min(42%, 480px));
+  grid-template-areas: "copy quote";
+  grid-template-rows: auto;
+  align-items: center;
+  gap: clamp(24px, 4.5vw, 72px);
+  min-height: 0;
+  background: transparent;
+  overflow: visible;
+  padding-block: 0;
+}
+body .approved-site main .wps-banner-hero :is(.wps-hero-quote-hub, .wps-hero-quote-about) {
+  padding-inline: 0;
+}
+body .approved-site main .wps-banner-hero .project-hero {
+  padding-inline: var(--ah-gutter);
+  width: 100%;
+  max-width: 1760px;
+}
+body .approved-site main .wps-banner-hero .lm-hero-inner {
+  padding-block: 0;
   min-height: 0;
 }
-body .approved-site .wps-hero-quote-copy { grid-area: copy; min-width: 0; width: auto; }
-body .approved-site .wps-hero-quote-media { grid-area: media; min-width: 0; min-height: 0; }
-body .approved-site .wps-hero-quote-layout > .wps-hero-quote-card {
+body .approved-site main .wps-banner-hero .wps-hero-quote-copy {
+  grid-area: copy;
+  min-width: 0;
+  width: 100%;
+  max-width: 830px;
+  padding: 0;
+  background: transparent;
+  align-self: center;
+  color: #fff;
+}
+body .approved-site main .wps-banner-hero .ah-hero-panel::before { display: none; }
+body .approved-site main .wps-banner-hero .wps-hero-quote-copy :is(h1, h2, h3, p, strong, span, nav),
+body .approved-site main .wps-banner-hero :is(.re-breadcrumb, .lm-breadcrumb, .ed-breadcrumb) {
+  color: #fff;
+}
+body .approved-site main .wps-banner-hero .wps-hero-quote-copy :is(em, .ah-eyebrow, svg, .inner-section-label) {
+  color: #bce7ff;
+}
+body .approved-site main .wps-banner-hero .wps-hero-quote-copy a:not(.ah-button),
+body .approved-site main .wps-banner-hero :is(.re-breadcrumb, .lm-breadcrumb, .ed-breadcrumb) a {
+  color: #d1eeff;
+}
+body .approved-site main .wps-banner-hero .wps-hero-quote-copy :is(.ah-outline, .vp-outline, .ra-outline, .re-outline, .lm-outline) {
+  color: #fff;
+  background: rgba(7, 28, 43, .30);
+  border-color: #e1f3ff;
+}
+body .approved-site main .wps-banner-hero .wps-hero-quote-copy :is(.ah-outline, .vp-outline, .ra-outline, .re-outline, .lm-outline):hover {
+  color: #102f47;
+  background: #fff;
+}
+body .approved-site main .wps-banner-hero .wps-hero-quote-copy :is(.ah-outline, .vp-outline, .ra-outline, .re-outline, .lm-outline):hover svg { color: #102f47; }
+body .approved-site main .wps-banner-hero .wps-hero-quote-copy .ah-eyebrow { margin-bottom: 14px; }
+body .approved-site main .wps-banner-hero .wps-hero-quote-copy > p:not(.ah-eyebrow) { max-width: 68ch; }
+body .approved-site main .wps-banner-hero .wps-hero-quote-copy :is(.vp-actions, .re-actions, .lm-actions, .ah-actions) { margin-block: 18px; }
+body .approved-site main .wps-banner-hero .wps-hero-quote-copy :is(.vp-hero-facts, .in-facts, .lc-hero-marks, .ah-hero-benefits, .rc-services) { margin-top: 20px; }
+body .approved-site main .wps-banner-hero .wps-hero-quote-copy :is(.vp-hero-facts, .in-facts, .lc-hero-marks, .re-hero-marks, .rc-services) * { border-color: #ffffff50; }
+body .approved-site main .wps-banner-hero .wps-hero-quote-copy .lm-community-note > span { background: #174b6c; }
+body .approved-site main .wps-banner-hero .wps-hero-quote-copy :is(.vp-breadcrumb, .rc-breadcrumb) { margin-bottom: 18px; }
+body .approved-site main .wps-banner-hero :is(.re-breadcrumb, .lm-breadcrumb, .ed-breadcrumb) { padding-top: 0; }
+body .approved-site main .wps-banner-hero .wps-hero-quote-layout > .wps-hero-quote-card {
   grid-area: quote;
-  align-self: start;
+  align-self: center;
   justify-self: stretch;
   width: 100%;
   min-width: 0;
   padding: 0;
   scroll-margin-top: 110px;
 }
-body .approved-site .wps-hero-quote-layout:not(:has(> .wps-hero-quote-media)) {
-  grid-template-areas: "copy quote";
-  grid-template-rows: auto;
-  align-items: center;
+body .approved-site main .wps-banner-hero .wps-hero-quote-card .wps-quote {
+  box-shadow: 0 12px 36px #071c4355;
 }
-body .approved-site .wps-hero-quote-home { padding-block: clamp(24px, 3vw, 44px); }
-body .approved-site .wps-hero-quote-home .ah-hero-panel {
-  width: auto; max-width: none; padding: 0; color: var(--ah-navy); background: transparent;
-}
-body .approved-site .wps-hero-quote-home .ah-hero-panel::before { display: none; }
-body .approved-site .wps-hero-quote-home .ah-hero-panel h1,
-body .approved-site .wps-hero-quote-home .ah-hero-panel :is(.ah-hero-description, .ah-hero-benefits, .ah-eyebrow),
-body .approved-site .wps-hero-quote-home .ah-hero-benefits :is(strong, span) { color: var(--ah-navy); }
-body .approved-site .wps-hero-quote-home .ah-hero-panel em,
-body .approved-site .wps-hero-quote-home .ah-hero-benefits svg { color: var(--ah-blue); }
-body .approved-site .wps-hero-quote-home .ah-hero-panel .ah-outline { color: var(--ah-blue); border-color: var(--ah-blue); }
-body .approved-site .ah-hero:has(.wps-hero-quote-home),
-body .ra-about .ra-hero, body .project-site .project-intro,
-body .approved-site .wps-faq-hero { background: #f3f7fa; }
-body .approved-site .wps-hero-quote-home .ah-hero-image,
-body .approved-site .wps-hero-quote-location .lm-hero-photo {
-  position: relative; inset: auto; z-index: auto; aspect-ratio: auto; order: 0;
-}
-body .approved-site :is(.wps-hero-quote-hub, .wps-hero-quote-about, .wps-hero-quote-work) {
-  padding: clamp(18px, 3vw, 40px);
-}
-body .approved-site :is(.wps-hero-quote-hub, .wps-hero-quote-about, .wps-hero-quote-work) .wps-hero-quote-copy { padding: 0; }
-body .approved-site .wps-hero-quote-layout > :is(div, figure).wps-hero-quote-media {
-  display: block; width: 100%; height: auto; margin: 0; min-height: 0; align-self: start;
-}
-body .approved-site .wps-hero-quote-layout > .wps-hero-quote-media img,
-body .approved-site .wps-hero-quote-layout > img.wps-hero-quote-media {
-  display: block; width: 100%; height: clamp(170px, 18vw, 255px); min-height: 0; margin: 0;
-  max-height: none; aspect-ratio: auto; object-fit: cover; object-position: center 48%; border-radius: 10px;
-}
-body .ra-about .wps-hero-quote-about,
-body .project-site .wps-hero-quote-work { background: transparent; }
-body .ra-about .ra-hero-copy :is(h1, p, .ra-breadcrumb),
-body .project-site .project-hero :is(h1, nav, p, figcaption) { color: var(--ah-navy); }
-body .ra-about .ra-hero-copy :is(em, .ra-outline),
-body .project-site .project-hero .ah-text-link { color: var(--ah-blue); border-color: var(--ah-blue); }
-body .ra-about .wps-hero-quote-layout > .wps-hero-quote-media img,
-body .project-site .wps-hero-quote-layout > .wps-hero-quote-media img {
-  object-fit: contain; background: #e8f1f8;
-}
-body .approved-site .wps-faq-hero { padding-block: clamp(30px, 4vw, 56px); }
-body .approved-site .wps-faq-hero .wps-hero-quote-copy p { margin-top: 18px; }
-body .approved-site .ed-hero .wps-hero-quote-layout { margin-bottom: 30px; }
-body .approved-site .wps-article-hero .wps-hero-quote-layout { overflow-wrap: normal; }
-body .approved-site .wps-article-hero .wps-hero-quote-copy { overflow-wrap: anywhere; }
+body .approved-site main .wps-banner-hero .wps-hero-quote-copy { overflow-wrap: anywhere; }
 
-/* Keep the copy and landscape photo compact; the form is the main action. */
-body .approved-site .wps-hero-quote-copy .ah-eyebrow { margin-bottom: 14px; }
-body .approved-site .wps-hero-quote-home .ah-hero-description { margin-block: 16px 20px; }
-body .approved-site .wps-hero-quote-home .ah-hero-benefits { margin-top: 22px; }
-body .approved-site .wps-hero-quote-copy :is(.vp-actions, .re-actions, .lm-actions, .ah-actions) { margin-block: 18px; }
-body .approved-site .wps-hero-quote-copy :is(.vp-hero-facts, .in-facts, .lc-hero-marks) { margin-top: 18px; }
-body .approved-site .wps-hero-quote-copy :is(.vp-breadcrumb, .rc-breadcrumb) { margin-bottom: 18px; }
-body .approved-site .wps-hero-quote-copy > .vp-lead { margin-top: 16px; }
-body .approved-site .wps-hero-quote-copy > p:not(.ah-eyebrow) { max-width: 68ch; }
-body .approved-site .wps-hero-quote-layout:not(:has(> .wps-hero-quote-media)) > .wps-hero-quote-copy { align-self: center; }
-body .approved-site .wps-hero-quote-copy.rc-intro-copy > p:not(.ah-eyebrow) { margin-top: 16px; }
-body .approved-site .wps-hero-quote-copy .rc-services { margin-top: 20px; }
-body .approved-site .wps-hero-quote-copy.ed-intro { padding-block: 12px; }
-@media (min-width: 1024px) {
-  body .approved-site .wps-hero-quote-layout > :is(div, figure).wps-hero-quote-media {
-    max-width: 850px;
-  }
-}
 @media (max-width: 1023px) {
-  body .approved-site .wps-hero-quote-layout,
-  body .approved-site .wps-hero-quote-layout:not(:has(> .wps-hero-quote-media)) {
+  body .approved-site main .wps-banner-hero {
+    background-image: linear-gradient(180deg, rgba(7,28,43,.83) 0%, rgba(7,28,43,.65) 45%, rgba(7,28,43,.38) 100%), var(--wps-hero-image);
+    background-position: center;
+    padding-block: 28px 36px;
+  }
+  body .approved-site main .wps-banner-hero .wps-hero-quote-layout {
     grid-template-columns: minmax(0, 1fr);
-    grid-template-areas: "copy" "quote" "media";
-    grid-template-rows: auto;
-    gap: 20px;
-  }
-  body .approved-site .wps-hero-quote-layout > .wps-hero-quote-card { max-width: 600px; justify-self: center; }
-  body .approved-site .wps-hero-quote-layout:not(:has(> .wps-hero-quote-media)) {
     grid-template-areas: "copy" "quote";
+    gap: 24px;
   }
-  body .approved-site .wps-hero-quote-layout > .wps-hero-quote-media img,
-  body .approved-site .wps-hero-quote-layout > img.wps-hero-quote-media {
-    height: auto; max-height: 310px; aspect-ratio: 1.9; object-fit: cover;
+  body .approved-site main .wps-banner-hero .wps-hero-quote-layout > .wps-hero-quote-card {
+    max-width: 600px;
+    justify-self: center;
   }
-  body .approved-site :is(.wps-hero-quote-hub, .wps-hero-quote-about, .wps-hero-quote-work) { padding-inline: 0; }
-  body .approved-site .wps-hero-quote-home { padding-block: 28px; }
 }
-@media (max-width: 767px) {
-  body .approved-site .warranty-hero-inner.wps-hero-quote-layout { grid-template-areas: "copy" "quote"; }
-  body .approved-site .warranty-hero-inner.wps-hero-quote-layout > .warranty-shield { display: none; }
+@media (max-width: 480px) {
+  body .approved-site main .wps-banner-hero { padding-block: 24px; }
+  body .approved-site main .wps-banner-hero .wps-hero-quote-copy :is(.vp-hero-facts, .re-hero-marks) {
+    grid-template-columns: 1fr;
+  }
+  body .approved-site main .wps-banner-hero .wps-hero-quote-copy :is(.vp-hero-facts, .re-hero-marks) > div {
+    border: 0;
+    padding: 0;
+  }
 }

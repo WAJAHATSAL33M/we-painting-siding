@@ -1,6 +1,6 @@
+import {heroBanner} from '../../lib/hero-banner';
 import { notFound } from 'next/navigation';
 import QuoteForm from '../../components/quote-form';
-import CompanyImage from '../../components/company-image';
 import { ArticleSchema } from '../../components/seo-jsonld';
 import { SiteHeader, SiteFooter } from '../../components/site-chrome';
 import { termSlug } from '../../lib/blog-taxonomy';
@@ -33,7 +33,7 @@ export default async function BlogPost({ params }) {
       <main id="main-content" className="wps-article-main">
         <ArticleSchema post={post} />
         <article>
-          <header className="wps-article-hero">
+          <header className="wps-article-hero wps-banner-hero" style={heroBanner(post.image)}>
             <div className="wps-article-frame wps-hero-quote-layout">
               <div className="wps-article-intro wps-hero-quote-copy">
                 <nav className="wps-article-breadcrumb" aria-label="Breadcrumb">
@@ -48,17 +48,6 @@ export default async function BlogPost({ params }) {
                 <p className="wps-article-byline">We Paint Siding <span aria-hidden="true">·</span> {readingTime(post)} min read</p>
               </div>
               <div className="wps-hero-quote-card" id="quote"><QuoteForm kind="service"/></div>
-              {post.image && (
-                <CompanyImage
-                  className="wps-article-cover wps-hero-quote-media"
-                  src={post.image}
-                  alt={post.alt}
-                  title={post.title}
-                  width="1536"
-                  height="1024"
-                  fetchPriority="high"
-                />
-              )}
             </div>
           </header>
           <div className="wps-article-frame wps-article-body">

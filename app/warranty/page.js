@@ -1,3 +1,4 @@
+import {heroBanner} from '../lib/hero-banner';
 import { PageImageSeo, withPageSeo } from '../lib/page-seo';
 import QuoteForm from '../components/quote-form';
 import PageShell, { Breadcrumb } from '../support/page-shell';
@@ -23,7 +24,7 @@ function Disclosure({ title, open = false, children }) {
 
 export default function WarrantyPage() {
   return <PageImageSeo path="/warranty"><PageShell quoteHref="#quote">
-    <section className="warranty-hero">
+    <section className="warranty-hero wps-banner-hero" style={heroBanner('/images/approved-home/slate-house.webp')}>
       <div className="ah-container warranty-hero-inner wps-hero-quote-layout">
         <div className="wps-hero-quote-copy">
           <Breadcrumb title="Warranty" />
@@ -31,10 +32,6 @@ export default function WarrantyPage() {
           <p>See what’s covered, how long it lasts, and what to keep on file.</p>
         </div>
         <div className="wps-hero-quote-card" id="quote"><QuoteForm kind="service"/></div>
-        <svg className="warranty-shield wps-hero-quote-media" viewBox="0 0 100 110" fill="none" stroke="currentColor" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-          <path d="M50 8C37 16 24 20 12 23v24c0 24 13 43 38 55 25-12 38-31 38-55V23C76 20 63 16 50 8Z" />
-          <path d="m34 53 11 11 23-25" />
-        </svg>
       </div>
     </section>
 
