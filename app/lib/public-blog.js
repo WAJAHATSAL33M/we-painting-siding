@@ -51,37 +51,53 @@ function exteriorCopy(post) {
 // matches preserve new or edited content, paragraph copy, and HTML attributes.
 const articleHeadings = {
   'planning-an-exterior-painting-project': {
-    previousTitle: 'Exterior House Painting: Cost, Prep and Timing',
+    previousTitles: ['Exterior House Painting: Cost, Prep and Timing','Exterior House Painting: Prep and Timing'],
     title: 'Exterior House Painting: Cost, Preparation and Timing',
     sections: {
       'Define the exterior painting scope': 'What Is Included in Exterior House Painting?',
       'Review preparation before choosing colour': 'Exterior Paint Preparation Before Choosing Colours',
       'Compare exterior painting cost by scope': 'What Affects Exterior House Painting Rates?',
       'Plan suitable weather and access': 'Planning Exterior Painting Weather and Access',
+      'What affects exterior house painting cost?': 'What Affects Exterior House Painting Rates?',
+      'What drives the work up or down?': 'Factors That Affect Exterior Painting Costs',
+      'Preparation: what happens before the first coat': 'Exterior Surface Preparation Before the First Coat',
+      'Timing: how long it takes and the best time of year in Ontario': 'Exterior Painting Timing and Weather Conditions',
     },
   },
   'why-surface-preparation-matters': {
-    previousTitle: 'Exterior Paint Preparation: What to Check',
+    previousTitles: ['Exterior Paint Preparation: What to Check'],
     title: 'Exterior Paint Preparation: What to Check Before Painting',
     sections: {
       'Preparation supports paint adhesion': 'How Preparation Supports Exterior Paint Adhesion',
       'Separate painting preparation from repairs': 'Exterior Surface Preparation and Repairs',
       'Include protection and practical access': 'Protect Windows, Trim and Surrounding Areas',
       'Put preparation and products in the scope': 'Include Preparation in Your Exterior Painting Quote',
+      'Surface preparation before painting: why it decides how long paint lasts': 'Why Exterior Paint Preparation Matters for Adhesion',
+      'The preparation checklist: what a professional checks before painting': 'Exterior Painting Contractors’ Preparation Checklist',
+      'Surface by surface: aluminum siding, vinyl siding, brick, stucco': 'Preparing Aluminum Siding, Vinyl Siding, Brick and Stucco',
+      'Aluminum siding — the chalk test': 'Preparing Aluminum Siding for Painting: Check for Chalking',
+      "Vinyl siding — wash it, don't force it": 'Cleaning Vinyl Siding Before Painting',
+      'Brick — the surface you cannot undo': 'Preparing Exterior Brick Before Painting',
+      'Stucco — repair first, or the cracks come back': 'Preparing Stucco Before Painting',
     },
   },
   'choosing-a-colour-for-your-home': {
-    previousTitle: 'Exterior and Siding Paint Colours: How to Choose',
+    previousTitles: ['Exterior and Siding Paint Colours: How to Choose'],
     title: 'Exterior House Paint Colours for Siding, Doors and Trim',
     sections: {
       'Start with the finishes you are keeping': 'Coordinate Exterior Paint Colours With Existing Finishes',
       'Give the colour scheme a clear hierarchy': 'Plan Siding, Trim and Door Paint Colours',
       'Check samples in the actual light': 'Compare Exterior Paint Samples in Daylight',
       'Confirm material limits and sheen': 'Check Siding Paint Compatibility and Sheen',
+      'Exterior colours for Ontario homes: siding, brick and stucco': 'Exterior House Paint Colours for Siding, Brick and Stucco',
+      'How to test a colour before you commit': 'Testing Exterior Paint Colours Before Repainting',
+      'Can I paint vinyl siding a darker colour?': 'Can You Paint Vinyl Siding a Darker Colour?',
+      'Should I paint or stain my brick house?': 'Should You Paint or Stain Exterior Brick?',
+      'Frequently asked questions': 'Exterior Paint Colour FAQs',
     },
   },
   'caring-for-a-fresh-paint-finish': {
-    previousTitle: 'Exterior Paint Finish Care: Curing, Cleaning and Maintenance',
+    previousTitles: ['Exterior Paint Finish Care: Curing, Cleaning and Maintenance'],
     title: 'Exterior Paint Maintenance: Caring for Painted Siding and Trim',
     sections: {
       'Dry paint and cured paint are different': 'Exterior Paint Drying and Curing',
@@ -91,6 +107,30 @@ const articleHeadings = {
     },
   },
 };
+function exteriorColourArticleHtml(html) {
+  if (typeof html !== 'string') return html;
+  // The managed article has a mixture of interior and exterior sections.
+  // Remove whole interior sections/questions rather than relabel their content.
+  const headings = [...html.matchAll(/<h([2-6])\b[^>]*>([\s\S]*?)<\/h\1>/gi)];
+  const removeTitles = new Set([
+    'How to choose paint colours for your home: start with what stays',
+    'Kitchen cabinet colours that sell',
+    'What colour should I paint my kitchen cabinets?',
+    'How do I choose paint colours for my home?',
+    'How do I test a paint colour before committing?',
+  ]);
+  const ranges = headings.flatMap((heading, index) => {
+    const text = heading[2].replace(/<[^>]+>/g, '').trim();
+    if (!removeTitles.has(text)) return [];
+    const next = headings.slice(index + 1).find(candidate => Number(candidate[1]) <= Number(heading[1]));
+    return [[heading.index, next?.index ?? html.length]];
+  });
+  for (const [start,end] of ranges.reverse()) html = html.slice(0,start) + html.slice(end);
+  return html.replace(/<p\b[^>]*>[\s\S]*?<\/p>/gi, paragraph => {
+    const text = paragraph.replace(/<[^>]+>/g,'').trim();
+    return /^(Never choose a colour from a chip, a screen, or a photo\.|A colour that looks right at noon can look wrong in the evening under warm bulbs)/i.test(text) ? '' : paragraph;
+  });
+}
 function publicHeadings(post) {
   const config = articleHeadings[post.slug];
   if (!config) return post;
@@ -98,11 +138,12 @@ function publicHeadings(post) {
     ...section, title: config.sections[section.title] || section.title,
   }));
   // The editor may supply sanitized HTML rather than structured sections.
-  const html = post.html?.replace(/(<h[2-6]\b[^>]*>)([^<]+)(<\/h[2-6]>)/gi, (match, open, heading, close) => {
+  const sourceHtml = post.slug === 'choosing-a-colour-for-your-home' ? exteriorColourArticleHtml(post.html) : post.html;
+  const html = sourceHtml?.replace(/(<h[2-6]\b[^>]*>)([^<]+)(<\/h[2-6]>)/gi, (match, open, heading, close) => {
     const replacement = config.sections[heading.trim()];
     return replacement ? open + escaped(replacement) + close : match;
   });
-  return {...post, title: post.title === config.previousTitle ? config.title : post.title, sections, html};
+  return {...post, title: config.previousTitles.includes(post.title) ? config.title : post.title, sections, html};
 }
 
 export function publicPost(slug) {
