@@ -70,7 +70,7 @@ export function ProjectGallery({ projects }) {
   return <section id="painting-gallery" className="project-gallery" aria-labelledby="project-gallery-title">
     <div className="ah-container">
       <div className="project-gallery-title">
-        <div><h2 id="project-gallery-title">Exterior Painting Projects</h2><p>Explore real projects across Ontario. Select a project to see the full photo gallery.</p></div>
+        <div><h2 id="project-gallery-title">Completed Siding and Exterior Painting Projects</h2><p>Explore real projects across Ontario. Select a project to see the full photo gallery.</p></div>
         {showFilters && <label>Location<select value={location} onChange={event => { setLocation(event.target.value); setLimit(pageSize); }}>
           <option value="">All locations</option>{locations.map(city => <option key={city}>{city}</option>)}
         </select></label>}

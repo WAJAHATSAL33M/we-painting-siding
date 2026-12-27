@@ -47,11 +47,69 @@ function exteriorCopy(post) {
     sections:post.sections?.map(section=>({...section,title:replace(section.title),paragraphs:section.paragraphs.map(replace)}))};
 }
 
+// Public heading overrides for the existing editorial guides. Exact heading
+// matches preserve new or edited content, paragraph copy, and HTML attributes.
+const articleHeadings = {
+  'planning-an-exterior-painting-project': {
+    previousTitle: 'Exterior House Painting: Cost, Prep and Timing',
+    title: 'Exterior House Painting: Cost, Preparation and Timing',
+    sections: {
+      'Define the exterior painting scope': 'What Is Included in Exterior House Painting?',
+      'Review preparation before choosing colour': 'Exterior Paint Preparation Before Choosing Colours',
+      'Compare exterior painting cost by scope': 'What Affects Exterior House Painting Rates?',
+      'Plan suitable weather and access': 'Planning Exterior Painting Weather and Access',
+    },
+  },
+  'why-surface-preparation-matters': {
+    previousTitle: 'Exterior Paint Preparation: What to Check',
+    title: 'Exterior Paint Preparation: What to Check Before Painting',
+    sections: {
+      'Preparation supports paint adhesion': 'How Preparation Supports Exterior Paint Adhesion',
+      'Separate painting preparation from repairs': 'Exterior Surface Preparation and Repairs',
+      'Include protection and practical access': 'Protect Windows, Trim and Surrounding Areas',
+      'Put preparation and products in the scope': 'Include Preparation in Your Exterior Painting Quote',
+    },
+  },
+  'choosing-a-colour-for-your-home': {
+    previousTitle: 'Exterior and Siding Paint Colours: How to Choose',
+    title: 'Exterior House Paint Colours for Siding, Doors and Trim',
+    sections: {
+      'Start with the finishes you are keeping': 'Coordinate Exterior Paint Colours With Existing Finishes',
+      'Give the colour scheme a clear hierarchy': 'Plan Siding, Trim and Door Paint Colours',
+      'Check samples in the actual light': 'Compare Exterior Paint Samples in Daylight',
+      'Confirm material limits and sheen': 'Check Siding Paint Compatibility and Sheen',
+    },
+  },
+  'caring-for-a-fresh-paint-finish': {
+    previousTitle: 'Exterior Paint Finish Care: Curing, Cleaning and Maintenance',
+    title: 'Exterior Paint Maintenance: Caring for Painted Siding and Trim',
+    sections: {
+      'Dry paint and cured paint are different': 'Exterior Paint Drying and Curing',
+      'Keep the colour and product information': 'Keep Exterior Paint Colour and Product Details',
+      'Clean gently and watch for changes': 'Cleaning Painted Siding and Exterior Trim',
+      'Ask before repairing an uncertain area': 'When to Ask About Exterior Paint Repairs',
+    },
+  },
+};
+function publicHeadings(post) {
+  const config = articleHeadings[post.slug];
+  if (!config) return post;
+  const sections = post.sections?.map(section => ({
+    ...section, title: config.sections[section.title] || section.title,
+  }));
+  // The editor may supply sanitized HTML rather than structured sections.
+  const html = post.html?.replace(/(<h[2-6]\b[^>]*>)([^<]+)(<\/h[2-6]>)/gi, (match, open, heading, close) => {
+    const replacement = config.sections[heading.trim()];
+    return replacement ? open + escaped(replacement) + close : match;
+  });
+  return {...post, title: post.title === config.previousTitle ? config.title : post.title, sections, html};
+}
+
 export function publicPost(slug) {
   const post = getPosts('published').find(item => item.slug === slug);
-  return post ? exteriorCopy(post) : undefined;
+  return post ? publicHeadings(exteriorCopy(post)) : undefined;
 }
 
 export function exteriorPosts() {
-  return getPosts('published').map(exteriorCopy).filter(post => !isInteriorGuide(post) && !interiorTopic.test([post.title, post.excerpt, post.seoTitle, post.seoDescription].join(' ')));
+  return getPosts('published').map(exteriorCopy).map(publicHeadings).filter(post => !isInteriorGuide(post) && !interiorTopic.test([post.title, post.excerpt, post.seoTitle, post.seoDescription].join(' ')));
 }

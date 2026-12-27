@@ -17,7 +17,7 @@ export default function ClientTestimonials() {
 
   return <section className="wps-testimonials" id="client-testimonials" aria-labelledby="client-testimonials-title">
     <div className="ah-container">
-      <h2 id="client-testimonials-title">Hear From Our <em>Clients</em></h2>
+      <h2 id="client-testimonials-title">Exterior Painting <em>Customer Testimonials</em></h2>
       <div className="wps-testimonial-grid">
         {testimonials.map(({ id, label }) => {
           const path = '/videos/testimonials/' + id;

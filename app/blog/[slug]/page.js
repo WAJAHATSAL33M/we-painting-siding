@@ -80,7 +80,7 @@ export default async function BlogPost({ params }) {
         <div className="wps-article-frame wps-article-more">
           {related.length > 0 && (
             <nav className="wps-article-related" aria-labelledby="related-guides">
-              <h2 id="related-guides">More painting guides</h2>
+              <h2 id="related-guides">More exterior painting guides</h2>
               <ul>
                 {related.map(item => <li key={item.slug}><a href={'/blog/' + item.slug}>{item.title}</a></li>)}
               </ul>

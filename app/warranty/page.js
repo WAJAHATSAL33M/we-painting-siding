@@ -38,19 +38,19 @@ export default function WarrantyPage() {
       <aside className="warranty-notice">
         <span aria-hidden="true">ⓘ</span>
         <div><strong>Your invoice is your reference</strong>
-          <p>Coverage applies to the surfaces We Paint Siding painted for your project, subject to any exceptions in your individual warranty. Warranty details are usually included in your final invoice. Keep that invoice or your separate warranty document in case you need service.</p>
+          <p>Coverage applies to the surfaces We Paint Siding painted for your project, subject to any exceptions in your individual warranty. Exterior Paint Warranty Details are usually included in your final invoice. Keep that invoice or your separate warranty document in case you need service.</p>
         </div>
       </aside>
 
       <section aria-labelledby="warranty-coverage">
-        <h2 id="warranty-coverage">Coverage at a glance</h2>
+        <h2 id="warranty-coverage">Exterior Painting Warranty Coverage</h2>
         <ul className="warranty-coverage">
           {coverage.map(([duration, label]) => <li key={label}><strong>{duration}</strong><span>{label}</span></li>)}
         </ul>
       </section>
 
       <section aria-labelledby="warranty-details">
-        <h2 id="warranty-details">Warranty details</h2>
+        <h2 id="warranty-details">Exterior Paint Warranty Details</h2>
         <Disclosure title="10-year warranty coverage" open>
           <p>Covered surfaces include aluminum and/or vinyl siding, soffits, eavestroughs, downspouts, trimming, capping, fascia, window surrounds, aluminum window frames (vinyl frames are excluded), door trims, solid doors, garage doors, porch undersides, shutters, metal or vinyl fencing, pillars, and columns.</p>
           <p>Under this coverage, paint coatings applied by We Paint Siding are guaranteed against peeling, flaking, blistering, or other coating failure caused by normal and natural environmental conditions for 10 years from the date on your invoice or warranty document.</p>
@@ -69,7 +69,7 @@ export default function WarrantyPage() {
 
       <div className="warranty-bottom">
         <section aria-labelledby="warranty-exclusions">
-          <h2 id="warranty-exclusions">What’s excluded</h2>
+          <h2 id="warranty-exclusions">Exterior Painting Warranty Exclusions</h2>
           <Disclosure title="Excluded surfaces">
             <ul>
               <li>Metal screen doors.</li>
@@ -94,7 +94,7 @@ export default function WarrantyPage() {
           </Disclosure>
         </section>
         <section aria-labelledby="warranty-service">
-          <h2 id="warranty-service">If you need warranty service</h2>
+          <h2 id="warranty-service">Request Exterior Painting Warranty Service</h2>
           <p>Have your invoice or warranty document handy and <a href="/contact">contact us</a>.</p>
           <aside className="warranty-notice">
             <span aria-hidden="true">ⓘ</span>

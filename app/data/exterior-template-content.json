@@ -24,8 +24,8 @@
     "overview2": "Take a wide photo of each side of the house and close-ups of worn areas. If you want windows, doors or roofline trim included, list them separately so the painting quote covers the right surfaces.",
     "overviewStart": "Start with the ",
     "overviewAccent": "siding material.",
-    "goodTitle": "A refresh may suit your property",
-    "repairTitle": "Address these issues first",
+    "goodTitle": "When Siding Can Be Painted",
+    "repairTitle": "Issues to Address Before Painting",
     "overviewButton": "Discuss Your Project",
     "scopeIntro": "The scope lists the siding, adjoining trim, preparation and finish you’ve agreed to.",
     "scope": [
@@ -37,13 +37,13 @@
       ],
       [
         "shield",
-        "Preparation & protection",
+        "Siding Preparation and Protection",
         "Clean and dry the siding, remove unstable coating, and complete the agreed preparation and any necessary priming.",
         "vinyl-preparation"
       ],
       [
         "paint",
-        "Application & review",
+        "Exterior Paint Application and Review",
         "Use a coating and application method suited to the identified siding material and its existing finish.",
         "vinyl-scope-photo"
       ]
@@ -57,17 +57,17 @@
     "colourFeatures": [
       [
         "home",
-        "Read the whole elevation",
+        "Coordinate Siding Paint Colours",
         "Compare your proposed siding colour with the roofing, masonry and fixed window colours. Include all wall materials when reviewing samples."
       ],
       [
         "layers",
-        "Match the coating to the material",
+        "Choose Paint for Each Siding Material",
         "Wood movement, aluminum chalking and vinyl heat limits are different issues. Identify each material before choosing the finish."
       ],
       [
         "door",
-        "Connect corners and transitions",
+        "Coordinate Siding Corners and Trim",
         "Plan where each colour stops at gables, corners and changes of material. Define any trim as a separate included surface."
       ]
     ],
@@ -160,8 +160,8 @@
     "overview2": "Look at areas around windows, corners and downspouts as well as the long wall panels. If those surfaces are part of the repaint, we identify each material so it receives suitable preparation and paint.",
     "overviewStart": "Is painting right for your ",
     "overviewAccent": "aluminum siding?",
-    "goodTitle": "A refresh may suit your property",
-    "repairTitle": "Address these issues first",
+    "goodTitle": "When Aluminum Siding Can Be Painted",
+    "repairTitle": "Issues to Address Before Painting",
     "overviewButton": "Discuss Your Project",
     "scopeIntro": "The quote identifies which aluminum panels and metal details are included in the repaint.",
     "scope": [
@@ -173,13 +173,13 @@
       ],
       [
         "shield",
-        "Preparation & protection",
+        "Aluminum Siding Preparation and Protection",
         "Remove chalk and surface contamination, deal with loose coating, and prime exposed metal or other areas as the product requires.",
         "vinyl-preparation"
       ],
       [
         "paint",
-        "Application & review",
+        "Exterior Paint Application and Review",
         "Apply a compatible exterior coating evenly across the prepared panels, including edges and profiles within the agreed scope.",
         "vinyl-house"
       ]
@@ -193,17 +193,17 @@
     "colourFeatures": [
       [
         "home",
-        "Coordinate the long wall lines",
+        "Aluminum Siding Paint Colours",
         "View samples beside the roof, masonry and existing metal trim. Broad lap panels can make a shade appear different from a small chip."
       ],
       [
         "layers",
-        "Check chalking and adhesion first",
+        "Check Chalking and Paint Adhesion",
         "A fresh colour needs a sound prepared surface. Remove residue and review exposed metal before selecting a compatible primer and finish."
       ],
       [
         "door",
-        "Plan the metal details",
+        "Paint and Coordinate Metal Exterior Details",
         "Corners and surrounding metal trim can be discussed with the siding. Define the included components rather than assuming every metal surface is covered."
       ]
     ],
@@ -296,8 +296,8 @@
     "overview2": "Show us board ends, lower edges and joints along with the main siding. Those spots can weather differently and help us identify preparation needs. Include any wood trim or adjoining details you’d like priced.",
     "overviewStart": "Is painting right for your ",
     "overviewAccent": "wood siding?",
-    "goodTitle": "A refresh may suit your property",
-    "repairTitle": "Address these issues first",
+    "goodTitle": "When Wood Siding Can Be Painted",
+    "repairTitle": "Issues to Address Before Painting",
     "overviewButton": "Discuss Your Project",
     "scopeIntro": "The scope separates wood siding, adjacent trim and the preparation each surface needs.",
     "scope": [
@@ -309,13 +309,13 @@
       ],
       [
         "shield",
-        "Preparation & protection",
+        "Wood Siding Preparation and Protection",
         "Remove unstable paint, smooth prepared edges, address agreed repairs, and prime bare or stained areas as required.",
         "vinyl-preparation"
       ],
       [
         "paint",
-        "Application & review",
+        "Exterior Paint Application and Review",
         "Apply a suitable exterior wood coating with attention to grain, joints and the product’s drying requirements.",
         "vinyl-house"
       ]
@@ -329,17 +329,17 @@
     "colourFeatures": [
       [
         "home",
-        "Work with the character of the boards",
+        "Paint Colours for Wood Siding",
         "Texture, grain and the existing coating influence the finished appearance. Review samples beside trim and other fixed materials."
       ],
       [
         "layers",
-        "Compare paint and stain honestly",
+        "Exterior Wood Paint vs Stain",
         "The existing finish limits the options. Moving from an opaque coating to a transparent stain can require substantial preparation and may not be practical."
       ],
       [
         "door",
-        "Define edges and end details",
+        "Protect Board Edges and End Details",
         "Agree on board faces, corners and accessible edges. Discuss repairs and joints before choosing the preparation and coating approach."
       ]
     ],
@@ -432,8 +432,8 @@
     "overview2": "Look at brick samples in daylight before choosing a finish. Paint gives a more uniform result, while a suitable stain may retain more variation from one brick to the next.",
     "overviewStart": "Paint or stain? Start with ",
     "overviewAccent": "your brick.",
-    "goodTitle": "A refresh may suit your property",
-    "repairTitle": "Address these issues first",
+    "goodTitle": "When Exterior Brick Can Be Painted",
+    "repairTitle": "Issues to Address Before Painting",
     "overviewButton": "Discuss Your Project",
     "scopeIntro": "The quote specifies the walls, preparation and which brick finish is included.",
     "scope": [
@@ -445,13 +445,13 @@
       ],
       [
         "shield",
-        "Preparation & protection",
+        "Exterior Brick Preparation and Protection",
         "Review moisture and repair needs, clean suitable masonry and let it dry. Agree on product-specific preparation and any test area before painting or staining.",
         "vinyl-preparation"
       ],
       [
         "paint",
-        "Application & review",
+        "Exterior Paint Application and Review",
         "Apply the selected masonry paint or stain in suitable conditions, following its preparation, coverage and drying instructions.",
         "vinyl-house"
       ]
@@ -465,17 +465,17 @@
     "colourFeatures": [
       [
         "home",
-        "Compare opacity and variation",
+        "Compare Brick Paint and Stain Finishes",
         "Paint can create an opaque finish; a compatible masonry stain may retain more variation. Samples should reflect the intended effect."
       ],
       [
         "layers",
-        "Test the actual brick",
+        "Test Exterior Brick Paint Samples",
         "Porosity and previous treatments affect absorption and adhesion. Review a suitable test area before committing to a paint or stain system."
       ],
       [
         "door",
-        "Coordinate mortar and surrounding materials",
+        "Coordinate Brick, Mortar and Trim",
         "View the proposed masonry colour beside the roof, stone, windows and entrance. Define which details will remain untouched."
       ]
     ],
@@ -568,8 +568,8 @@
     "overview2": "Texture can change how a colour looks across the wall. Check samples in both shade and sun, and include nearby trim in the photos so we can discuss where to stop or change colour.",
     "overviewStart": "Is a new finish right for your ",
     "overviewAccent": "stucco?",
-    "goodTitle": "A refresh may suit your property",
-    "repairTitle": "Address these issues first",
+    "goodTitle": "When Stucco Can Be Painted",
+    "repairTitle": "Issues to Address Before Painting",
     "overviewButton": "Discuss Your Project",
     "scopeIntro": "The quote identifies the stucco walls, preparation and adjoining details included in the work.",
     "scope": [
@@ -581,13 +581,13 @@
       ],
       [
         "shield",
-        "Preparation & protection",
+        "Stucco Preparation and Protection",
         "Clean and dry the walls, identify required crack repairs, and prepare the stucco according to the selected coating system.",
         "vinyl-preparation"
       ],
       [
         "paint",
-        "Application & review",
+        "Exterior Paint Application and Review",
         "Apply even coverage into the texture using the method and film build required by the product.",
         "vinyl-house"
       ]
@@ -601,17 +601,17 @@
     "colourFeatures": [
       [
         "home",
-        "See colour across the texture",
+        "Stucco Paint Colour and Texture",
         "Light and shadow can change how a shade reads on textured stucco. Compare samples in different parts of the elevation."
       ],
       [
         "layers",
-        "Specify for the existing wall system",
+        "Choose Paint for the Existing Stucco",
         "The stucco type, repairs and previous coating guide compatibility. Follow the selected system rather than assuming every masonry product suits every wall."
       ],
       [
         "door",
-        "Keep architectural details distinct",
+        "Coordinate Stucco and Architectural Trim",
         "Define bands, reveals, trim and adjoining materials in the scope. The colour plan should show where finishes and textures change."
       ]
     ],
@@ -704,8 +704,8 @@
     "overview2": "List which gutters, downspouts and trim you want painted. Show how high they are and what access is available from ground level.",
     "overviewStart": "Refresh the ",
     "overviewAccent": "details overhead.",
-    "goodTitle": "A refresh may suit your property",
-    "repairTitle": "Address these issues first",
+    "goodTitle": "When Roofline Surfaces Can Be Painted",
+    "repairTitle": "Issues to Address Before Painting",
     "overviewButton": "Discuss Your Project",
     "scopeIntro": "The scope names the roofline parts included so it’s clear which surfaces will be painted.",
     "scope": [
@@ -717,13 +717,13 @@
       ],
       [
         "shield",
-        "Preparation & protection",
+        "Roofline Surfaces Preparation and Protection",
         "Clean the components, remove unstable coating, prepare exposed areas and protect roofing, walls and openings.",
         "vinyl-preparation"
       ],
       [
         "paint",
-        "Application & review",
+        "Exterior Paint Application and Review",
         "Apply a compatible finish to the agreed exterior faces while keeping drainage and ventilation clear.",
         "vinyl-house"
       ]
@@ -737,17 +737,17 @@
     "colourFeatures": [
       [
         "home",
-        "Read the roofline from the street",
+        "Coordinate Roofline Paint Colours",
         "Compare soffit, fascia and eavestrough colours with the roof, siding and window trim. Discuss whether the details should blend or contrast."
       ],
       [
         "layers",
-        "Identify each material",
+        "Choose Coatings for Roofline Materials",
         "Coated metal, vinyl and timber can need different preparation. Confirm the substrate and existing finish before specifying products."
       ],
       [
         "door",
-        "Agree on the visible components",
+        "Define Soffit, Fascia and Eavestrough Surfaces",
         "Define soffit panels, fascia faces, gutter exteriors and downspouts separately. Keep ventilation, drainage and moving joints functional."
       ]
     ],
@@ -840,8 +840,8 @@
     "overview2": "Confirm which surrounds and trims should match the frames. We identify the opening components separately and discuss what will be protected so the quote reflects the right surfaces.",
     "overviewStart": "Start with the frames ",
     "overviewAccent": "you already have.",
-    "goodTitle": "A refresh may suit your property",
-    "repairTitle": "Address these issues first",
+    "goodTitle": "When Exterior Window Frames Can Be Painted",
+    "repairTitle": "Issues to Address Before Painting",
     "overviewButton": "Discuss Your Project",
     "scopeIntro": "The scope lists the frames and fixed trim included in the window repaint.",
     "scope": [
@@ -853,13 +853,13 @@
       ],
       [
         "shield",
-        "Preparation & protection",
+        "Exterior Window Frames Preparation and Protection",
         "Clean and prepare sound existing finishes, protect glass, seals and hardware, and prime where the material and coating require it.",
         "vinyl-preparation"
       ],
       [
         "paint",
-        "Application & review",
+        "Exterior Paint Application and Review",
         "Apply a compatible exterior finish to the agreed components without coating moving hardware, weather seals or drainage openings.",
         "vinyl-house"
       ]
@@ -873,17 +873,17 @@
     "colourFeatures": [
       [
         "home",
-        "Frame the features you are keeping",
+        "Coordinate Exterior Window Paint Colours",
         "Compare frame samples with the siding, brick, roof and other windows. Agree whether all openings or selected elevations are included."
       ],
       [
         "layers",
-        "Check frame and factory-finish compatibility",
+        "Check Frame and Paint Compatibility",
         "Wood, metal, vinyl and factory coatings need individual assessment. Colour restrictions and product guidance may affect what is suitable."
       ],
       [
         "door",
-        "Separate fixed trim from opening components",
+        "Painting Fixed Trim and Opening Components",
         "Define frames, sashes, casings and surrounding trim. Keep seals, hardware and drainage points protected and operable."
       ]
     ],
@@ -976,8 +976,8 @@
     "overview2": "Tell us whether you want the exterior face only or also the agreed edges, frame and trim. We’ll discuss how the surrounding surfaces and hardware will be protected.",
     "overviewStart": "Make more of the entrance ",
     "overviewAccent": "you keep.",
-    "goodTitle": "A refresh may suit your property",
-    "repairTitle": "Address these issues first",
+    "goodTitle": "When Exterior Doors Can Be Painted",
+    "repairTitle": "Issues to Address Before Painting",
     "overviewButton": "Discuss Your Project",
     "scopeIntro": "The scope names the door faces, edges and frame areas included in the quote.",
     "scope": [
@@ -989,13 +989,13 @@
       ],
       [
         "shield",
-        "Preparation & protection",
+        "Exterior Doors Preparation and Protection",
         "Clean and prepare sound existing finishes, protect glass, seals and hardware, and prime where the material and coating require it.",
         "vinyl-preparation"
       ],
       [
         "paint",
-        "Application & review",
+        "Exterior Paint Application and Review",
         "Apply a compatible exterior finish to the agreed components without coating moving hardware, weather seals or drainage openings.",
         "vinyl-house"
       ]
@@ -1009,17 +1009,17 @@
     "colourFeatures": [
       [
         "home",
-        "Choose the entrance focal point",
+        "Front Door Paint Colour Ideas",
         "View door colours beside brick, siding, glazing and the porch. Check how the sample looks in the entrance’s actual light."
       ],
       [
         "layers",
-        "Review the door material and finish",
+        "Select Paint for the Door Material",
         "Timber, steel, composite and factory finishes may need different preparation. Confirm the proposed coating against the existing surface."
       ],
       [
         "door",
-        "Define faces, edges and frames",
+        "Paint Door Faces, Edges and Frames",
         "Agree on one face or both, accessible edges, frames and any garage doors. Discuss hardware handling and the return to everyday use."
       ]
     ],
@@ -1112,8 +1112,8 @@
     "overview2": "Colour can help tie together the storefront, doors and trim. We discuss the existing finish, the surfaces you want painted and how the work fits around access to the property.",
     "overviewStart": "Plan a finish for your ",
     "overviewAccent": "commercial property.",
-    "goodTitle": "A refresh may suit your building",
-    "repairTitle": "Address these issues first",
+    "goodTitle": "When Commercial Exterior Surfaces Can Be Painted",
+    "repairTitle": "Issues to Address Before Painting",
     "overviewButton": "Discuss Your Building",
     "scopeIntro": "The commercial painting scope lists work areas, surface preparation and what needs protection.",
     "scope": [
@@ -1125,13 +1125,13 @@
       ],
       [
         "shield",
-        "Preparation & protection",
+        "Commercial Exterior Surfaces Preparation and Protection",
         "Confirm access and site protection, clean the substrate, remove failing coatings and complete the agreed surface preparation.",
         "vinyl-preparation"
       ],
       [
         "paint",
-        "Application & review",
+        "Exterior Paint Application and Review",
         "Apply a compatible exterior system within the agreed work zones, following product conditions and drying requirements.",
         "vinyl-house"
       ]
@@ -1145,17 +1145,17 @@
     "colourFeatures": [
       [
         "home",
-        "Coordinate with the building identity",
+        "Commercial Exterior Colour Planning",
         "Review colours alongside signage, glazing, fixed materials and any property requirements. Agree on samples and included elevations."
       ],
       [
         "layers",
-        "Specify by substrate",
+        "Choose Coatings for Each Building Material",
         "A commercial exterior can combine masonry, metal and siding. Each substrate and existing coating needs an appropriate preparation and finish plan."
       ],
       [
         "door",
-        "Plan transitions and public-facing details",
+        "Plan Public-Facing Exterior Details",
         "Define entrances, trims and colour changes clearly. The scope should identify protection and interfaces with signs, fixtures and occupied spaces."
       ]
     ],

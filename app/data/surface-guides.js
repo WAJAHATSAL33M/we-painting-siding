@@ -3,7 +3,7 @@ const interiorPath = '/interior-painting/';
 
 export const surfaceGuides = {
  exterior: {
-  eyebrow: 'Know your exterior', heading: 'Know the surface.', accent: 'Choose the right service.',
+  eyebrow: 'Know your exterior', heading: 'Exterior Painting by Surface.', accent: 'Choose the Right Service.',
   intro: 'Tap a part of the house to see what it is and explore the matching service.',
   image: '/images/surface-guide/exterior.webp',
   alt: 'Home with blue-grey siding, red brick, white window frames and an installed front door in Ontario',
@@ -19,7 +19,7 @@ export const surfaceGuides = {
   ],
  },
  interior: {
-  eyebrow:'Know your interior',heading:'Every room.',accent:'Every finishing detail.',
+  eyebrow:'Know your interior',heading:'Interior Painting',accent:'by Surface',
   intro:'Explore the surfaces and spaces in your painting plan.',
   image:'/images/surface-guide/interior.webp',
   alt:'Room with sage walls, a white ceiling and trim, an installed charcoal door and fitted navy cabinets in Ontario',
