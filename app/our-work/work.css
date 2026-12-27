@@ -67,5 +67,4 @@
   .project-dialog .project-grid { grid-template-columns: 1fr; }
 }
 
-.project-comparison-count { margin: 18px 0 0; }
 .project-compare-section .project-more { display: block; margin-inline: auto; }
