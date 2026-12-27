@@ -26,17 +26,17 @@ function ProjectDialog({ project, onClose }) {
     if (!dialog.open) dialog.showModal();
   }, []);
 
-  return <dialog ref={ref} className="project-dialog" onClose={onClose} aria-labelledby="project-dialog-title">
+  return <dialog ref={ref} className="project-dialog" onClose={onClose} aria-labelledby="project-dialog-title" aria-describedby="project-dialog-description">
     <div className="project-dialog-heading">
       <div>
         <h2 id="project-dialog-title">{project.title}</h2>
-        <p>{project.location}</p>
+        <p id="project-dialog-description">{project.description || project.location}</p>
       </div>
       <form method="dialog"><button type="submit" className="project-dialog-close">Close</button></form>
     </div>
     <div className="project-grid">
-      {project.photos.map(photo => <a key={photo.src} href={photo.src} aria-label={'Open full image: ' + photo.alt}>
-        <ProjectPhoto photo={photo} alt={photo.alt} sizes="(max-width: 480px) 85vw, 410px"/>
+      {project.photos.map(photo => <a key={photo.src} href={photo.src} target="_blank" rel="noopener noreferrer" aria-label={'Open full image: ' + photo.alt}>
+        <ProjectPhoto photo={photo} alt={photo.alt} quality={82} sizes="(max-width: 600px) 86vw, (max-width: 1050px) 43vw, 470px"/>
       </a>)}
     </div>
   </dialog>;
@@ -59,6 +59,7 @@ export function ProjectGallery({ projects }) {
     return () => window.removeEventListener('hashchange', openLinkedProject);
   }, [projects]);
 
+  const showFilters = projects.length > pageSize;
   const categories = [...new Set(projects.flatMap(project => project.categories ?? [project.category]))].filter(Boolean).sort();
   const locations = [...new Set(projects.map(project => project.location).filter(Boolean))].sort();
   const filtered = projects.filter(project =>
@@ -69,23 +70,24 @@ export function ProjectGallery({ projects }) {
   return <section id="painting-gallery" className="project-gallery" aria-labelledby="project-gallery-title">
     <div className="ah-container">
       <div className="project-gallery-title">
-        <div><h2 id="project-gallery-title">Exterior Painting Project Gallery</h2><p>Filter painting projects by surface or city.</p></div>
-        <label>Location<select value={location} onChange={event => { setLocation(event.target.value); setLimit(pageSize); }}>
+        <div><h2 id="project-gallery-title">Exterior Painting Projects</h2><p>Explore real projects across Ontario. Select a project to see the full photo gallery.</p></div>
+        {showFilters && <label>Location<select value={location} onChange={event => { setLocation(event.target.value); setLimit(pageSize); }}>
           <option value="">All locations</option>{locations.map(city => <option key={city}>{city}</option>)}
-        </select></label>
+        </select></label>}
       </div>
-      <div className="project-filters" aria-label="Project categories">
+      {showFilters && <div className="project-filters" aria-label="Project categories">
         {['', ...categories].map(value => <button type="button" key={value} aria-pressed={category === value}
           onClick={() => { setCategory(value); setLimit(pageSize); }}>{value || 'All projects'}</button>)}
-      </div>
-      <p className="project-result" role="status">{filtered.length ? 'Showing ' + Math.min(filtered.length, limit) + ' of ' + filtered.length + ' projects' : 'No projects match these filters.'}</p>
+      </div>}
+      {!filtered.length && <p className="project-result" role="status">No projects match these filters.</p>}
       <div className="project-grid">
         {filtered.slice(0, limit).map(project => {
           const photo = project.photos?.[0] ?? project;
-          const image = <ProjectPhoto photo={photo} alt={photo.alt || project.title} title={photo.imageTitle || project.title}/>;
+          const image = <ProjectPhoto photo={photo} alt={photo.alt || project.title} title={photo.imageTitle || project.title} quality={82} sizes="(max-width: 600px) 92vw, (max-width: 960px) 46vw, (max-width: 1760px) 31vw, 540px"/>;
           const details = <div className="project-card-copy">
             <h3>{project.title}</h3>
-            <p>{[...(project.categories ?? [project.category]), project.location].filter(Boolean).join(' · ')}</p>
+            <p>{project.description || [...(project.categories ?? [project.category]), project.location].filter(Boolean).join(' · ')}</p>
+            <span className="project-card-link">View project <span aria-hidden="true">→</span></span>
           </div>;
           return <article key={project.id}>
             {project.photos ? <button type="button" className="project-card-open" aria-haspopup="dialog" onClick={() => setSelected(project)}>

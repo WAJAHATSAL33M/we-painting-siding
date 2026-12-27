@@ -3,7 +3,8 @@ import { PageImageSeo, withPageSeo } from '../lib/page-seo';
 import QuoteForm from '../components/quote-form';
 import { SiteHeader, SiteFooter } from '../components/site-chrome';
 import { ComparisonGallery } from './comparison';
-import { galleryProjects, comparisons } from '../lib/project-gallery';
+import { ProjectGallery } from './project-gallery';
+import { galleryProjects, comparisons, previewProjects } from '../lib/project-gallery';
 import '../approved-homepage.css';
 import './work.css';
 
@@ -27,14 +28,15 @@ export default function WorkPage() {
           <div className="wps-hero-quote-copy">
             <nav aria-label="Breadcrumb"><a href="/">Home</a> / <span aria-current="page">Our Work</span></nav>
             <h1>Our Work</h1>
-            <p>See real before-and-after transformations on siding, brick, trim and exterior surfaces.</p>
-            <div className="project-actions"><a className="ah-button" href="#comparisons">See Before and After ↓</a></div>
+            <p>Explore real exterior painting projects and before-and-after transformations on siding, brick, trim and exterior surfaces.</p>
+            <div className="project-actions"><a className="ah-button" href="#painting-gallery">Browse Projects ↓</a><a className="ah-button" href="#comparisons">See Before and After ↓</a></div>
           </div>
           <div className="wps-hero-quote-card" id="quote"><QuoteForm kind="service"/></div>
         </div>
       </section>
+      <ProjectGallery projects={previewProjects}/>
       <section className="project-compare-section" id="comparisons" aria-labelledby="project-compare-title">
-        <div className="ah-container" id="painting-gallery">
+        <div className="ah-container">
           <h2 id="project-compare-title">Before-and-After Painting Projects</h2>
           <p>Drag the slider or use the arrow keys to see before and after.</p>
           <ComparisonGallery pairs={comparisons}/>

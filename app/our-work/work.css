@@ -68,3 +68,26 @@
 }
 
 .project-compare-section .project-more { display: block; margin-inline: auto; }
+
+/* Project preview cards and full-frame, responsive photo galleries. */
+.project-gallery .project-grid { margin-top: 24px; }
+.project-gallery .project-grid article { transition: box-shadow .18s ease, border-color .18s ease; }
+.project-gallery .project-grid article:hover { border-color: #91b2ce; box-shadow: 0 5px 18px #102c4314; }
+.project-gallery .project-card-open { display: flex; flex-direction: column; height: 100%; cursor: pointer; font: inherit; }
+.project-gallery .project-card-copy { display: flex; flex-direction: column; flex: 1; gap: 9px; padding: 18px; }
+.project-gallery .project-card-copy h3 { font-size: clamp(18px, 1.8vw, 23px); }
+.project-gallery .project-card-copy p { font-size: 15px; line-height: 1.55; margin: 0; }
+.project-card-link { display: flex; align-items: center; gap: 8px; margin-top: auto; padding-top: 6px; font-weight: 700; color: #0766aa; }
+.project-dialog { box-sizing: border-box; margin: auto; overflow: auto; overscroll-behavior: contain; }
+.project-dialog-heading h2 { font-size: clamp(22px, 3vw, 34px); }
+.project-dialog-heading p { margin-top: 8px; line-height: 1.55; font-size: 15px; }
+.project-dialog-close { cursor: pointer; font: inherit; min-height: 44px; }
+.project-dialog .project-grid a { display: block; min-width: 0; }
+.project-dialog .project-grid img { display: block; width: 100%; height: auto; object-fit: contain; }
+@media (max-width: 960px) {
+  .project-gallery .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+  .project-gallery .project-grid, .project-dialog .project-grid { grid-template-columns: 1fr; }
+  .project-dialog { max-height: 94dvh; }
+}
