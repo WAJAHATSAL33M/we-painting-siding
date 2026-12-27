@@ -25,8 +25,11 @@ export const galleryProjects = arrangeWithEndpoints(
   'project-oakville-black-window-frame-repaint',
 );
 
-export const comparisons = arrangeWithEndpoints(
-  [...portfolio.comparisons, ...legacy.comparisons],
-  'comparison-46',
-  'comparison-70',
-);
+// Only the 37 user-supplied Drive pairs belong in the comparison gallery.
+// Reverse the Drive listing by pair, with the requested Oakville/Acton endpoints.
+const comparisonOrder = [4, 71, 73, 70, 67, 65, 64, 61, 59, 57, 56, 53, 51, 50,
+  46, 43, 41, 39, 38, 35, 33, 31, 29, 27, 25, 23, 22, 19, 17, 15,
+  12, 11, 9, 8, 6, 2, 47];
+
+const driveComparisons = new Map(portfolio.comparisons.map(pair => [pair.id, pair]));
+export const comparisons = comparisonOrder.map(number => driveComparisons.get('comparison-' + number));

@@ -7,7 +7,7 @@ import { useEffect, useRef, useState } from 'react';
 const pageSize = 12;
 const cardSizes = '(max-width: 380px) 92vw, (max-width: 760px) 46vw, (max-width: 1720px) 31vw, 540px';
 
-export function ProjectPhoto({ photo, alt, title, priority = false, className, sizes = cardSizes }) {
+export function ProjectPhoto({ photo, alt, title, priority = false, className, sizes = cardSizes, quality }) {
   const text = useImageSeo(photo.src, alt, title ?? photo.imageTitle ?? alt);
   const comparison = className === 'project-after' || /before painting$/i.test(title || '');
   const props = {
@@ -15,7 +15,7 @@ export function ProjectPhoto({ photo, alt, title, priority = false, className, s
     loading: priority ? 'eager' : 'lazy', fetchPriority: priority ? 'high' : undefined, decoding: 'async',
   };
   return photo.src.startsWith('/images/project-gallery/')
-    ? <Image {...props} sizes={sizes}/>
+    ? <Image {...props} sizes={sizes} quality={quality}/>
     : <img {...props}/>;
 }
 

@@ -18,7 +18,7 @@
 .project-result { margin-bottom: 14px; font-size: .9rem; }
 .project-grid, .project-compare-grid { display: grid; gap: clamp(12px, 2vw, 23px); }
 .project-grid { grid-template-columns: repeat(3, minmax(0,1fr)); }
-.project-compare-grid { grid-template-columns: repeat(2, minmax(0,1fr)); margin-top: 22px; }
+.project-compare-grid { grid-template-columns: repeat(2, minmax(0,1fr)); margin-top: 22px; align-items: start; }
 .project-grid article, .project-compare-grid article { border: 1px solid #d6e2eb; border-radius: 8px; overflow: hidden; background: white; }
 .project-grid article a { display: block; }
 .project-grid article img { width: 100%; height: auto; aspect-ratio: 4/3; object-fit: cover; display: block; }
@@ -27,12 +27,12 @@
 .project-card-copy p { font-size: 13px; margin-top: 5px; }
 .project-more { margin: 20px auto 0; cursor: pointer; }
 .project-compare-section { background: #edf5fb; }
-.project-comparison-stage { position: relative; overflow: hidden; aspect-ratio: 4/3; background: #d7e4ec; }
-.project-comparison-stage img { width: 100%; height: 100%; position: absolute; inset: 0; object-fit: cover; }
-.project-comparison-stage .project-after { clip-path: inset(0 0 0 var(--position)); }
+.project-comparison-stage { position: relative; overflow: hidden; aspect-ratio: var(--comparison-ratio, 4/3); background: #d7e4ec; }
+.project-comparison-stage img { width: 100%; height: 100%; position: absolute; inset: 0; object-fit: var(--before-fit, cover); object-position: center; background: #d7e4ec; }
+.project-comparison-stage .project-after { object-fit: var(--after-fit, cover); clip-path: inset(0 0 0 var(--position)); }
 .project-comparison-handle { position: absolute; left: var(--position); top: 0; bottom: 0; width: 2px; background: #fff; display: grid; align-items: center; }
 .project-comparison-handle span { display: grid; place-items: center; width: 38px; height: 38px; transform: translateX(-50%); border-radius: 50%; background: white; color: #092b47; }
-.project-comparison-stage input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; }
+.project-comparison-stage input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; touch-action: pan-y; }
 .project-comparison-stage:focus-within { outline: 3px solid #0072bd; outline-offset: -4px; }
 .project-before-tag, .project-after-tag { position: absolute; top: 12px; background: #102c43ed; color: white; padding: 4px 9px; border-radius: 4px; font-size: 13px; pointer-events: none; }
 .project-before-tag { left: 12px; }
@@ -66,3 +66,6 @@
 @media (max-width: 480px) {
   .project-dialog .project-grid { grid-template-columns: 1fr; }
 }
+
+.project-comparison-count { margin: 18px 0 0; }
+.project-compare-section .project-more { display: block; margin-inline: auto; }

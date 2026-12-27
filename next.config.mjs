@@ -29,6 +29,7 @@ function contentSecurityPolicy(measurementEnabled) {
 
 export default {
   poweredByHeader: false,
+  images: { qualities: [75, 90] },
   async redirects() {
     return [
       // Existing redirects (unchanged, 23 Nov 2026)
