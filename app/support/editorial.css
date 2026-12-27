@@ -95,3 +95,15 @@
 .editorial-site img[src^="/images/blog-editorial/"][src$="-cover.webp"] {
   object-position: center bottom;
 }
+
+/* Legal notices and the HTML sitemap are documents, not marketing pages. */
+.editorial-site .ed-plain-document{padding-block:clamp(32px,5vw,72px);max-width:960px;overflow-wrap:anywhere}
+.editorial-site .ed-plain-heading{margin-bottom:32px;padding-bottom:24px;border-bottom:1px solid var(--ed-border)}
+.editorial-site .ed-plain-heading h1{font-size:clamp(30px,3.2vw,46px);line-height:1.15}
+.editorial-site .ed-plain-heading .ed-updated{margin-top:12px}
+.editorial-site .ed-plain-document .ed-prose{max-width:none}
+.editorial-site .ed-plain-document .ed-prose>section:last-child{border-bottom:0;padding-bottom:0;margin-bottom:0}
+.editorial-site .ed-plain-document .ed-prose ul{padding-inline-start:1.2rem}
+.editorial-site .ed-plain-document.ed-sitemap{max-width:1320px}
+.editorial-site .ed-plain-document .sitemap-grid>section{border-top:1px solid var(--ed-border);background:#fff}
+@media(max-width:599px){.editorial-site .ed-plain-heading{margin-bottom:24px;padding-bottom:18px}.editorial-site .ed-plain-document .sitemap-grid>section{padding:20px}}

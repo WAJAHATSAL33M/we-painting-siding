@@ -3,8 +3,8 @@ import ApprovedHomepage from './components/approved-homepage';
 import { LocalBusinessSchema } from './components/seo-jsonld';
 import './approved-homepage.css';
 
-const title = 'Siding Painting in Ontario | We Paint Siding';
-const description = 'Exterior siding and window painting in Ontario. We paint vinyl, aluminum and wood siding, exterior window frames and trim. Request a free quote.';
+const title = 'Siding Painting & Exterior Painting GTA | We Paint Siding';
+const description = 'Professional siding painting and exterior painting across the GTA and Ontario. Repaint vinyl, aluminum and wood siding with suitable coatings. Request a free painting quote.';
 const url = 'https://wepaintsiding.com/';
 const image = {
   url: '/images/company/035-stunning-house-with-fresh-white-siding.webp',

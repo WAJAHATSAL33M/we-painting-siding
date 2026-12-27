@@ -13,7 +13,7 @@ export function archiveMetadata(kind, slug) {
   if (!term) return { robots: { index: false } };
   const path = '/blog/' + kind + '/' + slug;
   return withPageSeo(path, {
-    title: term.label + ' | Painting Guides | We Paint Siding',
+    title: term.label + ' | Exterior Painting Guides',
     description: 'Browse We Paint Siding exterior painting guides about ' + term.label.toLowerCase() + '.',
     alternates: { canonical: 'https://wepaintsiding.com' + path },
   });
