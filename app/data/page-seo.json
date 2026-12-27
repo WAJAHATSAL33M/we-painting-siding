@@ -358,5 +358,13 @@
   "/blog/category/maintenance": {
     "title": "Exterior Paint Maintenance Guides | We Paint Siding",
     "description": "Explore exterior paint maintenance advice for curing, cleaning and caring for painted siding, doors and trim."
+  },
+  "/blog/category/preparation": {
+    "title": "Exterior Surface Preparation Guides | We Paint Siding",
+    "description": "Read how to prepare exterior siding, brick and trim for painting, including surface inspection, cleaning, priming and protecting surrounding areas."
+  },
+  "/blog/category/colours-finishes": {
+    "title": "Exterior Paint Colours & Finishes | We Paint Siding",
+    "description": "Explore exterior and siding paint colours, coating finishes and material-specific considerations for choosing the right look for your property."
   }
 }
