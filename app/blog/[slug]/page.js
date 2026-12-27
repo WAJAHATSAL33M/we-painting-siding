@@ -1,4 +1,5 @@
 import {heroBanner} from '../../lib/hero-banner';
+import {blogHero} from '../../lib/blog-hero';
 import { notFound } from 'next/navigation';
 import QuoteForm from '../../components/quote-form';
 import { ArticleSchema } from '../../components/seo-jsonld';
@@ -33,7 +34,7 @@ export default async function BlogPost({ params }) {
       <main id="main-content" className="wps-article-main">
         <ArticleSchema post={post} />
         <article>
-          <header className="wps-article-hero wps-banner-hero" style={heroBanner(post.image)}>
+          <header className="wps-article-hero wps-banner-hero" style={heroBanner(await blogHero(post))}>
             <div className="wps-article-frame wps-hero-quote-layout">
               <div className="wps-article-intro wps-hero-quote-copy">
                 <nav className="wps-article-breadcrumb" aria-label="Breadcrumb">

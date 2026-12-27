@@ -1,4 +1,5 @@
 import {heroBanner} from '../lib/hero-banner';
+import {blogCategoryHero} from '../lib/blog-hero';
 import QuoteForm from '../components/quote-form';
 import { notFound } from 'next/navigation';
 import { getPosts } from '../lib/wps-store';
@@ -20,7 +21,7 @@ export default function TaxonomyArchive({ kind, slug }) {
   const term = blogTerms(getPosts('published'), kind).get(slug);
   if (!term) notFound();
   return <PageShell quoteHref="#quote">
-    <section className="ed-hero wps-banner-hero" style={heroBanner('/images/blog-editorial/exterior-cover.webp')}><div className="ah-container">
+    <section className="ed-hero wps-banner-hero" style={heroBanner(blogCategoryHero(term.label))}><div className="ah-container">
       <Breadcrumb title={term.label} blog/>
       <div className="wps-hero-quote-layout"><div className="ed-intro wps-hero-quote-copy"><h1>{term.label}</h1></div><div className="wps-hero-quote-card" id="quote"><QuoteForm kind="service"/></div></div>
     </div></section>
