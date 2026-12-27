@@ -5,7 +5,8 @@ import QuoteForm from '../../components/quote-form';
 import { ArticleSchema } from '../../components/seo-jsonld';
 import { SiteHeader, SiteFooter } from '../../components/site-chrome';
 import { termSlug } from '../../lib/blog-taxonomy';
-import { getPosts, wpsStore } from '../../lib/wps-store';
+import { wpsStore } from '../../lib/wps-store';
+import { publicPost, exteriorPosts, isInteriorGuide } from '../../lib/public-blog';
 import { readingTime } from '../shared';
 import '../../approved-homepage.css';
 import './article.css';
@@ -14,12 +15,12 @@ import ArticleActions from './article-actions';
 
 export const dynamic = 'force-dynamic';
 
-export async function generateMetadata({params}){const {slug}=await params;const post=getPosts('published').find(p=>p.slug===slug);return post?{title:post.seoTitle || post.title, description:post.seoDescription || post.excerpt,alternates:{canonical:'https://wepaintsiding.com/blog/'+slug},openGraph:{type:'article',title:post.seoTitle || post.title,description:post.seoDescription || post.excerpt,url:'https://wepaintsiding.com/blog/'+slug,images:post.image?[{url:'https://wepaintsiding.com'+post.image,alt:post.alt||post.title}]:undefined}}:{}}
+export async function generateMetadata({params}){const {slug}=await params;const post=publicPost(slug);return post?{title:post.seoTitle || post.title, description:post.seoDescription || post.excerpt,alternates:{canonical:'https://wepaintsiding.com/blog/'+slug},openGraph:{type:'article',title:post.seoTitle || post.title,description:post.seoDescription || post.excerpt,url:'https://wepaintsiding.com/blog/'+slug,images:post.image?[{url:'https://wepaintsiding.com'+post.image,alt:post.alt||post.title}]:undefined}}:{}}
 
 export default async function BlogPost({ params }) {
   const { slug } = await params;
-  const posts = getPosts('published');
-  const post = posts.find(item => item.slug === slug);
+  const posts = exteriorPosts();
+  const post = publicPost(slug);
   if (!post) notFound();
 
   const comments = wpsStore().prepare(
@@ -41,7 +42,7 @@ export default async function BlogPost({ params }) {
                   <a href="/blog">Blog</a>
                   {post.category && <>
                     <span aria-hidden="true">/</span>
-                    <a href={'/blog/category/' + termSlug(post.category)}>{post.category}</a>
+                    {isInteriorGuide(post) ? <span>{post.category}</span> : <a href={'/blog/category/' + termSlug(post.category)}>{post.category}</a>}
                   </>}
                 </nav>
                 <h1>{post.title}</h1>
@@ -66,7 +67,7 @@ export default async function BlogPost({ params }) {
               ))}
             </div>
             <div>
-              {post.tags?.length > 0 && (
+              {post.tags?.length > 0 && !isInteriorGuide(post) && (
                 <ul className="wps-article-tags" aria-label="Article tags">
                   {post.tags.map(tag => <li key={tag}><a href={'/blog/tag/' + termSlug(tag)}>{tag}</a></li>)}
                 </ul>

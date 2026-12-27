@@ -139,3 +139,7 @@
 @media (max-width: 1199px) {
   .wps-header .wps-menu-bottom { display: flex; flex-wrap: wrap; gap: 10px 18px; }
 }
+
+/* Exterior-only service menu. */
+.wps-header .wps-desktop-services { grid-template-columns: minmax(0, 1fr); }
+@media(min-width:1200px){.wps-header .wps-desktop-services .wps-exterior-directory{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));}}

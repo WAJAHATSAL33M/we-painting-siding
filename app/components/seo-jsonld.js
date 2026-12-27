@@ -14,7 +14,7 @@ export function LocalBusinessSchema() {
     name: 'We Paint Siding',
     url: origin + '/',
     telephone: '+16476998228',
-    description: 'Exterior and interior painting across Ontario, including siding, brick, stucco, trim and kitchen cabinet painting.',
+    description: 'Exterior painting across Ontario, including siding, brick, stucco, windows, doors and exterior trim.',
     address: {'@type': 'PostalAddress', streetAddress: '53 Churchill Rd N', addressLocality: 'Acton', addressRegion: 'ON', postalCode: 'L7J 2H8', addressCountry: 'CA'},
     openingHoursSpecification: {'@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'], opens: '08:00', closes: '21:00'},
     areaServed: cities.map(name => ({'@type': 'City', name: name + ', Ontario'})),

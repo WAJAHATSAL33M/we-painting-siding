@@ -9,7 +9,7 @@ import { wpsStore } from './wps-store';
 export function blogCategoryHero(category = '') {
   const label = String(category).toLowerCase();
   if (/cabinet|kitchen/.test(label)) return '/images/approved-home/cabinet-feature.webp';
-  if (/ceiling|interior|wall|trim/.test(label)) return '/images/approved-home/living.webp';
+  if (/ceiling|interior|basement/.test(label)) return '/images/approved-home/living.webp';
   if (/prepar|planning/.test(label)) return '/images/vinyl-design/vinyl-preparation.webp';
   if (/colou?r/.test(label)) return '/images/approved-home/slate-house.webp';
   if (/mainten|care/.test(label)) return '/images/approved-home/door.webp';

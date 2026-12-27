@@ -11,7 +11,6 @@ export const metadata = withPageSeo('/warranty', {
 const coverage = [
   ['10 years', 'Warranty coverage · aluminum & vinyl'],
   ['5 years', 'Warranty coverage · wood & masonry'],
-  ['5 years', 'Cabinet painting'],
   ['1 year', 'Roof painting'],
 ];
 
@@ -28,7 +27,7 @@ export default function WarrantyPage() {
       <div className="ah-container warranty-hero-inner wps-hero-quote-layout">
         <div className="wps-hero-quote-copy">
           <Breadcrumb title="Warranty" />
-          <h1>Painting Warranty</h1>
+          <h1>Exterior Painting Warranty</h1>
           <p>See what’s covered, how long it lasts, and what to keep on file.</p>
         </div>
         <div className="wps-hero-quote-card" id="quote"><QuoteForm kind="service"/></div>
@@ -61,9 +60,8 @@ export default function WarrantyPage() {
           <p>Covered surfaces include wood, masonry, stucco or cement-board siding, board and batten, bricks, blocks or walls, wood soffits, trimming, capping, fascia, window surrounds, window frames, solid doors, garage doors, porch undersides, shutters, fencing, railings, and wood or masonry pillars or columns.</p>
           <p>This coverage applies to peeling on the eligible painted surfaces listed in your invoice or warranty document.</p>
         </Disclosure>
-        <Disclosure title="Cabinet and roof painting">
+        <Disclosure title="Roof painting">
           <ul>
-            <li><strong>Cabinet painting</strong> is covered by a 5-year warranty.</li>
             <li><strong>Roof painting</strong> is covered by a 1-year warranty.</li>
           </ul>
         </Disclosure>

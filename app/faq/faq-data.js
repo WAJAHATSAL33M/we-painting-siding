@@ -1,9 +1,9 @@
 export const faqGroups=[
 {id:'general',label:'General & Local Services',title:'General & local services',sections:[{questions:[
 {q:'Which areas do you serve?',a:'We serve the GTA and surrounding areas, including communities in Waterloo Region and Niagara. Check our directory or send your postal code so we can confirm availability for your address.',link:['View Service Areas','/locations']},
-{q:'Do you paint homes and commercial spaces?',a:'We discuss painting projects for homes and commercial spaces. Tell us how the property is used, which surfaces are included and any access or operating-hour requirements so the scope can be reviewed around your needs.'},
+{q:'Do you paint residential and commercial exteriors?',a:'We discuss exterior painting projects for homes and commercial properties. Tell us how the property is used, which surfaces are included and any access or operating-hour requirements so the scope can be reviewed around your needs.'},
 ]},{title:'Planning your project',questions:[
-{q:'What should I include in my quote request?',a:'Share your city or postal code, the surfaces or rooms you want painted, clear photos and any colour ideas. Mention peeling, staining, known repairs and access needs.',link:['Plan Your Project','/contact#quote']},
+{q:'What should I include in my quote request?',a:'Share your city or postal code, the exterior surfaces you want painted, clear photos and any colour ideas. Mention peeling, staining, known repairs and access needs.',link:['Plan Your Project','/contact#quote']},
 {q:'How are preparation and repairs included?',a:'Preparation depends on the material and existing finish. Review cleaning, loose-coating removal, sanding, priming and protection with the proposed scope. Identify damage or moisture problems early and confirm which repairs are included and which need separate attention.'},
 {q:'What affects the project schedule?',a:'The size of the project, surface condition, preparation and coating requirements affect timing. Exterior painting also depends on suitable weather. Discuss access, drying and curing intervals, and how changes to the schedule will be communicated.'}
 ]}]},

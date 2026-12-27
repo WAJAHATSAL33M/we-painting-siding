@@ -2,13 +2,13 @@ import {heroBanner} from '../lib/hero-banner';
 import {blogCategoryHero} from '../lib/blog-hero';
 import QuoteForm from '../components/quote-form';
 import { notFound } from 'next/navigation';
-import { getPosts } from '../lib/wps-store';
+import { exteriorPosts } from '../lib/public-blog';
 import { blogTerms } from '../lib/blog-taxonomy';
 import PageShell, { Breadcrumb } from '../support/page-shell';
 import { PostCard } from './shared';
 
 export function archiveMetadata(kind, slug) {
-  const term = blogTerms(getPosts('published'), kind).get(slug);
+  const term = blogTerms(exteriorPosts(), kind).get(slug);
   if (!term) return { robots: { index: false } };
   return {
     title: term.label + ' | Painting Guides | We Paint Siding',
@@ -18,7 +18,7 @@ export function archiveMetadata(kind, slug) {
 }
 
 export default function TaxonomyArchive({ kind, slug }) {
-  const term = blogTerms(getPosts('published'), kind).get(slug);
+  const term = blogTerms(exteriorPosts(), kind).get(slug);
   if (!term) notFound();
   return <PageShell quoteHref="#quote">
     <section className="ed-hero wps-banner-hero" style={heroBanner(blogCategoryHero(term.label))}><div className="ah-container">
