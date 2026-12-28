@@ -2,13 +2,13 @@ import {withPageSeo} from '../lib/page-seo';
 import {heroBanner} from '../lib/hero-banner';
 import {blogCategoryHero} from '../lib/blog-hero';
 import { notFound } from 'next/navigation';
-import { exteriorPosts } from '../lib/public-blog';
+import { allPublishedPosts } from '../lib/public-blog';
 import { blogTerms } from '../lib/blog-taxonomy';
 import PageShell, { Breadcrumb } from '../support/page-shell';
 import { PostCard } from './shared';
 
 export function archiveMetadata(kind, slug) {
-  const term = blogTerms(exteriorPosts(), kind).get(slug);
+  const term = blogTerms(allPublishedPosts(), kind).get(slug);
   if (!term) return { robots: { index: false } };
   const path = '/blog/' + kind + '/' + slug;
   return withPageSeo(path, {
@@ -28,7 +28,7 @@ const categoryHeadings = {
 };
 
 export default function TaxonomyArchive({ kind, slug }) {
-  const term = blogTerms(exteriorPosts(), kind).get(slug);
+  const term = blogTerms(allPublishedPosts(), kind).get(slug);
   if (!term) notFound();
   return <PageShell quoteHref="/contact#quote">
     <section className="ed-hero wps-banner-hero" style={heroBanner(blogCategoryHero(term.label))}><div className="ah-container">

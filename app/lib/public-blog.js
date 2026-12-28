@@ -151,6 +151,13 @@ export function publicPost(slug) {
   return post ? publicHeadings(exteriorCopy(post)) : undefined;
 }
 
+// All published posts for the public blog directories. The owner wants every
+// published admin post listed on /blog, related guides, taxonomy archives and
+// the HTML sitemap, not only exterior-topic guides.
+export function allPublishedPosts() {
+  return getPosts('published').map(exteriorCopy).map(publicHeadings);
+}
+
 export function exteriorPosts() {
   return getPosts('published').map(exteriorCopy).map(publicHeadings).filter(post => !isInteriorGuide(post) && !interiorTopic.test([post.title, post.excerpt, post.seoTitle, post.seoDescription].join(' ')));
 }

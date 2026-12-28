@@ -6,7 +6,7 @@ import { ArticleSchema } from '../../components/seo-jsonld';
 import { SiteHeader, SiteFooter } from '../../components/site-chrome';
 import { termSlug } from '../../lib/blog-taxonomy';
 import { wpsStore } from '../../lib/wps-store';
-import { publicPost, exteriorPosts, isInteriorGuide } from '../../lib/public-blog';
+import { publicPost, allPublishedPosts, isInteriorGuide } from '../../lib/public-blog';
 import { readingTime } from '../shared';
 import '../../approved-homepage.css';
 import './article.css';
@@ -19,7 +19,7 @@ export async function generateMetadata({params}){const {slug}=await params;const
 
 export default async function BlogPost({ params }) {
   const { slug } = await params;
-  const posts = exteriorPosts();
+  const posts = allPublishedPosts();
   const post = publicPost(slug);
   if (!post) notFound();
 
