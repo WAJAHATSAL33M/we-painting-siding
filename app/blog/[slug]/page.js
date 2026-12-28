@@ -2,7 +2,6 @@ import {withPageSeo} from '../../lib/page-seo';
 import {heroBanner} from '../../lib/hero-banner';
 import {blogHero} from '../../lib/blog-hero';
 import { notFound } from 'next/navigation';
-import QuoteForm from '../../components/quote-form';
 import { ArticleSchema } from '../../components/seo-jsonld';
 import { SiteHeader, SiteFooter } from '../../components/site-chrome';
 import { termSlug } from '../../lib/blog-taxonomy';
@@ -32,12 +31,12 @@ export default async function BlogPost({ params }) {
   return (
     <div className="approved-site wps-article-page">
       <a className="ah-skip" href="#main-content">Skip to content</a>
-      <SiteHeader quoteHref="#quote" />
+      <SiteHeader quoteHref="/contact#quote" />
       <main id="main-content" className="wps-article-main">
         <ArticleSchema post={post} />
         <article>
           <header className="wps-article-hero wps-banner-hero" style={heroBanner(await blogHero(post))}>
-            <div className="wps-article-frame wps-hero-quote-layout">
+            <div className="wps-article-frame wps-blog-hero-layout">
               <div className="wps-article-intro wps-hero-quote-copy">
                 <nav className="wps-article-breadcrumb" aria-label="Breadcrumb">
                   <a href="/blog">Blogs</a>
@@ -50,7 +49,6 @@ export default async function BlogPost({ params }) {
                 {post.excerpt && <p className="wps-article-excerpt">{post.excerpt}</p>}
                 <p className="wps-article-byline">We Paint Siding <span aria-hidden="true">·</span> {readingTime(post)} min read</p>
               </div>
-              <div className="wps-hero-quote-card" id="quote"><QuoteForm kind="service"/></div>
             </div>
           </header>
           <div className="wps-article-frame wps-article-body">
