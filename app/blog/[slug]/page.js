@@ -40,7 +40,7 @@ export default async function BlogPost({ params }) {
             <div className="wps-article-frame wps-hero-quote-layout">
               <div className="wps-article-intro wps-hero-quote-copy">
                 <nav className="wps-article-breadcrumb" aria-label="Breadcrumb">
-                  <a href="/blog">Blog</a>
+                  <a href="/blog">Blogs</a>
                   {post.category && <>
                     <span aria-hidden="true">/</span>
                     {isInteriorGuide(post) ? <span>{post.category}</span> : <a href={'/blog/category/' + termSlug(post.category)}>{post.category}</a>}
@@ -86,7 +86,7 @@ export default async function BlogPost({ params }) {
               </ul>
             </nav>
           )}
-          <a className="wps-article-back" href="/blog">← Back to the blog</a>
+          <a className="wps-article-back" href="/blog">← Back to Blogs</a>
         </div>
       </main>
       <SiteFooter />
