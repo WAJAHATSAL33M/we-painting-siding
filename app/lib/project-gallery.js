@@ -1,5 +1,6 @@
 import portfolio from '../data/drive-projects.json';
 import legacy from '../data/work-projects.json';
+import approved from '../data/approved-projects.json';
 
 const names = {
   siding: 'Siding', aluminum: 'Siding', wood: 'Siding', brick: 'Brick',
@@ -25,40 +26,21 @@ export const galleryProjects = arrangeWithEndpoints(
   'project-oakville-black-window-frame-repaint',
 );
 
-// Publish only the five explicitly identified projects approved for the preview.
-const previewDetails = [
-  {
-    id: 'project-guelph-black-siding-repaint', coverIndex: 3,
-    title: 'Black Siding Painting in Guelph',
-    description: 'This Guelph exterior siding repaint replaces the warm brown look with a striking black finish that contrasts with the original red brick. See the transformation from several angles.',
-  },
-  {
-    id: 'project-halton-hills-grey-siding-repaint', coverIndex: 1,
-    title: 'Grey Siding Painting in Halton Hills',
-    description: 'A charcoal-grey siding paint finish gives this Halton Hills home a contemporary look alongside its light brick exterior. Explore views of the house from the yard and driveway.',
-  },
-  {
-    id: 'project-milton-grey-siding-and-garage-refresh', coverIndex: 0,
-    title: 'Grey Siding Painting in Milton',
-    description: 'This Milton siding painting project brings a modern grey finish to the upper exterior, complementing the existing brick and neutral accents. The gallery shows the front and rear of the home.',
-  },
-  {
-    id: 'project-hamilton-brown-siding-repaint', coverIndex: 3,
-    title: 'Brown Siding Painting in Hamilton',
-    description: 'A rich brown siding paint finish complements the warm brickwork on this Hamilton home. View the exterior repaint from the front, sides and backyard.',
-  },
-  {
-    id: 'project-milton-siding-repaint', coverIndex: 0,
-    title: 'Dark Siding Painting in Milton',
-    description: 'Dark painted siding creates a bold contrast with white window accents and red brick on this Milton home. Explore the exterior from multiple viewpoints, including the front and garage area.',
-  },
-];
-
-export const previewProjects = previewDetails.map(({ id, coverIndex, ...details }) => {
-  const project = workProjects.find(entry => entry.id === id);
-  const { photos } = project;
-  return { ...project, ...details, categories: ['Siding'],
-    photos: [photos[coverIndex], ...photos.filter((_, index) => index !== coverIndex)] };
+// Publish only the numbered Drive projects. Keep the original WebP files and
+// retain the selected cover first, with every remaining approved photo in the dialog.
+export const approvedProjects = approved.map(({ id, photoOrder, folderNumber, ...details }) => {
+  const source = workProjects.find(project => project.id === id);
+  const photosBySrc = new Map(source.photos.map(photo => [photo.src, photo]));
+  return {
+    id,
+    ...details,
+    categories: Array.from(new Set(details.services.map(service => names[service]).filter(Boolean))),
+    photos: photoOrder.map((src, index) => ({
+      ...photosBySrc.get(src),
+      alt: details.title + (index === 0 ? ' — completed exterior' : ' — project view ' + (index + 1)),
+      imageTitle: details.title,
+    })),
+  };
 });
 
 // Order follows the numbered Drive folders (1–37); folder 38 is empty.

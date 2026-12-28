@@ -4,7 +4,7 @@ import QuoteForm from '../components/quote-form';
 import { SiteHeader, SiteFooter } from '../components/site-chrome';
 import { ComparisonGallery } from './comparison';
 import { ProjectGallery } from './project-gallery';
-import { galleryProjects, comparisons, previewProjects } from '../lib/project-gallery';
+import { galleryProjects, comparisons, approvedProjects } from '../lib/project-gallery';
 import '../approved-homepage.css';
 import './work.css';
 
@@ -34,7 +34,7 @@ export default function WorkPage() {
           <div className="wps-hero-quote-card" id="quote"><QuoteForm kind="service"/></div>
         </div>
       </section>
-      <ProjectGallery projects={previewProjects}/>
+      <ProjectGallery projects={approvedProjects}/>
       <section className="project-compare-section" id="comparisons" aria-labelledby="project-compare-title">
         <div className="ah-container">
           <h2 id="project-compare-title">Siding and Exterior Painting Before &amp; After</h2>

@@ -4,7 +4,7 @@ import Image from 'next/image';
 import { useImageSeo } from '../components/seo-image';
 import { useEffect, useRef, useState } from 'react';
 
-const pageSize = 12;
+const filterThreshold = 12;
 const cardSizes = '(max-width: 380px) 92vw, (max-width: 760px) 46vw, (max-width: 1720px) 31vw, 540px';
 
 export function ProjectPhoto({ photo, alt, title, priority = false, className, sizes = cardSizes, quality }) {
@@ -45,7 +45,6 @@ function ProjectDialog({ project, onClose }) {
 export function ProjectGallery({ projects }) {
   const [category, setCategory] = useState('');
   const [location, setLocation] = useState('');
-  const [limit, setLimit] = useState(pageSize);
   const [selected, setSelected] = useState(null);
 
   useEffect(() => {
@@ -59,7 +58,7 @@ export function ProjectGallery({ projects }) {
     return () => window.removeEventListener('hashchange', openLinkedProject);
   }, [projects]);
 
-  const showFilters = projects.length > pageSize;
+  const showFilters = projects.length > filterThreshold;
   const categories = [...new Set(projects.flatMap(project => project.categories ?? [project.category]))].filter(Boolean).sort();
   const locations = [...new Set(projects.map(project => project.location).filter(Boolean))].sort();
   const filtered = projects.filter(project =>
@@ -71,17 +70,17 @@ export function ProjectGallery({ projects }) {
     <div className="ah-container">
       <div className="project-gallery-title">
         <div><h2 id="project-gallery-title">Completed Siding and Exterior Painting Projects</h2><p>Explore real projects across Ontario. Select a project to see the full photo gallery.</p></div>
-        {showFilters && <label>Location<select value={location} onChange={event => { setLocation(event.target.value); setLimit(pageSize); }}>
+        {showFilters && <label>Location<select value={location} onChange={event => { setLocation(event.target.value); }}>
           <option value="">All locations</option>{locations.map(city => <option key={city}>{city}</option>)}
         </select></label>}
       </div>
       {showFilters && <div className="project-filters" aria-label="Project categories">
         {['', ...categories].map(value => <button type="button" key={value} aria-pressed={category === value}
-          onClick={() => { setCategory(value); setLimit(pageSize); }}>{value || 'All projects'}</button>)}
+          onClick={() => { setCategory(value); }}>{value || 'All projects'}</button>)}
       </div>}
       {!filtered.length && <p className="project-result" role="status">No projects match these filters.</p>}
       <div className="project-grid">
-        {filtered.slice(0, limit).map(project => {
+        {filtered.map(project => {
           const photo = project.photos?.[0] ?? project;
           const image = <ProjectPhoto photo={photo} alt={photo.alt || project.title} title={photo.imageTitle || project.title} quality={82} sizes="(max-width: 600px) 92vw, (max-width: 960px) 46vw, (max-width: 1760px) 31vw, 540px"/>;
           const details = <div className="project-card-copy">
@@ -96,7 +95,6 @@ export function ProjectGallery({ projects }) {
           </article>;
         })}
       </div>
-      {filtered.length > limit && <button className="ah-button project-more" type="button" onClick={() => setLimit(current => current + pageSize)}>Show more projects</button>}
     </div>
     {selected && <ProjectDialog key={selected.id} project={selected} onClose={() => setSelected(null)}/>}
   </section>;

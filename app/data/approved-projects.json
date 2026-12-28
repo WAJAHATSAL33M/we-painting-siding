@@ -1,0 +1,756 @@
+[
+  {
+    "folderNumber": 1,
+    "id": "project-ancaster-ancaster-exterior-refresh",
+    "location": "Ancaster",
+    "title": "Brick & Vinyl Siding Painting in Ancaster",
+    "services": [
+      "brick",
+      "siding",
+      "windows",
+      "trim"
+    ],
+    "description": "A lighter, coordinated exterior replaces the dated cream and yellow tones on this Ancaster property. The brick and vinyl siding painting project also includes the windows, soffits, fascia, eavestroughs and downspouts, giving the exterior a brighter, more consistent finish.",
+    "photoOrder": [
+      "/images/project-gallery/b20ef837ecca03e0f73216d07f1a.webp",
+      "/images/project-gallery/9b99b211f335d2112272b8a74edc.webp",
+      "/images/project-gallery/edf00a3e9f377ea232c8802b5328.webp",
+      "/images/project-gallery/32030a6c8c9b7cada300bba63cc6.webp",
+      "/images/project-gallery/f540bc90bc76926dd53796233acc.webp",
+      "/images/project-gallery/85e74a915302a7f6cd9ea820a4f5.webp",
+      "/images/project-gallery/cd1ed19821e963b9d16ed9120e55.webp",
+      "/images/project-gallery/fbff28042e6c82ee220ae0e1a32c.webp"
+    ]
+  },
+  {
+    "folderNumber": 2,
+    "id": "project-kitchener-kitchener-exterior-repaint",
+    "location": "Kitchener",
+    "title": "Vinyl Siding & Exterior Trim Painting in Kitchener",
+    "services": [
+      "siding",
+      "windows",
+      "trim"
+    ],
+    "description": "This Kitchener home had a dated pale-yellow exterior. Painting the vinyl siding in grey, along with the windows, soffits, fascia, eavestroughs and downspouts, creates a cohesive contrast with the architectural trim.",
+    "photoOrder": [
+      "/images/project-gallery/e4041d2a4ebf337359d4522e0f04.webp",
+      "/images/project-gallery/4b9b80617b108bd6a6d843763f36.webp",
+      "/images/project-gallery/f2632124f0b482530116e35fda9b.webp",
+      "/images/project-gallery/164864b441654739f7f461256083.webp",
+      "/images/project-gallery/3d6604364e64fa4585002fe53493.webp",
+      "/images/project-gallery/201d35974ae8d669322caca2d15a.webp",
+      "/images/project-gallery/847a5ed3cc55968593330d54c77f.webp",
+      "/images/project-gallery/136aeb8bd13e3908ea566ccf8780.webp",
+      "/images/project-gallery/468362d76960b0e505f1abfa235b.webp"
+    ]
+  },
+  {
+    "folderNumber": 3,
+    "id": "project-milton-siding-repaint",
+    "location": "Milton",
+    "title": "Dark Vinyl Siding Painting in Milton",
+    "services": [
+      "siding"
+    ],
+    "description": "The lighter vinyl siding on this Milton home was repainted in a deep charcoal tone. The dark finish highlights the white window surrounds and complements the existing red brick, refreshing the exterior without replacing the siding.",
+    "photoOrder": [
+      "/images/project-gallery/7484fbbc3a891f7d522765aadf4e.webp",
+      "/images/project-gallery/84da20c09e30a8e865c304b6add6.webp",
+      "/images/project-gallery/41eb21b58526a32acc76a9590b99.webp",
+      "/images/project-gallery/828d5de774381a0f9d3733b6c077.webp",
+      "/images/project-gallery/fb3f2ea32600d1ca94c22b96fbe9.webp",
+      "/images/project-gallery/cefa87f9c8b550a5595b2eca9653.webp",
+      "/images/project-gallery/e64e6e3c7f51da21568778ababc7.webp"
+    ]
+  },
+  {
+    "folderNumber": 4,
+    "id": "project-campbellville-campbellville-exterior-repaint",
+    "location": "Campbellville",
+    "title": "Vinyl Siding & Exterior Painting in Campbellville",
+    "services": [
+      "siding",
+      "windows",
+      "trim",
+      "garage",
+      "doors"
+    ],
+    "description": "This Campbellville exterior painting project brings the vinyl siding, windows, soffits, fascia, eavestroughs, downspouts, garage and doors into a coordinated colour scheme. The darker finish gives the traditional brick exterior a more unified appearance.",
+    "photoOrder": [
+      "/images/project-gallery/f92c3eba2e5f3d60578bad3bfd0d.webp",
+      "/images/project-gallery/385ed739a677ae1d0a548ecb4128.webp",
+      "/images/project-gallery/b46752dc9033ce2224fc1351c29b.webp",
+      "/images/project-gallery/34126030fcc9cf4d7539025daff7.webp",
+      "/images/project-gallery/d7a4a6c49fdcc8c04cb148047e27.webp"
+    ]
+  },
+  {
+    "folderNumber": 5,
+    "id": "project-hamilton-black-siding-repaint",
+    "location": "Hamilton",
+    "title": "Tricorn Black Vinyl Siding & Window Painting in Hamilton",
+    "services": [
+      "siding",
+      "windows"
+    ],
+    "description": "Dated light-coloured vinyl siding was refreshed with a Tricorn Black finish on this Hamilton home. The window painting complements the darker exterior, while the contrasting masonry helps define the architectural lines.",
+    "photoOrder": [
+      "/images/project-gallery/2abd02a7c657b6c032c60382e420.webp",
+      "/images/project-gallery/8614b400fa5af41f5826ec182677.webp",
+      "/images/project-gallery/40bce323d803ef3ab4f7f3539459.webp",
+      "/images/project-gallery/04157d1b08332351cc28025a8878.webp",
+      "/images/project-gallery/e82f29a91d2e3aae2b43e1c9cd71.webp",
+      "/images/project-gallery/a448376c93135686aa330c897084.webp",
+      "/images/project-gallery/8739ab2b5bf2e0e26223b31a686f.webp"
+    ]
+  },
+  {
+    "folderNumber": 6,
+    "id": "project-hamilton-hamilton-exterior-repaint",
+    "location": "Hamilton",
+    "title": "Aluminum Siding, Brick & Window Trim Painting in Hamilton",
+    "services": [
+      "aluminum",
+      "brick",
+      "windows"
+    ],
+    "description": "This Hamilton exterior repaint updates the older aluminum siding and brick with a crisp, light finish. Window trim painting completes the coordinated appearance, creating a brighter contrast with the darker roofline and garage details.",
+    "photoOrder": [
+      "/images/project-gallery/58cd6325be28bd43b392fa4ad71b.webp",
+      "/images/project-gallery/1042a07a57c36ef7cb19d41e2e4f.webp",
+      "/images/project-gallery/a0986f4b20863ff59aec25675f0c.webp",
+      "/images/project-gallery/b834b39ed39bddab7e99cd0e209a.webp",
+      "/images/project-gallery/68e2b972d5c4cdf7409b33713019.webp",
+      "/images/project-gallery/0b7f42d633a33627fc5d95391013.webp",
+      "/images/project-gallery/5930f2b56c0f795f868322e1158e.webp",
+      "/images/project-gallery/093a3e686354b74cc2206b9a5650.webp",
+      "/images/project-gallery/9e768bb6bb6803e02dede499a0aa.webp"
+    ]
+  },
+  {
+    "folderNumber": 7,
+    "id": "project-milton-charcoal-siding-repaint",
+    "location": "Milton",
+    "title": "Grey Aluminum Siding & Exterior Painting in Milton",
+    "services": [
+      "aluminum",
+      "windows",
+      "trim",
+      "garage",
+      "doors"
+    ],
+    "description": "Painting the dated, light-coloured aluminum siding of this Milton home in a rich grey gave it a refreshed exterior. The project also includes windows, soffits, fascia, eavestroughs, downspouts, garage and doors for a coordinated exterior.",
+    "photoOrder": [
+      "/images/project-gallery/971fb51d3228adc0a178669516a9.webp",
+      "/images/project-gallery/5464f6e01ecdb6d713aaff7cbba0.webp",
+      "/images/project-gallery/306fd47e403175ba6f0c7bc110db.webp",
+      "/images/project-gallery/6f2addea0bd461ae599265adb129.webp",
+      "/images/project-gallery/74cbacad99d7af1d8b4d5a89b61c.webp",
+      "/images/project-gallery/65e8188c3b941753269dbbf7a69c.webp",
+      "/images/project-gallery/98a56e7ff206f692571a8269195d.webp"
+    ]
+  },
+  {
+    "folderNumber": 8,
+    "id": "project-halton-hills-garage-exterior-repaint",
+    "location": "Norval",
+    "title": "Garage Wood Siding Staining & Window Trim Painting in Norval",
+    "services": [
+      "wood",
+      "windows",
+      "garage"
+    ],
+    "description": "Weathered wood siding on this Norval garage was refreshed with a solid stain. The coordinated window trim gives the timber-clad exterior a consistent appearance while retaining the character of its wood siding.",
+    "photoOrder": [
+      "/images/project-gallery/46e552cc1057521cb0624b7b768b.webp",
+      "/images/project-gallery/d4d3489d2d2496d824962bc36f74.webp",
+      "/images/project-gallery/ff25ec9b1c27fb3e74b7cb6aec70.webp",
+      "/images/project-gallery/daea2e12140f413878dc1732624c.webp",
+      "/images/project-gallery/134f77b5d405e2d682285606f5a3.webp",
+      "/images/project-gallery/90cd31f9f0aa57a2eee55e5853c7.webp"
+    ]
+  },
+  {
+    "folderNumber": 9,
+    "id": "project-georgetown-nixon-area-exterior-refresh",
+    "location": "Georgetown",
+    "title": "Window, Door & Exterior Trim Painting in Georgetown",
+    "services": [
+      "windows",
+      "garage",
+      "doors",
+      "trim"
+    ],
+    "description": "This Georgetown brick home received window, garage and door painting along with soffit, fascia and eavestrough painting. The dark exterior details create a striking contrast against the brick and bring the previously lighter trim into a cohesive palette.",
+    "photoOrder": [
+      "/images/project-gallery/8bc2c47152aa61109611134242e6.webp",
+      "/images/project-gallery/8e6223560493a50d77fa3f7b76e9.webp",
+      "/images/project-gallery/e4e8a300c4ab63680de84f6009c2.webp",
+      "/images/project-gallery/c8f9db529442a10941e422a90a39.webp",
+      "/images/project-gallery/3fc0b1c5e59a428cf73404b22158.webp",
+      "/images/project-gallery/9fe3f7600392f791e66819dd7376.webp",
+      "/images/project-gallery/4062019a93a46e1915283e88eee8.webp",
+      "/images/project-gallery/ab15370cef593ca26843b905f1f5.webp",
+      "/images/project-gallery/aa56caf5c1bb666dc04fd5e24062.webp"
+    ]
+  },
+  {
+    "folderNumber": 10,
+    "id": "project-inglewood-inglewood-exterior-refresh",
+    "location": "Inglewood",
+    "title": "Stucco Painting & Wood Siding Staining in Inglewood",
+    "services": [
+      "stucco",
+      "wood",
+      "windows",
+      "trim",
+      "garage",
+      "doors"
+    ],
+    "description": "Weathered wood siding and stucco surfaces on this Inglewood property were refreshed through staining and exterior painting. The project includes windows, soffits, fascia, eavestroughs, downspouts, garage and doors, bringing the building's varied exterior materials into a coordinated finish.",
+    "photoOrder": [
+      "/images/project-gallery/17d880ca4bfe281461e41d104210.webp",
+      "/images/project-gallery/8f4c416b69430cfdbbb7401a7dfd.webp",
+      "/images/project-gallery/c1d510298efb9affb0070e0e2409.webp",
+      "/images/project-gallery/d581a0696f4e07d80ebceebc7e52.webp",
+      "/images/project-gallery/7d89854154418d292970e838c205.webp",
+      "/images/project-gallery/dbb4246ea660c1009b0255b5f3bb.webp"
+    ]
+  },
+  {
+    "folderNumber": 11,
+    "id": "project-oakville-grey-exterior-repaint",
+    "location": "Oakville",
+    "title": "Vinyl Siding, Window Trim & Garage Door Painting in Oakville",
+    "services": [
+      "siding",
+      "windows",
+      "garage"
+    ],
+    "description": "This Oakville exterior was updated from its lighter, dated siding colour to a refined grey palette. Vinyl siding painting, window trim painting and garage door painting create a balanced finish alongside the existing brickwork.",
+    "photoOrder": [
+      "/images/project-gallery/bb05bc8bef7a7a8ac884e010eb8b.webp",
+      "/images/project-gallery/12e0377acc3cf36736af3f41dfaa.webp",
+      "/images/project-gallery/c4a3c598f41e528db9354ec0fdd5.webp",
+      "/images/project-gallery/e8ad94d2cb406d17a862494340fd.webp",
+      "/images/project-gallery/b456860256bbcc3154a359d0c003.webp",
+      "/images/project-gallery/d2badaea6c69ba45161e4de24b45.webp",
+      "/images/project-gallery/b402131475718cd367c24b7d0992.webp",
+      "/images/project-gallery/6ed5fb600bf74c4db52ea1aa53cc.webp",
+      "/images/project-gallery/9c698239a5c2f9200369afc1ad1d.webp"
+    ]
+  },
+  {
+    "folderNumber": 12,
+    "id": "project-burlington-brant-hills-exterior-repaint",
+    "location": "Burlington",
+    "title": "Wood Siding & Exterior Trim Painting in Brant Hills, Burlington",
+    "services": [
+      "wood",
+      "windows",
+      "trim"
+    ],
+    "description": "The wood siding on this Brant Hills home in Burlington was repainted in a deep blue tone. Window, soffit and fascia painting coordinate the exterior details, giving the wood-clad sections a distinctive contrast with the brick.",
+    "photoOrder": [
+      "/images/project-gallery/5863eecfa1bf11b9a7d71e8f1039.webp",
+      "/images/project-gallery/8c8001590299d7ddd6c162eaa601.webp",
+      "/images/project-gallery/69862223301507a14ae98bc3b91e.webp",
+      "/images/project-gallery/07c2e63a0762ab1276f7ef19c224.webp",
+      "/images/project-gallery/70fac596f42ac94a4ca8fbd1c62e.webp"
+    ]
+  },
+  {
+    "folderNumber": 13,
+    "id": "project-burlington-la-salle-exterior-repaint",
+    "location": "Burlington",
+    "title": "Exterior Brick Painting in La Salle, Burlington",
+    "services": [
+      "brick"
+    ],
+    "description": "This La Salle, Burlington project updates dated reddish-brown brick with a lighter painted finish. The exterior brick painting complements the dark siding above and gives the masonry a refreshed, consistent appearance.",
+    "photoOrder": [
+      "/images/project-gallery/4765e0ab87ae13fc0ce03161d486.webp",
+      "/images/project-gallery/aa40b0718d0723399825e7b584d5.webp",
+      "/images/project-gallery/43401fe4aa08328d07bd16c3e278.webp",
+      "/images/project-gallery/0e60af648d1332c16b7358634339.webp"
+    ]
+  },
+  {
+    "folderNumber": 14,
+    "id": "project-new-tecumseth-new-tecumseth-exterior-repaint",
+    "location": "New Tecumseth",
+    "title": "Vinyl Siding & Brick Painting in New Tecumseth",
+    "services": [
+      "siding",
+      "brick",
+      "windows",
+      "trim"
+    ],
+    "description": "This New Tecumseth exterior painting project pairs dark vinyl siding with contrasting painted brick. Windows, soffits, fascia, eavestroughs and downspouts are included for a coordinated finish across the different exterior materials.",
+    "photoOrder": [
+      "/images/project-gallery/ffff06c3a124db8a8a51477c80e3.webp",
+      "/images/project-gallery/0d8fae32b12fd9b5f4b77982464a.webp",
+      "/images/project-gallery/8a5d367847a2538cb30b06fe3cd0.webp",
+      "/images/project-gallery/16114a4e9b2670edb97f7cb619ec.webp",
+      "/images/project-gallery/7eeff47d265753cf7518f3669575.webp"
+    ]
+  },
+  {
+    "folderNumber": 15,
+    "id": "project-mississauga-white-brick-repaint",
+    "location": "Mississauga",
+    "title": "Brick, Vinyl Siding & Exterior Painting in Mississauga",
+    "services": [
+      "brick",
+      "siding",
+      "windows",
+      "trim",
+      "garage",
+      "doors"
+    ],
+    "description": "The dated brown brick and lighter siding on this Mississauga house were refreshed with a bright, coordinated exterior colour scheme. Brick and vinyl siding painting, windows, soffits, fascia, eavestroughs, downspouts, garage and doors form the scope of the transformation.",
+    "photoOrder": [
+      "/images/project-gallery/f1020291a7413eb4161ebfdd4e08.webp",
+      "/images/project-gallery/cb91678c78d4fe2c4a69a6d72861.webp",
+      "/images/project-gallery/d56ec480173f410d49cf3a8b592b.webp",
+      "/images/project-gallery/113871fd8d43ba9ad379ce7056dd.webp",
+      "/images/project-gallery/ce5d8dd962453e9c6cbec7dda41a.webp",
+      "/images/project-gallery/8d4989c1731dec23bce00efdbf4f.webp"
+    ]
+  },
+  {
+    "folderNumber": 16,
+    "id": "project-acton-siding-repaint",
+    "location": "Acton",
+    "title": "Aluminum Siding Painting in Acton",
+    "services": [
+      "aluminum"
+    ],
+    "description": "A dark grey aluminum siding finish refreshes this Acton home and complements the existing red brick. The siding painting gives the upper exterior a consistent colour while retaining the character of the original house.",
+    "photoOrder": [
+      "/images/project-gallery/56db68d5346425ac6f23c3a36a3d.webp",
+      "/images/project-gallery/14f91392c6cc97512149ec7b5fcd.webp",
+      "/images/project-gallery/8b1c9ea6553ecf17da25fb773998.webp"
+    ]
+  },
+  {
+    "folderNumber": 17,
+    "id": "project-burlington-black-siding-exterior-refresh",
+    "location": "Burlington",
+    "title": "Vinyl Siding, Windows & Garage Trim Painting in Burlington",
+    "services": [
+      "siding",
+      "windows",
+      "garage",
+      "trim"
+    ],
+    "description": "Lighter, dated vinyl siding on this Burlington home was refreshed with a darker blue-grey finish. Window and garage trim painting coordinates the exterior accents with the siding and existing brick.",
+    "photoOrder": [
+      "/images/project-gallery/b31126ab0365fe74dc4c6de3f819.webp",
+      "/images/project-gallery/92fe0be832f1c750645b42e0b171.webp",
+      "/images/project-gallery/226f068fb4a39412b3631eaa08b4.webp",
+      "/images/project-gallery/4b2bd6c6339c9f8113ddfaaf9927.webp",
+      "/images/project-gallery/671e72ee5c7649598ea373eae284.webp",
+      "/images/project-gallery/ef2787a998f4719c6fb1a4a41847.webp",
+      "/images/project-gallery/2522b36d7d936e214261a25cb309.webp",
+      "/images/project-gallery/8886eaab2ef2e35d080336278124.webp",
+      "/images/project-gallery/bcee387d13c56b44fed3cad668ac.webp",
+      "/images/project-gallery/5e571d94ea4a583d948b5147281d.webp",
+      "/images/project-gallery/1f0ec5139952daf8d82c5549068a.webp",
+      "/images/project-gallery/158439b5202f8f4e7245b491f455.webp"
+    ]
+  },
+  {
+    "folderNumber": 18,
+    "id": "project-vaughan-concord-exterior-repaint",
+    "location": "Vaughan",
+    "title": "Eavestrough & Downspout Painting in Concord, Vaughan",
+    "services": [
+      "trim"
+    ],
+    "description": "This Concord property in Vaughan received eavestrough and downspout painting to coordinate the roofline and drainage accents with the brick exterior. The dark finish provides a clean, consistent contrast without changing the masonry.",
+    "photoOrder": [
+      "/images/project-gallery/86f79f4e189c6af665eca682bd36.webp",
+      "/images/project-gallery/4cb2ca5691b30e7772f4af2527c2.webp",
+      "/images/project-gallery/d92b8fe7941834a5d7b8ed02fe42.webp",
+      "/images/project-gallery/87f9857f8c5806349a08f3953a52.webp",
+      "/images/project-gallery/147b1fe3258e4aaf7d603fc11731.webp"
+    ]
+  },
+  {
+    "folderNumber": 19,
+    "id": "project-belfountain-belfountain-exterior-refresh",
+    "location": "Belfountain",
+    "title": "Aluminum Siding Painting in Belfountain",
+    "services": [
+      "aluminum"
+    ],
+    "description": "The older pale-green aluminum siding on this Belfountain property was refreshed with a cool blue-grey finish. Painting the aluminum siding gives the exterior a cohesive appearance that suits its wooded setting.",
+    "photoOrder": [
+      "/images/project-gallery/ddce9186fec07a249c68c41a966c.webp",
+      "/images/project-gallery/1317ebc1ab6cb0aef725008da7b1.webp",
+      "/images/project-gallery/44714aea79d5e064ec24aba4735b.webp",
+      "/images/project-gallery/16112863da365c92a71df6253a1b.webp",
+      "/images/project-gallery/27c79cc8a48489e7a8ef55af57f2.webp",
+      "/images/project-gallery/2da73170a12a1d23b4f6e1f057c8.webp",
+      "/images/project-gallery/a4d28051695bee45a6261d458757.webp",
+      "/images/project-gallery/8a9baf1d7ca68a45396acd2d1575.webp"
+    ]
+  },
+  {
+    "folderNumber": 20,
+    "id": "project-milton-grey-siding-exterior-repaint",
+    "location": "Milton",
+    "title": "Vinyl Siding & Exterior Trim Painting in Milton",
+    "services": [
+      "siding",
+      "windows",
+      "trim",
+      "garage",
+      "doors"
+    ],
+    "description": "This Milton home received a darker grey vinyl siding finish in place of its dated light colour. The windows, soffits, fascia, eavestroughs, downspouts, garage and doors were included to create a coordinated exterior colour scheme.",
+    "photoOrder": [
+      "/images/project-gallery/79d0102bbc9923f911f8eeb37e72.webp",
+      "/images/project-gallery/cb2f027922ab4089e639a4c33152.webp",
+      "/images/project-gallery/734f2c0894168476b01859a8d4bf.webp",
+      "/images/project-gallery/e1a9c0eb21dd3d94a504f614c3dd.webp",
+      "/images/project-gallery/8c61b17a286b7b9ea009555e3901.webp",
+      "/images/project-gallery/11d6ff264d9106c052a126963c0d.webp",
+      "/images/project-gallery/dbcb8da0763eb87e869347eaab15.webp",
+      "/images/project-gallery/6382e91920ba1417dc221c0b8b59.webp",
+      "/images/project-gallery/cab7d7035fb9758371921fc56cfc.webp",
+      "/images/project-gallery/3a2b775a088fe6fb667889c3f43c.webp"
+    ]
+  },
+  {
+    "folderNumber": 21,
+    "id": "project-georgetown-black-exterior-repaint",
+    "location": "Georgetown",
+    "title": "Dark Vinyl Siding & Exterior Painting in Georgetown",
+    "services": [
+      "siding",
+      "windows",
+      "trim",
+      "garage",
+      "doors"
+    ],
+    "description": "The contrast between the original light vinyl siding and the new dark finish is visible on this Georgetown home. The exterior painting project includes windows, soffits, fascia, eavestroughs, downspouts, garage and doors to unify the surrounding details.",
+    "photoOrder": [
+      "/images/project-gallery/bf9bd11f79515609854923b48b2f.webp",
+      "/images/project-gallery/46ebf7dae74b3d53154f0f0bc74d.webp",
+      "/images/project-gallery/156c12c0d80ca84f4e747b452613.webp",
+      "/images/project-gallery/2fd828b6e7b6a283bdb8708813e9.webp"
+    ]
+  },
+  {
+    "folderNumber": 22,
+    "id": "project-acton-blue-siding-repaint",
+    "location": "Acton",
+    "title": "Blue Aluminum Siding Painting in Acton",
+    "services": [
+      "aluminum"
+    ],
+    "description": "This Acton aluminum siding painting project gives the house a vivid blue exterior in contrast with its lighter previous siding. The finished colour highlights the siding's horizontal lines and complements the surrounding property.",
+    "photoOrder": [
+      "/images/project-gallery/e55ce8cf6fe2b037718e8073382d.webp",
+      "/images/project-gallery/bd065df204911fbb8f10e1aaaf24.webp",
+      "/images/project-gallery/9fef8a94b514f78eeeee85964f12.webp",
+      "/images/project-gallery/bc226a6a6291c2e8c075c9ba4342.webp",
+      "/images/project-gallery/0ef92b8b7d2ca1d02ee7fa6e034a.webp"
+    ]
+  },
+  {
+    "folderNumber": 23,
+    "id": "project-fergus-blue-exterior-refresh",
+    "location": "Fergus",
+    "title": "Brick, Vinyl Siding & Exterior Trim Painting in Fergus",
+    "services": [
+      "brick",
+      "siding",
+      "windows",
+      "trim"
+    ],
+    "description": "This Fergus exterior painting project refreshes the dated exterior with a deep blue siding finish and contrasting painted brick. Windows, soffits, fascia, eavestroughs and downspouts are included for a coordinated result.",
+    "photoOrder": [
+      "/images/project-gallery/a7294ca1856a23e51750c17daad3.webp",
+      "/images/project-gallery/c62d3917b52836906d2e98a41450.webp",
+      "/images/project-gallery/bbc447f0071e9e986af986b3b9f3.webp",
+      "/images/project-gallery/fde6b01043886a531e3ca1d9e8ea.webp"
+    ]
+  },
+  {
+    "folderNumber": 24,
+    "id": "project-halton-hills-grey-siding-repaint",
+    "location": "Georgetown",
+    "title": "Aluminum Siding & Exterior Trim Painting in Georgetown",
+    "services": [
+      "aluminum",
+      "windows",
+      "trim"
+    ],
+    "description": "The aluminum siding on this Georgetown home received a coordinated grey finish. Window, soffit, fascia, eavestrough and downspout painting completes the exterior accents, complementing the existing masonry.",
+    "photoOrder": [
+      "/images/project-gallery/7a367f1d3bd3a069c607ec0ab0ab.webp",
+      "/images/project-gallery/28717cf78f9bdcf35e386d3fc5c0.webp",
+      "/images/project-gallery/8efc0237a1fb3cf15ade176800e9.webp",
+      "/images/project-gallery/4d24303769cc2ee209859b55571c.webp"
+    ]
+  },
+  {
+    "folderNumber": 25,
+    "id": "project-halton-hills-cream-exterior-repaint",
+    "location": "Georgetown",
+    "title": "Window, Garage Door & Roofline Painting in Georgetown",
+    "services": [
+      "windows",
+      "garage",
+      "doors",
+      "trim"
+    ],
+    "description": "This Georgetown exterior trim project includes windows, garage and doors, soffits, fascia, eavestroughs and downspouts. The coordinated cream-coloured accents complement the existing brick and give the exterior details a refreshed appearance.",
+    "photoOrder": [
+      "/images/project-gallery/b50274b36439c8f47d8abfc807ae.webp",
+      "/images/project-gallery/5393be286bf24c17697f28eaf436.webp",
+      "/images/project-gallery/a9c36b001ea95a7e7c27a844ce0f.webp",
+      "/images/project-gallery/fb474255ed0132bcd376818cc0f9.webp",
+      "/images/project-gallery/eba913b68716aa9d36800480ba8b.webp"
+    ]
+  },
+  {
+    "folderNumber": 26,
+    "id": "project-georgetown-garage-repaint",
+    "location": "Georgetown",
+    "title": "Vinyl Siding & Exterior Painting in Georgetown",
+    "services": [
+      "siding",
+      "windows",
+      "trim",
+      "garage",
+      "doors"
+    ],
+    "description": "This Georgetown home received vinyl siding painting together with windows, soffits, fascia, eavestroughs, downspouts, garage and doors. The darker exterior accents bring the siding and roofline into a cohesive palette against the original brick.",
+    "photoOrder": [
+      "/images/project-gallery/52668c34f8017f19b52c5c137de8.webp",
+      "/images/project-gallery/39e99a505657df3ad933f92e1fc1.webp",
+      "/images/project-gallery/d8d7f3d34928675f0041ced0b801.webp",
+      "/images/project-gallery/221a5b932c5061af4b93de964195.webp",
+      "/images/project-gallery/2bb12efa214cc2223c368ecfd8c5.webp"
+    ]
+  },
+  {
+    "folderNumber": 27,
+    "id": "project-glen-williams-exterior-refresh-with-red-entry-door",
+    "location": "Glen Williams",
+    "title": "Wood Siding Staining & Door Painting in Glen Williams",
+    "services": [
+      "wood",
+      "garage",
+      "doors"
+    ],
+    "description": "This Glen Williams, Halton Hills project refreshes the wood siding with a dark stain, complemented by garage and door painting. The red entry door adds a distinct colour accent against the dark siding and natural stonework.",
+    "photoOrder": [
+      "/images/project-gallery/a2bc0ae4b5cbd9c59c9348044e6b.webp",
+      "/images/project-gallery/6bdfab34781f81ebbce14f96ba47.webp",
+      "/images/project-gallery/152e7a05820d547438c5a356042b.webp",
+      "/images/project-gallery/3b248f6a439083e94f14df212bd3.webp",
+      "/images/project-gallery/89152f7b438e80cd37ae305d2c6e.webp"
+    ]
+  },
+  {
+    "folderNumber": 28,
+    "id": "project-oakville-brown-siding-repaint",
+    "location": "Oakville",
+    "title": "Vinyl Siding & Eavestrough Painting in Oakville",
+    "services": [
+      "siding",
+      "trim"
+    ],
+    "description": "The lighter, dated vinyl siding on this Oakville property was repainted in a deeper neutral tone. Soffit, fascia, eavestrough and downspout painting coordinate the roofline details with the siding and existing brick.",
+    "photoOrder": [
+      "/images/project-gallery/f099e42e512c0760ccbc2bcf8010.webp",
+      "/images/project-gallery/dfd665e7284717c2f5994189e0fc.webp",
+      "/images/project-gallery/f157140e529daa7a357ed842d26b.webp",
+      "/images/project-gallery/f9ca6db58c4d04c79e7fed7ae118.webp",
+      "/images/project-gallery/93ff28df744c3cf46c47f1d33828.webp"
+    ]
+  },
+  {
+    "folderNumber": 29,
+    "id": "project-milton-grey-siding-and-garage-refresh",
+    "location": "Milton",
+    "title": "Aluminum Siding & Exterior Trim Painting in Milton",
+    "services": [
+      "aluminum",
+      "windows",
+      "trim"
+    ],
+    "description": "This Milton aluminum siding repaint refreshes the exterior with contrasting grey and neutral tones. Window, soffit, fascia, eavestrough and downspout painting coordinates the surrounding accents for a consistent appearance.",
+    "photoOrder": [
+      "/images/project-gallery/7757b15b9e7cfc39805b5c4d7ee0.webp",
+      "/images/project-gallery/d71a33e5e85e4e9734fe89b04169.webp",
+      "/images/project-gallery/89c76394a036e5b415cfe377dbe9.webp",
+      "/images/project-gallery/e648483582f906208b8aae422628.webp",
+      "/images/project-gallery/33736c4fc6ba072a70eb29e7c9c4.webp"
+    ]
+  },
+  {
+    "folderNumber": 30,
+    "id": "project-brisbane-brisbane-exterior-refresh",
+    "location": "Brisbane",
+    "title": "Vinyl Siding & Shed Painting in Brisbane",
+    "services": [
+      "siding"
+    ],
+    "description": "This Brisbane exterior painting project includes the home's vinyl siding and the detached shed. Light, coordinated finishes give both structures a refreshed appearance while complementing the existing roof and exterior details.",
+    "photoOrder": [
+      "/images/project-gallery/d23b8b3acb7278c79ee1834968ec.webp",
+      "/images/project-gallery/4cc4178d46fb31dd5350cf748d05.webp",
+      "/images/project-gallery/51a0fae262bf77354c5a6547e86d.webp",
+      "/images/project-gallery/a695bdb7adf089ed962cc7980425.webp",
+      "/images/project-gallery/03f8a7dd3e3971239524555ad257.webp",
+      "/images/project-gallery/b79cedb4b236b6c7493e9711cb56.webp",
+      "/images/project-gallery/9d286ec600f564547ec872267ea1.webp",
+      "/images/project-gallery/d70c65198bf8315f414011623f50.webp"
+    ]
+  },
+  {
+    "folderNumber": 31,
+    "id": "project-milton-stucco-exterior-repaint",
+    "location": "Milton",
+    "title": "Exterior Stucco Painting in Milton",
+    "services": [
+      "stucco"
+    ],
+    "description": "The older stucco exterior on this Milton home was refreshed with a light, neutral paint finish. The stucco painting brightens the textured surfaces and complements the surrounding architectural trim and established landscaping.",
+    "photoOrder": [
+      "/images/project-gallery/07e68a0f1e46ba02dadad7b77ca8.webp",
+      "/images/project-gallery/399beb14db72fb0c9d66153a7607.webp",
+      "/images/project-gallery/4c055c59a30f1ac55f2fdffc1801.webp",
+      "/images/project-gallery/519a0dbee3997cb759fe0f1262ac.webp",
+      "/images/project-gallery/a2be91c65dc9389b205c6f7dbb69.webp"
+    ]
+  },
+  {
+    "folderNumber": 32,
+    "id": "project-acton-brick-home-exterior-refresh",
+    "location": "Acton",
+    "title": "Window, Garage Door & Exterior Trim Painting in Acton",
+    "services": [
+      "windows",
+      "garage",
+      "trim"
+    ],
+    "description": "This Acton brick property received window, garage door, soffit, fascia, eavestrough and downspout painting. The refreshed dark exterior accents contrast with the original red brick and create a coordinated finish around the house.",
+    "photoOrder": [
+      "/images/project-gallery/2d1546e23d5685e226af9d6761ec.webp",
+      "/images/project-gallery/085eafab0d4d6040f6ac14b2f7d8.webp",
+      "/images/project-gallery/bffe3d4d7d25147feb82ad59243b.webp",
+      "/images/project-gallery/7eb83dae7ec3c7228665a4b275c1.webp",
+      "/images/project-gallery/d2bf513f90ca78073d79aa025fad.webp",
+      "/images/project-gallery/1bb1d622258d5d3b4aca6bd1bb85.webp",
+      "/images/project-gallery/eec5f7876ad65f9b7bc53530e705.webp"
+    ]
+  },
+  {
+    "folderNumber": 33,
+    "id": "project-oakville-grey-siding-repaint",
+    "location": "Oakville",
+    "title": "Grey Aluminum Siding Painting in Oakville",
+    "services": [
+      "aluminum"
+    ],
+    "description": "This Oakville project updates the dated beige aluminum siding with a modern grey finish. Painting the aluminum siding creates a clear contrast against the existing brick and white garage door without replacing the siding.",
+    "photoOrder": [
+      "/images/project-gallery/a88e3152c658e81edf00a9b3cf63.webp",
+      "/images/project-gallery/58290fc17a81ebc99209abedb810.webp",
+      "/images/project-gallery/16ec9ef0048cb207cb317249d468.webp",
+      "/images/project-gallery/8131c9f4d82e8cbb767c0cf88638.webp",
+      "/images/project-gallery/b08e1743c7815cee5133e5aa63a7.webp",
+      "/images/project-gallery/c63328dc59e18c3fcd1f04334667.webp",
+      "/images/project-gallery/aafda2171c0b7819fae714c1c75a.webp",
+      "/images/project-gallery/0319c4b0f87899b922dfc017473d.webp",
+      "/images/project-gallery/59582d881579f4f06091f7cbf9c5.webp",
+      "/images/project-gallery/02d3873fb9760fe1c67d09899c7e.webp"
+    ]
+  },
+  {
+    "folderNumber": 34,
+    "id": "project-mississauga-garage-door-and-exterior-trim-repaint",
+    "location": "Mississauga",
+    "title": "Window, Garage Door & Eavestrough Painting in Mississauga",
+    "services": [
+      "windows",
+      "garage",
+      "trim"
+    ],
+    "description": "The exterior trim on this Mississauga brick home was refreshed with dark window and garage door accents. Soffit, fascia, eavestrough and downspout painting coordinates the formerly lighter details with the new exterior colour scheme.",
+    "photoOrder": [
+      "/images/project-gallery/1bc22cc1782d66f2830d4b9b8f53.webp",
+      "/images/project-gallery/987388fa9d24b324b6ae18719095.webp",
+      "/images/project-gallery/11492451ecfb55d0fb8c1b9d8f8e.webp",
+      "/images/project-gallery/da2ad421ac7f0f0bdbb06b246601.webp",
+      "/images/project-gallery/f2425b9c9997ed6b034756d3cefb.webp",
+      "/images/project-gallery/7b0d0002f0ceaec2c72744f6df03.webp",
+      "/images/project-gallery/e0eefbdb4559b117949c10c05b14.webp",
+      "/images/project-gallery/eafa720a36e4845329124c423110.webp"
+    ]
+  },
+  {
+    "folderNumber": 35,
+    "id": "project-grimsby-blue-exterior-repaint",
+    "location": "Grimsby",
+    "title": "Blue Aluminum Siding Painting in Grimsby",
+    "services": [
+      "aluminum"
+    ],
+    "description": "This Grimsby aluminum siding painting project features a rich blue finish contrasted with white window surrounds. The siding refresh gives the exterior a distinctive and consistent colour across the visible elevations.",
+    "photoOrder": [
+      "/images/project-gallery/fd1e51a066f11099ed3819965d51.webp",
+      "/images/project-gallery/3c8b6fd75f52e9c4e8cba44dce39.webp",
+      "/images/project-gallery/04efbffd5787d79e8108c1c385d4.webp"
+    ]
+  },
+  {
+    "folderNumber": 36,
+    "id": "project-erin-building-exterior-repaint",
+    "location": "Erin",
+    "title": "Commercial Vinyl Siding & Brick Painting in Erin",
+    "services": [
+      "siding",
+      "brick",
+      "windows",
+      "trim",
+      "commercial"
+    ],
+    "description": "This Erin building's dated light exterior was refreshed with a coordinated grey finish. The commercial exterior painting project includes vinyl siding, brick, windows, soffits, fascia, eavestroughs and downspouts, bringing the different surfaces into a consistent palette.",
+    "photoOrder": [
+      "/images/project-gallery/6bc3b713d2a4e760df2a0047aaed.webp",
+      "/images/project-gallery/075a260b733f7f262abc7151609b.webp",
+      "/images/project-gallery/0d613ffefc5c9db2f33792785826.webp",
+      "/images/project-gallery/2d28192a48476d1da4047a90b745.webp",
+      "/images/project-gallery/c2412df36296b044b8d9e0853fe3.webp",
+      "/images/project-gallery/74c3f5ab8c9f650470e20425bafb.webp",
+      "/images/project-gallery/dbd2216be468215f886b8bf9f948.webp"
+    ]
+  },
+  {
+    "folderNumber": 38,
+    "id": "project-glen-williams-white-siding-repaint",
+    "location": "Glen Williams",
+    "title": "Aluminum Siding & Exterior Trim Painting in Glen Williams",
+    "services": [
+      "aluminum",
+      "trim"
+    ],
+    "description": "This Glen Williams, Halton Hills home received aluminum siding painting together with soffit, fascia, eavestrough and downspout painting. The light exterior finish coordinates the siding and roofline, complementing the existing brick and surrounding landscaping.",
+    "photoOrder": [
+      "/images/project-gallery/5add8b8abf6825e2c4eb147a7111.webp",
+      "/images/project-gallery/f20e4ef33a2e48e43103301f12bb.webp",
+      "/images/project-gallery/12ddb8932cab31ffd044883654a0.webp",
+      "/images/project-gallery/61289a74e21659a32f0bd7647004.webp",
+      "/images/project-gallery/72aab87e8a274a7a1f754c8add23.webp"
+    ]
+  }
+]
