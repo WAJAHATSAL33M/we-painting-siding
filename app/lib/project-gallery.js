@@ -61,11 +61,11 @@ export const previewProjects = previewDetails.map(({ id, coverIndex, ...details 
     photos: [photos[coverIndex], ...photos.filter((_, index) => index !== coverIndex)] };
 });
 
-// Only the 37 user-supplied Drive pairs belong in the comparison gallery.
-// Reverse the Drive listing by pair, with the requested Oakville/Acton endpoints.
-const comparisonOrder = [4, 71, 73, 70, 67, 65, 64, 61, 59, 57, 56, 53, 51, 50,
-  46, 43, 41, 39, 38, 35, 33, 31, 29, 27, 25, 23, 22, 19, 17, 15,
-  12, 11, 9, 8, 6, 2, 47];
+// Order follows the numbered Drive folders (1–37); folder 38 is empty.
+// Keep the existing before/after pairs and location-only card labels.
+const comparisonOrder = [71, 17, 41, 9, 51, 11, 59, 47, 8, 65, 4, 22,
+  67, 53, 43, 23, 73, 50, 6, 56, 38, 39, 46, 57,
+  64, 31, 12, 70, 2, 15, 27, 35, 33, 19, 29, 61, 25];
 
 const driveComparisons = new Map(portfolio.comparisons.map(pair => [pair.id, pair]));
 export const comparisons = comparisonOrder.map(number => driveComparisons.get('comparison-' + number));
