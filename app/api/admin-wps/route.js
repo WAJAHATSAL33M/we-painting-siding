@@ -1,5 +1,6 @@
 import { termSlug } from '../../lib/blog-taxonomy';
 import sanitizeHtml from 'sanitize-html';
+import { parseScheduleLocal } from '../../lib/blog-schedule';
 import { adminCookie, isWpsAdmin } from '../../lib/wps-admin-auth';
 import { getPosts, wpsStore } from '../../lib/wps-store';
 
@@ -79,7 +80,7 @@ export async function POST(request) {
   post.tags = [...new Map(tags.map(tag => [termSlug(tag), tag.trim()])).values()];
   if (post.category && !termSlug(post.category)) return fail('Enter a valid category.');
   if (!post.title || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(post.slug)) return fail('Enter a title and a valid URL slug.');
-  if (!['draft', 'published'].includes(data.status)) return fail('Choose a valid publication status.');
+  if (!['draft', 'published', 'scheduled'].includes(data.status)) return fail('Choose a valid publication status.');
   if (post.image && !/^\/blog-media\/[a-f0-9-]{36}$/.test(post.image) && !/^\/images\/[a-z0-9_./-]+\.(?:png|jpe?g|webp|avif)$/i.test(post.image)) return fail('Upload a featured image or use an existing site image.');
   if (post.image && !post.alt) return fail('Enter alt text for the featured image.');
   if (post.image.includes('..')) return fail('Use an existing site image path.');
@@ -94,17 +95,30 @@ export async function POST(request) {
     allowedSchemes: ['http','https','mailto','tel'],
     allowProtocolRelative: false,
   });
-  if (data.status === 'published' && (!post.category || !post.excerpt || !sanitizeHtml(post.html, { allowedTags: [], allowedAttributes: {} }).trim())) {
+  if (data.status !== 'draft' && (!post.category || !post.excerpt || !sanitizeHtml(post.html, { allowedTags: [], allowedAttributes: {} }).trim())) {
     return fail('Add a category, excerpt and article content before publishing.');
   }
   if (db.prepare('SELECT id FROM posts WHERE slug = ? AND id != ?').get(post.slug, id || 0)) return fail('That URL slug is already in use.', 409);
+  let scheduledAt = null;
+  if (data.status === 'scheduled') {
+    if (id && db.prepare('SELECT status FROM posts WHERE id = ?').get(id)?.status === 'published') {
+      return fail('This post is already published. Move it to draft before scheduling it again.', 409);
+    }
+    try { scheduledAt = parseScheduleLocal(data.scheduleLocal); }
+    catch (error) { return fail(error.message); }
+    if (scheduledAt <= Date.now()) return fail('Choose a publication date and time in the future.');
+  }
+  const storedStatus = data.status === 'scheduled' ? 'draft' : data.status;
+  const resultPost = { ...post, status: data.status, scheduledAt: scheduledAt === null ? null : new Date(scheduledAt).toISOString() };
   post.updated = new Date().toISOString().slice(0, 10);
+  resultPost.updated = post.updated;
   post.service ||= '/contact';
+  resultPost.service = post.service;
   const json = JSON.stringify(post);
   if (id) {
-    const result = db.prepare('UPDATE posts SET slug = ?, status = ?, data = ? WHERE id = ?').run(post.slug, data.status, json, id);
-    return result.changes ? reply({ id, ...post, status: data.status }) : fail('Post not found.', 404);
+    const result = db.prepare('UPDATE posts SET slug = ?, status = ?, data = ?, scheduled_at = ? WHERE id = ?').run(post.slug, storedStatus, json, scheduledAt, id);
+    return result.changes ? reply({ id, ...resultPost }) : fail('Post not found.', 404);
   }
-  const result = db.prepare('INSERT INTO posts (slug, status, data) VALUES (?, ?, ?)').run(post.slug, data.status, json);
-  return reply({ id: Number(result.lastInsertRowid), ...post, status: data.status });
+  const result = db.prepare('INSERT INTO posts (slug, status, data, scheduled_at) VALUES (?, ?, ?, ?)').run(post.slug, storedStatus, json, scheduledAt);
+  return reply({ id: Number(result.lastInsertRowid), ...resultPost });
 }

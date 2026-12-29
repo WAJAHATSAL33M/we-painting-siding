@@ -2,9 +2,10 @@
 
 import MediaLibrary, { MediaPicker } from './media-library';
 import DOMPurify from 'dompurify';
+import { formatSchedule, scheduleLocalValue } from '../lib/blog-schedule';
 import { useCallback, useEffect, useRef, useState } from 'react';
 
-const emptyPost = { title:'', slug:'', category:'', excerpt:'', seoTitle:'', seoDescription:'', image:'', alt:'', service:'', html:'', status:'draft' };
+const emptyPost = { title:'', slug:'', category:'', excerpt:'', seoTitle:'', seoDescription:'', image:'', alt:'', service:'', html:'', status:'draft', scheduledAt:null };
 const statusOptions = ['new', 'in progress', 'closed'];
 const controls = [
   ['bold','Bold','B'], ['italic','Italic','I'], ['underline','Underline','U'], ['strikeThrough','Strikethrough','S'],
@@ -30,6 +31,8 @@ async function api(data) {
 function Editor({ post, onSave, onBack, busy, categories, tags }) {
   const [form,setForm] = useState(() => ({...emptyPost,...post}));
   const [mode,setMode] = useState('visual');
+  const [scheduleLocal,setScheduleLocal] = useState(() => scheduleLocalValue(post.scheduledAt));
+  useEffect(() => { setScheduleLocal(scheduleLocalValue(post.scheduledAt)); }, [post.scheduledAt]);
   const [link,setLink] = useState('');
   const [tagText,setTagText] = useState((post.tags ?? []).join(', '));
   const [inlineAlt,setInlineAlt] = useState('');
@@ -92,7 +95,7 @@ function Editor({ post, onSave, onBack, busy, categories, tags }) {
   }
 
   function save(status) {
-    onSave({...form, html, status, tags:tagText.split(',').map(tag=>tag.trim()).filter(Boolean)});
+    onSave({...form, html, status, scheduleLocal:status==='scheduled'?scheduleLocal:undefined, tags:tagText.split(',').map(tag=>tag.trim()).filter(Boolean)});
   }
 
   const field = (label,key,placeholder) => <label>{label}<input value={form[key]} onChange={e=>update(key,e.target.value)} placeholder={placeholder}/></label>;
@@ -133,10 +136,17 @@ function Editor({ post, onSave, onBack, busy, categories, tags }) {
         <label>Excerpt<textarea rows={3} value={form.excerpt} maxLength={500} onChange={e=>update('excerpt',e.target.value)}/></label>
       </div>
       <aside className="wps-meta" aria-label="Post settings">
-        <section className="wps-panel"><h2>Publish</h2><p><span className={'wps-badge '+post.status}>{post.status}</span></p>
+        <section className="wps-panel wps-publish"><h2>Publish</h2><p><span className={'wps-badge '+post.status}>{post.status}</span></p>
           {post.status==='published'
             ? <><button type="button" className="wps-primary" disabled={busy} onClick={()=>save('published')}>Update published post</button><button type="button" className="wps-secondary" disabled={busy} onClick={()=>save('draft')}>Unpublish to draft</button></>
-            : <><button type="button" className="wps-primary" disabled={busy} onClick={()=>save('published')}>Publish post</button><button type="button" className="wps-secondary" disabled={busy} onClick={()=>save('draft')}>Save draft</button></>}
+            : <>
+              {post.status==='scheduled'&&<p className="wps-schedule-current">Scheduled for <strong>{formatSchedule(post.scheduledAt)}</strong></p>}
+              <label>Publication date and time<input type="datetime-local" value={scheduleLocal} onChange={e=>setScheduleLocal(e.target.value)} aria-describedby="wps-schedule-hint"/></label>
+              <p className="wps-schedule-hint" id="wps-schedule-hint">Toronto time (ET). The post stays private until this time and then becomes publicly available automatically.</p>
+              <button type="button" className="wps-primary" disabled={busy||!scheduleLocal} onClick={()=>save('scheduled')}>{post.status==='scheduled'?'Update schedule':'Schedule post'}</button>
+              <button type="button" className="wps-secondary" disabled={busy} onClick={()=>save('published')}>Publish now</button>
+              <button type="button" className="wps-secondary" disabled={busy} onClick={()=>save('draft')}>{post.status==='scheduled'?'Cancel schedule and save draft':'Save draft'}</button>
+            </>}
         </section>
         <section className="wps-panel"><h2>Post details</h2>
           <label>Category<input list="wps-blog-categories" maxLength={100} placeholder="Choose or enter a category" value={form.category} onChange={e=>update('category',e.target.value)}/></label>
@@ -187,6 +197,11 @@ export default function Dashboard() {
   const [limit,setLimit] = useState(20);
   const refresh = useCallback(async () => setData(await api()),[]);
   useEffect(()=>{refresh().catch(error=>setError(error.message))},[refresh]);
+  useEffect(()=>{
+    if (panel!=='overview' && panel!=='posts') return;
+    const timer = setInterval(()=>{if (!document.hidden && !busy) refresh().catch(error=>setError(error.message))}, 60000);
+    return ()=>clearInterval(timer);
+  },[panel,busy,refresh]);
 
   function go(next) { window.scrollTo(0, 0); setLimit(20); setPanel(next); setEditing(null); setMessageId(null); setQuery(''); setFilter('all'); setNotice(''); setError(''); }
   function edit(post) { go('editor'); setEditing(post); }
@@ -200,7 +215,7 @@ export default function Dashboard() {
 
   async function mutate(payload, success) {
     setBusy(true); setError(''); setNotice('');
-    try { const result=await api(payload); await refresh(); success?.(result); setNotice('Changes saved.'); }
+    try { const result=await api(payload); await refresh(); success?.(result); setNotice(result.status==='scheduled' ? 'Post scheduled for '+formatSchedule(result.scheduledAt)+'.' : 'Changes saved.'); }
     catch (error) { setError(error.message); }
     finally { setBusy(false); }
   }
@@ -238,7 +253,7 @@ export default function Dashboard() {
       {data&&panel==='overview'&&<>
         <h1 className="wps-overview-heading">Overview</h1>
         <div className="wps-stats">
-          {[['New enquiries',enquiries.filter(x=>x.status==='new').length,'enquiries'],['Published posts',posts.filter(x=>x.status==='published').length,'posts'],['Drafts',posts.filter(x=>x.status==='draft').length,'posts']].map(([label,count,target])=><button className="wps-panel" key={label} onClick={()=>{go(target);setFilter(label==='New enquiries'?'new':label==='Drafts'?'draft':'published')}}><span>{label}</span><strong>{count}</strong></button>)}
+          {[['New enquiries',enquiries.filter(x=>x.status==='new').length,'enquiries'],['Published posts',posts.filter(x=>x.status==='published').length,'posts'],['Drafts',posts.filter(x=>x.status==='draft').length,'posts'],['Scheduled posts',posts.filter(x=>x.status==='scheduled').length,'posts']].map(([label,count,target])=><button className="wps-panel" key={label} onClick={()=>{go(target);setFilter(label==='New enquiries'?'new':label==='Drafts'?'draft':label==='Scheduled posts'?'scheduled':'published')}}><span>{label}</span><strong>{count}</strong></button>)}
         </div>
         <div className="wps-overview-grid">
           <section className="wps-panel"><div className="wps-title"><h2>Recent enquiries</h2><button className="wps-back" onClick={()=>go('enquiries')}>View inbox →</button></div>{enquiries.length?enquiries.slice(0,5).map(item=><button className="wps-summary" key={item.id} onClick={()=>{go('enquiries');setMessageId(item.id)}}><strong>{item.email}</strong><span className={'wps-badge '+item.status}>{item.status}</span></button>):<p className="wps-muted">New submissions will appear here.</p>}</section>
@@ -249,8 +264,8 @@ export default function Dashboard() {
       {data&&panel==='posts'&&<>
         <header className="wps-title"><h1>Blog posts</h1></header>
         <div className="wps-panel">
-          <div className="wps-filters"><input aria-label="Search posts" placeholder="Search posts" value={query} onChange={e=>{setQuery(e.target.value);setLimit(20)}}/><select aria-label="Publication status" value={filter} onChange={e=>{setFilter(e.target.value);setLimit(20)}}><option value="all">All statuses</option><option value="published">Published</option><option value="draft">Draft</option></select></div>
-          <div className="wps-table"><table><thead><tr><th>Title</th><th>Category</th><th>Status</th><th>Actions</th></tr></thead><tbody>{visiblePosts.slice(0,limit).map(post=><tr key={post.id}><td><button className="wps-back" onClick={()=>edit(post)}>{post.title}</button><small>/blog/{post.slug}</small></td><td className="wps-post-category">{post.category||'—'}</td><td className="wps-post-status"><span className={'wps-badge '+post.status}>{post.status}</span></td><td className="wps-post-actions"><button className="wps-secondary" type="button" onClick={()=>edit(post)}>Edit</button> <button className="wps-danger" disabled={busy} onClick={()=>{if(window.confirm('Permanently delete this post?'))mutate({action:'delete-post',id:post.id})}}>Delete</button></td></tr>)}</tbody></table></div>
+          <div className="wps-filters"><input aria-label="Search posts" placeholder="Search posts" value={query} onChange={e=>{setQuery(e.target.value);setLimit(20)}}/><select aria-label="Publication status" value={filter} onChange={e=>{setFilter(e.target.value);setLimit(20)}}><option value="all">All statuses</option><option value="published">Published</option><option value="scheduled">Scheduled</option><option value="draft">Draft</option></select></div>
+          <div className="wps-table"><table><thead><tr><th>Title</th><th>Category</th><th>Status</th><th>Actions</th></tr></thead><tbody>{visiblePosts.slice(0,limit).map(post=><tr key={post.id}><td><button className="wps-back" onClick={()=>edit(post)}>{post.title}</button><small>/blog/{post.slug}</small></td><td className="wps-post-category">{post.category||'—'}</td><td className="wps-post-status"><span className={'wps-badge '+post.status}>{post.status}</span>{post.status==='scheduled'&&<small className="wps-schedule-date">{formatSchedule(post.scheduledAt)}</small>}</td><td className="wps-post-actions"><button className="wps-secondary" type="button" onClick={()=>edit(post)}>Edit</button> <button className="wps-danger" disabled={busy} onClick={()=>{if(window.confirm('Permanently delete this post?'))mutate({action:'delete-post',id:post.id})}}>Delete</button></td></tr>)}</tbody></table></div>
           {visiblePosts.length>limit&&<button type="button" className="wps-secondary wps-more" onClick={()=>setLimit(value=>value+20)}>Show more posts</button>}{!visiblePosts.length&&<p className="wps-muted">No matching posts.</p>}
         </div>
       </>}

@@ -7,7 +7,10 @@ import initialPosts from '../data/blog-posts.json' with { type: 'json' };
 
 let database;
 export function wpsStore() {
-  if (database) return database;
+  if (database) {
+    publishDuePosts(database);
+    return database;
+  }
   const defaultPath = process.env.NODE_ENV === 'production'
     ? join(homedir(), '.wps-data', 'wepaintsiding.com', 'site.sqlite')
     : '.wps-data/site.sqlite';
@@ -21,7 +24,8 @@ export function wpsStore() {
       id INTEGER PRIMARY KEY,
       slug TEXT UNIQUE NOT NULL,
       status TEXT NOT NULL CHECK(status IN ('draft', 'published')),
-      data TEXT NOT NULL
+      data TEXT NOT NULL,
+      scheduled_at INTEGER
     );
     CREATE TABLE IF NOT EXISTS blog_comments (
       id INTEGER PRIMARY KEY,
@@ -53,6 +57,11 @@ export function wpsStore() {
   `);
   db.exec('BEGIN IMMEDIATE');
   try {
+    // Add the column in-place on older production databases; preserve all post IDs and comments.
+    if (!db.prepare('PRAGMA table_info(posts)').all().some(column => column.name === 'scheduled_at')) {
+      db.exec('ALTER TABLE posts ADD COLUMN scheduled_at INTEGER');
+    }
+    db.exec('CREATE INDEX IF NOT EXISTS posts_schedule ON posts(scheduled_at) WHERE scheduled_at IS NOT NULL');
     if (db.prepare("INSERT OR IGNORE INTO settings VALUES ('imported-posts')").run().changes) {
       const insert = db.prepare("INSERT INTO posts (slug, status, data) VALUES (?, 'published', ?)");
       for (const post of [...initialPosts].reverse()) insert.run(post.slug, JSON.stringify(post));
@@ -67,21 +76,33 @@ export function wpsStore() {
     throw error;
   }
   database = db;
+  publishDuePosts(db);
   return db;
 }
 
+// Make due posts live atomically on the next server request that uses the store.
+// Public blog routes and sitemaps are dynamic, so no cron job or open admin tab is needed.
+export function publishDuePosts(db, now = Date.now()) {
+  if (!db.prepare("SELECT 1 FROM posts WHERE status = 'draft' AND scheduled_at <= ? LIMIT 1").get(now)) return 0;
+  return db.prepare(`UPDATE posts SET status = 'published',
+    data = json_set(data, '$.updated', date(scheduled_at / 1000, 'unixepoch')), scheduled_at = NULL
+    WHERE status = 'draft' AND scheduled_at <= ?`).run(now).changes;
+}
+
 export function getPosts(status) {
-  const sql = 'SELECT id, status, data FROM posts';
+  const sql = 'SELECT id, status, data, scheduled_at FROM posts';
   const db = wpsStore();
-  const rows = status
-    ? db.prepare(sql + ' WHERE status = ? ORDER BY id DESC').all(status)
-    : db.prepare(sql + ' ORDER BY id DESC').all();
-  return rows.map(({ id, status, data }) => {
+  const where = status === 'scheduled' ? " WHERE status = 'draft' AND scheduled_at IS NOT NULL"
+    : status === 'draft' ? " WHERE status = 'draft' AND scheduled_at IS NULL"
+    : status === 'published' ? " WHERE status = 'published'" : '';
+  const rows = db.prepare(sql + where + ' ORDER BY id DESC').all();
+  return rows.map(({ id, status, data, scheduled_at }) => {
     const post = JSON.parse(data
       .replace(/the GTA, Golden Horseshoe and/gi, 'the GTA and')
       .replace(/Southern Ontario/gi, 'Ontario')
       .replace(/"service":"\/cabinet-painting"/g, '"service":"/interior-painting/cabinet-painting"'));
-    return { ...post, id, status };
+    return { ...post, id, status: scheduled_at !== null && status === 'draft' ? 'scheduled' : status,
+      scheduledAt: scheduled_at === null ? null : new Date(scheduled_at).toISOString() };
   });
 }
 
