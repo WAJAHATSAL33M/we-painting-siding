@@ -2,8 +2,8 @@
 
 import { useEffect, useState } from 'react';
 
-export default function ArticleGuide({ postSlug, initialItems = [] }) {
-  const [items, setItems] = useState(initialItems);
+export default function ArticleGuide({ postSlug }) {
+  const [items, setItems] = useState([]);
 
   useEffect(() => {
     const headings = [...document.querySelectorAll('#article-copy h2')];
