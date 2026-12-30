@@ -32,6 +32,13 @@ export default {
   images: { qualities: [75, 82, 90] },
   async redirects() {
     return [
+      // One canonical version: www -> apex (30 Dec 2026)
+      {
+        source: '/:path*',
+        has: [{ type: 'host', value: 'www.wepaintsiding.com' }],
+        destination: 'https://wepaintsiding.com/:path*',
+        permanent: true,
+      },
       // Existing redirects (unchanged, 23 Nov 2026)
       { source: '/before-and-after', destination: '/our-work', permanent: true },
       { source: '/exterior-painting/siding-painting', destination: '/siding-painting', permanent: true },
