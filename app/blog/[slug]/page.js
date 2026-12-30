@@ -14,6 +14,22 @@ import ArticleGuide from './article-guide';
 import ArticleActions from './article-actions';
 
 export const dynamic = 'force-dynamic';
+// Blog body images: reserve space (width/height) to stop layout shift,
+// lazy-load below the fold, serve responsive sizes. Same images/design.
+function optimizeArticleImages(html) {
+  return html.replace(/<img\b[^>]*>/gi, tag => {
+    let out = tag;
+    const src = /src="([^"]+)"/i.exec(tag)?.[1];
+    if (!/\bloading=/i.test(out)) out = out.replace(/<img/i, '<img loading="lazy" decoding="async"');
+    if (!/\bwidth=/i.test(out)) out = out.replace(/<img/i, '<img width="1600" height="900"');
+    if (src && /^\/(images|blog-media)\//.test(src) && !/\bsrcset=/i.test(out)) {
+      const set = [640, 828, 1200].map(w => `/_next/image?url=${encodeURIComponent(src)}&w=${w}&q=75 ${w}w`).join(', ');
+      out = out.replace(/<img/i, `<img srcset="${set}" sizes="(max-width: 768px) 100vw, 760px"`);
+    }
+    return out;
+  });
+}
+
 
 export async function generateMetadata({params}){const {slug}=await params;const post=publicPost(slug);return post?withPageSeo('/blog/'+slug,{title:post.seoTitle || post.title, description:post.seoDescription || post.excerpt,alternates:{canonical:'https://wepaintsiding.com/blog/'+slug},openGraph:{type:'article',title:post.seoTitle || post.title,description:post.seoDescription || post.excerpt,url:'https://wepaintsiding.com/blog/'+slug,images:post.image?[{url:'https://wepaintsiding.com'+post.image,alt:post.alt||post.title}]:undefined}}):{}}
 
@@ -55,7 +71,7 @@ export default async function BlogPost({ params }) {
             <ArticleGuide postSlug={slug} />
             <div className="wps-article-prose" id="article-copy">
               {post.html ? (
-                <div dangerouslySetInnerHTML={{ __html: post.html }} />
+                <div dangerouslySetInnerHTML={{ __html: optimizeArticleImages(post.html) }} />
               ) : post.sections?.map((section, index) => (
                 <section key={section.title} id={'part-' + (index + 1)}>
                   <h2>{section.title}</h2>

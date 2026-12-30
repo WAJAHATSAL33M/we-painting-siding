@@ -22,7 +22,8 @@ export function heroImageSource(src) {
 // The photograph is decorative; page headings and descriptions remain real text.
 export function heroBanner(src = defaultHero, position = 'center 48%') {
   return {
-    '--wps-hero-image': `url(${JSON.stringify(heroImageSource(src))})`,
+    // Optimizer-sized hero (same photo/design, lighter LCP payload).
+    '--wps-hero-image': `url(${JSON.stringify('/_next/image?url=' + encodeURIComponent(heroImageSource(src)) + '&w=1080&q=75')})`,
     '--wps-hero-position': position,
   };
 }
