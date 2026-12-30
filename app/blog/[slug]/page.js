@@ -16,7 +16,25 @@ import ArticleActions from './article-actions';
 export const dynamic = 'force-dynamic';
 // Blog body images: reserve space (width/height) to stop layout shift,
 // lazy-load below the fold, serve responsive sizes. Same images/design.
+function articleHeadings(html) {
+  const items = [];
+  const re = /<h2\b([^>]*)>([\s\S]*?)<\/h2>/gi;
+  let m;
+  while ((m = re.exec(html))) {
+    const title = m[2].replace(/<[^>]+>/g, '').trim();
+    if (!title) continue;
+    const id = /\bid="([^"]+)"/i.exec(m[1])?.[1] || 'article-section-' + (items.length + 1);
+    items.push({ id, title });
+  }
+  return items;
+}
+
 function optimizeArticleImages(html) {
+  let headingIndex = 0;
+  html = html.replace(/<h2\b([^>]*)>/gi, (tag, attrs) => {
+    headingIndex += 1;
+    return /\bid=/i.test(attrs) ? tag : `<h2 id="article-section-${headingIndex}"${attrs}>`;
+  });
   return html.replace(/<img\b[^>]*>/gi, tag => {
     let out = tag;
     const src = /src="([^"]+)"/i.exec(tag)?.[1];
@@ -68,7 +86,7 @@ export default async function BlogPost({ params }) {
             </div>
           </header>
           <div className="wps-article-frame wps-article-body">
-            <ArticleGuide postSlug={slug} />
+            <ArticleGuide postSlug={slug} initialItems={post.html ? articleHeadings(post.html) : []} />
             <div className="wps-article-prose" id="article-copy">
               {post.html ? (
                 <div dangerouslySetInnerHTML={{ __html: optimizeArticleImages(post.html) }} />
